@@ -1,0 +1,77 @@
+{
+  "raw_curve_upper_kW": [
+    2.0666036769304212,
+    2.303910583996596,
+    1.4990876784273417,
+    2.268106640905044,
+    1.7541037859416773
+  ],
+  "coil_reserved_kW": [
+    2.17,
+    2.42,
+    1.575,
+    2.382,
+    1.842
+  ],
+  "fan_rated_total_kW": 2.0355497975708503,
+  "fan_reserved_kW": 2.138,
+  "margin": 0.05,
+  "start": "2023-07-24T08:00:00",
+  "end": "2023-07-25T14:00:00",
+  "cases": [
+    {
+      "cap_kW": 4,
+      "steps": 180,
+      "enabled_counts": [
+        0,
+        0,
+        90,
+        0,
+        90
+      ],
+      "eligible_coils": [
+        3,
+        5
+      ],
+      "max_model_upper_kW": 3.98
+    },
+    {
+      "cap_kW": 6,
+      "steps": 180,
+      "enabled_counts": [
+        54,
+        36,
+        108,
+        36,
+        54
+      ],
+      "eligible_coils": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "max_model_upper_kW": 5.883
+    },
+    {
+      "cap_kW": 8,
+      "steps": 180,
+      "enabled_counts": [
+        72,
+        72,
+        144,
+        72,
+        144
+      ],
+      "eligible_coils": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "max_model_upper_kW": 7.975
+    }
+  ]
+}

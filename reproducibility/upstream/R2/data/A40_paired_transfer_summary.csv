@@ -1,0 +1,9 @@
+condition,feasible_P,feasible_H,n
+combined_stress,False,False,170
+combined_stress,False,True,3
+combined_stress,True,False,39
+combined_stress,True,True,10
+nominal,False,False,23
+nominal,False,True,23
+nominal,True,False,115
+nominal,True,True,61

@@ -1,0 +1,32 @@
+{
+  "stage": "v0.4.2-A.1.0-R1",
+  "failed_result_archive_sha256": "ab3e6fce0e0596ce33b8b648d353bae8d5185d0f57f27a349f72689b97df18b4",
+  "original_preparation_archive_sha256": "edcc054a9b57898f1cae33ce02f06ffa10e85f791c0cda415c5abafd53f4b36d",
+  "observed_failure": "GetNextEnvironment: Weatherfile does not support leap years but runperiod includes a leap year (2024)",
+  "repair": "EPW HOLIDAYS/DAYLIGHT SAVINGS,No,0,0,0 -> HOLIDAYS/DAYLIGHT SAVINGS,Yes,0,0,0",
+  "weather": {
+    "weather/07/Phoenix_2024_0701-30_A_NOAA_informed.epw": {
+      "old_sha256": "9a75014ac29809f244389fd8d362bf419904927579ee70fff8d5d7800f39acf9",
+      "new_sha256": "0452bc55a33f6f4b9e01c27ee6bab5dadcd1b2f2cf5115411539fa8aaa992f38",
+      "hourly_rows_unchanged": 720
+    },
+    "weather/07/Phoenix_2024_0701-30_B_NASA_based_hybrid.epw": {
+      "old_sha256": "2aa147507c42e1e8b5c2317846cc2df1e1f2af6395d810cd4a2d595d5eae39fb",
+      "new_sha256": "6eac6503e6cb9116e9b52ca7dbe142f0740527b0b27bf315addd5cade8063ed7",
+      "hourly_rows_unchanged": 720
+    },
+    "weather/08/Phoenix_2024_0801-30_A_NOAA_informed.epw": {
+      "old_sha256": "b45d4772a0c59888dd9df6bda555e71c315de13ee9730fdc0a9befce1b65327d",
+      "new_sha256": "b010cca03da1c09e5e65814182f58b859eff87715e91a74a39e05a964493641f",
+      "hourly_rows_unchanged": 720
+    },
+    "weather/08/Phoenix_2024_0801-30_B_NASA_based_hybrid.epw": {
+      "old_sha256": "a31e5c6fa1192e754d8f806e7dfcafd91c6a8d9bb2553b3edeb2dbd9f74912cd",
+      "new_sha256": "bc1650b06457d66fb4c5be0155db1cd6eb5b0e812b3182d50312a16d0de7d64f",
+      "hourly_rows_unchanged": 720
+    }
+  },
+  "idf_count_unchanged": 24,
+  "protocol_unchanged": true,
+  "runtime_qa": "pending"
+}

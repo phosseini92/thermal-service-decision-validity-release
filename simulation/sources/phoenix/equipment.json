@@ -1,0 +1,134 @@
+{
+  "coils": [
+    {
+      "name": "PSZ-AC:1 HP Cooling Coil",
+      "fan": "PSZ-AC:1 Fan",
+      "inlet": "PSZ-AC:1 Supply Fan Outlet",
+      "outlet": "PSZ-AC:1 Cooling Coil Outlet",
+      "capacity_kW": 7.0129797,
+      "shr": 0.78243,
+      "flow": 0.35621,
+      "cop": 4.11713235489972,
+      "fan_eff": 0.55575,
+      "fan_pressure_Pa": 622.5,
+      "phase": 0
+    },
+    {
+      "name": "PSZ-AC:2 HP Cooling Coil",
+      "fan": "PSZ-AC:2 Fan",
+      "inlet": "PSZ-AC:2 Supply Fan Outlet",
+      "outlet": "PSZ-AC:2 Cooling Coil Outlet",
+      "capacity_kW": 7.81827611,
+      "shr": 0.80276,
+      "flow": 0.41709,
+      "cop": 4.11713235489972,
+      "fan_eff": 0.55575,
+      "fan_pressure_Pa": 622.5,
+      "phase": 1
+    },
+    {
+      "name": "PSZ-AC:3 HP Cooling Coil",
+      "fan": "PSZ-AC:3 Fan",
+      "inlet": "PSZ-AC:3 Supply Fan Outlet",
+      "outlet": "PSZ-AC:3 Cooling Coil Outlet",
+      "capacity_kW": 5.08712511,
+      "shr": 0.8369,
+      "flow": 0.29296,
+      "cop": 4.11713235489972,
+      "fan_eff": 0.55575,
+      "fan_pressure_Pa": 622.5,
+      "phase": 0
+    },
+    {
+      "name": "PSZ-AC:4 HP Cooling Coil",
+      "fan": "PSZ-AC:4 Fan",
+      "inlet": "PSZ-AC:4 Supply Fan Outlet",
+      "outlet": "PSZ-AC:4 Cooling Coil Outlet",
+      "capacity_kW": 7.696776120000001,
+      "shr": 0.80184,
+      "flow": 0.40972,
+      "cop": 4.11713235489972,
+      "fan_eff": 0.55575,
+      "fan_pressure_Pa": 622.5,
+      "phase": 1
+    },
+    {
+      "name": "PSZ-AC:5 HP Cooling Coil",
+      "fan": "PSZ-AC:5 Fan",
+      "inlet": "PSZ-AC:5 Supply Fan Outlet",
+      "outlet": "PSZ-AC:5 Cooling Coil Outlet",
+      "capacity_kW": 5.95251735,
+      "shr": 0.83486,
+      "flow": 0.3413,
+      "cop": 4.11713235489972,
+      "fan_eff": 0.55575,
+      "fan_pressure_Pa": 622.5,
+      "phase": 0
+    }
+  ],
+  "curves": {
+    "SmDXalt_CapFF": {
+      "type": "Curve:Quadratic",
+      "values": [
+        0.8,
+        0.2,
+        0.0,
+        0.5,
+        1.5
+      ]
+    },
+    "SmDXalt_EIRFF": {
+      "type": "Curve:Quadratic",
+      "values": [
+        1.156,
+        -0.1816,
+        0.0256,
+        0.5,
+        1.5
+      ]
+    },
+    "SmDXalt_PLR": {
+      "type": "Curve:Quadratic",
+      "values": [
+        0.85,
+        0.15,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "SmDXalt_CapFT": {
+      "type": "Curve:Biquadratic",
+      "values": [
+        0.766956,
+        0.0107756,
+        -4.14703e-05,
+        0.00134961,
+        -0.000261144,
+        0.000457488,
+        12.77778,
+        23.88889,
+        21.11111,
+        46.11111
+      ]
+    },
+    "SmDXalt_EIRFT": {
+      "type": "Curve:Biquadratic",
+      "values": [
+        0.297145,
+        0.0430933,
+        -0.000748766,
+        0.00597727,
+        0.000482112,
+        -0.000956448,
+        12.77778,
+        23.88889,
+        21.11111,
+        46.11111
+      ]
+    }
+  },
+  "source_idf_sha256": "cc502e60dd526bda9e0c38cff9d1f3529bb5f569821d6a8bfac201667124993a",
+  "source_eio_sha256": "45c600e9aff0eff4ae63aff393176912e54058a44993c81d85a6e6ef278d18ec",
+  "source_zip_sha256": "00de7a4db9c317b2c098b634c7b9008188f9e55d26b45a0be06a84e7c24779bb"
+}

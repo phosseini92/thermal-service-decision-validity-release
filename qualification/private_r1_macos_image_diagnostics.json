@@ -1,0 +1,138 @@
+{
+  "Fig1.png": {
+    "reference_size": [
+      3444,
+      1805
+    ],
+    "generated_size": [
+      3444,
+      1805
+    ],
+    "identical_pixels": false,
+    "changed_pixel_fraction": 8.686671749978283e-05,
+    "mean_absolute_channel_difference": 8.55261817358973e-05,
+    "max_absolute_channel_difference": 2,
+    "difference_bbox": [
+      923,
+      731,
+      2478,
+      878
+    ]
+  },
+  "Fig2.png": {
+    "reference_size": [
+      3444,
+      1528
+    ],
+    "generated_size": [
+      3444,
+      1528
+    ],
+    "identical_pixels": true,
+    "changed_pixel_fraction": 0.0,
+    "mean_absolute_channel_difference": 0.0,
+    "max_absolute_channel_difference": 0,
+    "difference_bbox": null
+  },
+  "Fig3.png": {
+    "reference_size": [
+      4605,
+      1845
+    ],
+    "generated_size": [
+      4605,
+      1845
+    ],
+    "identical_pixels": true,
+    "changed_pixel_fraction": 0.0,
+    "mean_absolute_channel_difference": 0.0,
+    "max_absolute_channel_difference": 0,
+    "difference_bbox": null
+  },
+  "Fig4.png": {
+    "reference_size": [
+      4605,
+      3225
+    ],
+    "generated_size": [
+      4605,
+      3225
+    ],
+    "identical_pixels": true,
+    "changed_pixel_fraction": 0.0,
+    "mean_absolute_channel_difference": 0.0,
+    "max_absolute_channel_difference": 0,
+    "difference_bbox": null
+  },
+  "Fig5.png": {
+    "reference_size": [
+      4725,
+      1936
+    ],
+    "generated_size": [
+      4725,
+      1936
+    ],
+    "identical_pixels": true,
+    "changed_pixel_fraction": 0.0,
+    "mean_absolute_channel_difference": 0.0,
+    "max_absolute_channel_difference": 0,
+    "difference_bbox": null
+  },
+  "Fig6.png": {
+    "reference_size": [
+      4605,
+      3345
+    ],
+    "generated_size": [
+      4605,
+      3345
+    ],
+    "identical_pixels": true,
+    "changed_pixel_fraction": 0.0,
+    "mean_absolute_channel_difference": 0.0,
+    "max_absolute_channel_difference": 0,
+    "difference_bbox": null
+  },
+  "Fig7.png": {
+    "reference_size": [
+      3645,
+      1470
+    ],
+    "generated_size": [
+      3645,
+      1467
+    ],
+    "identical_pixels": false
+  },
+  "decision_margin_stress.png": {
+    "reference_size": [
+      3000,
+      1980
+    ],
+    "generated_size": [
+      3000,
+      1980
+    ],
+    "identical_pixels": true,
+    "changed_pixel_fraction": 0.0,
+    "mean_absolute_channel_difference": 0.0,
+    "max_absolute_channel_difference": 0,
+    "difference_bbox": null
+  },
+  "diagnostic_margin_cost_map.png": {
+    "reference_size": [
+      2400,
+      1410
+    ],
+    "generated_size": [
+      2400,
+      1410
+    ],
+    "identical_pixels": true,
+    "changed_pixel_fraction": 0.0,
+    "mean_absolute_channel_difference": 0.0,
+    "max_absolute_channel_difference": 0,
+    "difference_bbox": null
+  }
+}

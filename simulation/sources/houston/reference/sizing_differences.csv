@@ -1,0 +1,156 @@
+type,name,description,unit,phoenix,houston,mismatch,classification
+AirTerminal:SingleDuct:ConstantVolume:NoReheat,CORE_ZN DIRECT AIR,Design Size Maximum Air Flow Rate,m3/s,0.3562108745521185,0.3431474669930586,True,mapped_IDF_field
+AirTerminal:SingleDuct:ConstantVolume:NoReheat,PERIMETER_ZN_1 DIRECT AIR,Design Size Maximum Air Flow Rate,m3/s,0.41709060843118473,0.3991409253368075,True,mapped_IDF_field
+AirTerminal:SingleDuct:ConstantVolume:NoReheat,PERIMETER_ZN_2 DIRECT AIR,Design Size Maximum Air Flow Rate,m3/s,0.2929560208655883,0.279607635928361,True,mapped_IDF_field
+AirTerminal:SingleDuct:ConstantVolume:NoReheat,PERIMETER_ZN_3 DIRECT AIR,Design Size Maximum Air Flow Rate,m3/s,0.4097175001762754,0.39468622775607404,True,mapped_IDF_field
+AirTerminal:SingleDuct:ConstantVolume:NoReheat,PERIMETER_ZN_4 DIRECT AIR,Design Size Maximum Air Flow Rate,m3/s,0.34129833900027967,0.32797302427714814,True,mapped_IDF_field
+AirLoopHVAC,PSZ-AC:1,Sum of Air Terminal Maximum Heating Flow Rates,m3/s,0.3562108745521185,0.3431474669930586,True,unmapped_report_or_unchanged_SWH
+AirLoopHVAC,PSZ-AC:1,Sum of Air Terminal Minimum Heating Flow Rates,m3/s,0.3562108745521185,0.3431474669930586,True,unmapped_report_or_unchanged_SWH
+AirLoopHVAC,PSZ-AC:1,Sum of Air Terminal Maximum Flow Rates,m3/s,0.3562108745521185,0.3431474669930586,True,unmapped_report_or_unchanged_SWH
+AirLoopHVAC,PSZ-AC:1,Adjusted Heating Design Air Flow Rate,m3/s,0.3562108745521185,0.3431474669930586,True,unmapped_report_or_unchanged_SWH
+AirLoopHVAC,PSZ-AC:1,Adjusted Cooling Design Air Flow Rate,m3/s,0.3562108745521185,0.3431474669930586,True,unmapped_report_or_unchanged_SWH
+AirLoopHVAC,PSZ-AC:1,Adjusted Main Design Air Flow Rate,m3/s,0.3562108745521185,0.3431474669930586,True,unmapped_report_or_unchanged_SWH
+AirLoopHVAC,PSZ-AC:1,User Heating Air Flow Ratio,,1.0,1.0,False,unmapped_report_or_unchanged_SWH
+AirLoopHVAC,PSZ-AC:1,Calculated Heating Air Flow Ratio,,1.0,1.0,False,unmapped_report_or_unchanged_SWH
+AirLoopHVAC,PSZ-AC:2,Sum of Air Terminal Maximum Heating Flow Rates,m3/s,0.41709060843118473,0.3991409253368075,True,unmapped_report_or_unchanged_SWH
+AirLoopHVAC,PSZ-AC:2,Sum of Air Terminal Minimum Heating Flow Rates,m3/s,0.41709060843118473,0.3991409253368075,True,unmapped_report_or_unchanged_SWH
+AirLoopHVAC,PSZ-AC:2,Sum of Air Terminal Maximum Flow Rates,m3/s,0.41709060843118473,0.3991409253368075,True,unmapped_report_or_unchanged_SWH
+AirLoopHVAC,PSZ-AC:2,Adjusted Heating Design Air Flow Rate,m3/s,0.41709060843118473,0.3991409253368075,True,unmapped_report_or_unchanged_SWH
+AirLoopHVAC,PSZ-AC:2,Adjusted Cooling Design Air Flow Rate,m3/s,0.41709060843118473,0.3991409253368075,True,unmapped_report_or_unchanged_SWH
+AirLoopHVAC,PSZ-AC:2,Adjusted Main Design Air Flow Rate,m3/s,0.41709060843118473,0.3991409253368075,True,unmapped_report_or_unchanged_SWH
+AirLoopHVAC,PSZ-AC:2,User Heating Air Flow Ratio,,1.0,1.0,False,unmapped_report_or_unchanged_SWH
+AirLoopHVAC,PSZ-AC:2,Calculated Heating Air Flow Ratio,,1.0,1.0,False,unmapped_report_or_unchanged_SWH
+AirLoopHVAC,PSZ-AC:3,Sum of Air Terminal Maximum Heating Flow Rates,m3/s,0.2929560208655883,0.279607635928361,True,unmapped_report_or_unchanged_SWH
+AirLoopHVAC,PSZ-AC:3,Sum of Air Terminal Minimum Heating Flow Rates,m3/s,0.2929560208655883,0.279607635928361,True,unmapped_report_or_unchanged_SWH
+AirLoopHVAC,PSZ-AC:3,Sum of Air Terminal Maximum Flow Rates,m3/s,0.2929560208655883,0.279607635928361,True,unmapped_report_or_unchanged_SWH
+AirLoopHVAC,PSZ-AC:3,Adjusted Heating Design Air Flow Rate,m3/s,0.2929560208655883,0.279607635928361,True,unmapped_report_or_unchanged_SWH
+AirLoopHVAC,PSZ-AC:3,Adjusted Cooling Design Air Flow Rate,m3/s,0.2929560208655883,0.279607635928361,True,unmapped_report_or_unchanged_SWH
+AirLoopHVAC,PSZ-AC:3,Adjusted Main Design Air Flow Rate,m3/s,0.2929560208655883,0.279607635928361,True,unmapped_report_or_unchanged_SWH
+AirLoopHVAC,PSZ-AC:3,User Heating Air Flow Ratio,,1.0,1.0,False,unmapped_report_or_unchanged_SWH
+AirLoopHVAC,PSZ-AC:3,Calculated Heating Air Flow Ratio,,1.0,1.0,False,unmapped_report_or_unchanged_SWH
+AirLoopHVAC,PSZ-AC:4,Sum of Air Terminal Maximum Heating Flow Rates,m3/s,0.4097175001762754,0.39468622775607404,True,unmapped_report_or_unchanged_SWH
+AirLoopHVAC,PSZ-AC:4,Sum of Air Terminal Minimum Heating Flow Rates,m3/s,0.4097175001762754,0.39468622775607404,True,unmapped_report_or_unchanged_SWH
+AirLoopHVAC,PSZ-AC:4,Sum of Air Terminal Maximum Flow Rates,m3/s,0.4097175001762754,0.39468622775607404,True,unmapped_report_or_unchanged_SWH
+AirLoopHVAC,PSZ-AC:4,Adjusted Heating Design Air Flow Rate,m3/s,0.4097175001762754,0.39468622775607404,True,unmapped_report_or_unchanged_SWH
+AirLoopHVAC,PSZ-AC:4,Adjusted Cooling Design Air Flow Rate,m3/s,0.4097175001762754,0.39468622775607404,True,unmapped_report_or_unchanged_SWH
+AirLoopHVAC,PSZ-AC:4,Adjusted Main Design Air Flow Rate,m3/s,0.4097175001762754,0.39468622775607404,True,unmapped_report_or_unchanged_SWH
+AirLoopHVAC,PSZ-AC:4,User Heating Air Flow Ratio,,1.0,1.0,False,unmapped_report_or_unchanged_SWH
+AirLoopHVAC,PSZ-AC:4,Calculated Heating Air Flow Ratio,,1.0,1.0,False,unmapped_report_or_unchanged_SWH
+AirLoopHVAC,PSZ-AC:5,Sum of Air Terminal Maximum Heating Flow Rates,m3/s,0.34129833900027967,0.32797302427714814,True,unmapped_report_or_unchanged_SWH
+AirLoopHVAC,PSZ-AC:5,Sum of Air Terminal Minimum Heating Flow Rates,m3/s,0.34129833900027967,0.32797302427714814,True,unmapped_report_or_unchanged_SWH
+AirLoopHVAC,PSZ-AC:5,Sum of Air Terminal Maximum Flow Rates,m3/s,0.34129833900027967,0.32797302427714814,True,unmapped_report_or_unchanged_SWH
+AirLoopHVAC,PSZ-AC:5,Adjusted Heating Design Air Flow Rate,m3/s,0.34129833900027967,0.32797302427714814,True,unmapped_report_or_unchanged_SWH
+AirLoopHVAC,PSZ-AC:5,Adjusted Cooling Design Air Flow Rate,m3/s,0.34129833900027967,0.3279730242771482,True,unmapped_report_or_unchanged_SWH
+AirLoopHVAC,PSZ-AC:5,Adjusted Main Design Air Flow Rate,m3/s,0.34129833900027967,0.3279730242771482,True,unmapped_report_or_unchanged_SWH
+AirLoopHVAC,PSZ-AC:5,User Heating Air Flow Ratio,,1.0,1.0,False,unmapped_report_or_unchanged_SWH
+AirLoopHVAC,PSZ-AC:5,Calculated Heating Air Flow Ratio,,1.0,0.9999999999999998,False,unmapped_report_or_unchanged_SWH
+AirLoopHVAC,PSZ-AC:1,Design Supply Air Flow Rate,m3/s,0.3562108745521185,0.3431474669930586,True,mapped_IDF_field
+AirLoopHVAC,PSZ-AC:2,Design Supply Air Flow Rate,m3/s,0.41709060843118473,0.3991409253368075,True,mapped_IDF_field
+AirLoopHVAC,PSZ-AC:3,Design Supply Air Flow Rate,m3/s,0.2929560208655883,0.279607635928361,True,mapped_IDF_field
+AirLoopHVAC,PSZ-AC:4,Design Supply Air Flow Rate,m3/s,0.4097175001762754,0.39468622775607404,True,mapped_IDF_field
+AirLoopHVAC,PSZ-AC:5,Design Supply Air Flow Rate,m3/s,0.34129833900027967,0.3279730242771482,True,mapped_IDF_field
+Controller:OutdoorAir,PSZ-AC:1_OA_CONTROLLER,Maximum Outdoor Air Flow Rate,m3/s,0.3562108745521185,0.3431474669930586,True,mapped_IDF_field
+Controller:OutdoorAir,PSZ-AC:1_OA_CONTROLLER,Minimum Outdoor Air Flow Rate,m3/s,0.06462206532,0.06462206532,False,mapped_IDF_field
+Coil:Cooling:DX:SingleSpeed,PSZ-AC:1 HP COOLING COIL,Design Size Rated Air Flow Rate,m3/s,0.3562108745521185,0.3431474669930586,True,mapped_IDF_field
+Coil:Cooling:DX:SingleSpeed,PSZ-AC:1 HP COOLING COIL,Design Size Gross Rated Total Cooling Capacity,W,7012.97970055517,6960.924911640487,True,mapped_IDF_field
+Coil:Cooling:DX:SingleSpeed,PSZ-AC:1 HP COOLING COIL,Design Size Gross Rated Sensible Heat Ratio,,0.7824338021661872,0.770624879132853,True,mapped_IDF_field
+AirLoopHVAC:UnitaryHeatPump:AirToAir,PSZ-AC:1_UNITARY_PACKAGE_DX,Supply Air Flow Rate,m3/s,0.3562108745521185,0.3431474669930586,True,unmapped_report_or_unchanged_SWH
+AirLoopHVAC:UnitaryHeatPump:AirToAir,PSZ-AC:1_UNITARY_PACKAGE_DX,Supply Air Flow Rate During Heating Operation,m3/s,0.3562108745521185,0.3431474669930586,True,mapped_IDF_field
+AirLoopHVAC:UnitaryHeatPump:AirToAir,PSZ-AC:1_UNITARY_PACKAGE_DX,Supply Air Flow Rate During Cooling Operation,m3/s,0.3562108745521185,0.3431474669930586,True,mapped_IDF_field
+AirLoopHVAC:UnitaryHeatPump:AirToAir,PSZ-AC:1_UNITARY_PACKAGE_DX,Supply Air Flow Rate When No Cooling or Heating is Needed,m3/s,0.3562108745521185,0.3431474669930586,True,mapped_IDF_field
+AirLoopHVAC:UnitaryHeatPump:AirToAir,PSZ-AC:1_UNITARY_PACKAGE_DX,Nominal Heating Capacity,W,7012.97970055517,6960.924911640487,True,unmapped_report_or_unchanged_SWH
+AirLoopHVAC:UnitaryHeatPump:AirToAir,PSZ-AC:1_UNITARY_PACKAGE_DX,Nominal Cooling Capacity,W,7012.97970055517,6960.924911640487,True,unmapped_report_or_unchanged_SWH
+AirLoopHVAC:UnitaryHeatPump:AirToAir,PSZ-AC:1_UNITARY_PACKAGE_DX,Maximum Supply Air Temperature from Supplemental Heater,C,40.0,40.0,False,mapped_IDF_field
+AirLoopHVAC:UnitaryHeatPump:AirToAir,PSZ-AC:1_UNITARY_PACKAGE_DX,Supplemental Heating Coil Nominal Capacity,W,2966.798217362622,3078.961711829953,True,unmapped_report_or_unchanged_SWH
+AirLoopHVAC:UnitaryHeatPump:AirToAir,PSZ-AC:1_UNITARY_PACKAGE_DX,Fraction of Supply Air Flow That Goes Through the Controlling Zone,,1.0,1.0,False,unmapped_report_or_unchanged_SWH
+Fan:OnOff,PSZ-AC:1 FAN,Design Size Maximum Flow Rate,m3/s,0.3562108745521185,0.3431474669930586,True,mapped_IDF_field
+Fan:OnOff,PSZ-AC:1 FAN,Design Electric Power Consumption,W,398.99463681276427,384.3622099922249,True,unmapped_report_or_unchanged_SWH
+Coil:Heating:DX:SingleSpeed,PSZ-AC:1 HEATING COIL,Design Size Rated Air Flow Rate,m3/s,0.3562108745521185,0.3431474669930586,True,mapped_IDF_field
+Coil:Heating:DX:SingleSpeed,PSZ-AC:1 HEATING COIL,Design Size Gross Rated Heating Capacity,W,7012.97970055517,6960.924911640487,True,mapped_IDF_field
+Coil:Heating:Fuel,PSZ-AC:1_SUPPHEATCOIL,Design Size Nominal Capacity,W,2966.798217362622,3078.961711829953,True,mapped_IDF_field
+Controller:OutdoorAir,PSZ-AC:2_OA_CONTROLLER,Maximum Outdoor Air Flow Rate,m3/s,0.41709060843118473,0.3991409253368075,True,mapped_IDF_field
+Controller:OutdoorAir,PSZ-AC:2_OA_CONTROLLER,Minimum Outdoor Air Flow Rate,m3/s,0.048987710000000004,0.048987710000000004,False,mapped_IDF_field
+Coil:Cooling:DX:SingleSpeed,PSZ-AC:2 HP COOLING COIL,Design Size Rated Air Flow Rate,m3/s,0.41709060843118473,0.3991409253368075,True,mapped_IDF_field
+Coil:Cooling:DX:SingleSpeed,PSZ-AC:2 HP COOLING COIL,Design Size Gross Rated Total Cooling Capacity,W,7818.276110360893,7697.757377145103,True,mapped_IDF_field
+Coil:Cooling:DX:SingleSpeed,PSZ-AC:2 HP COOLING COIL,Design Size Gross Rated Sensible Heat Ratio,,0.8027632744470357,0.7908309429161319,True,mapped_IDF_field
+AirLoopHVAC:UnitaryHeatPump:AirToAir,PSZ-AC:2_UNITARY_PACKAGE_DX,Supply Air Flow Rate,m3/s,0.41709060843118473,0.3991409253368075,True,unmapped_report_or_unchanged_SWH
+AirLoopHVAC:UnitaryHeatPump:AirToAir,PSZ-AC:2_UNITARY_PACKAGE_DX,Supply Air Flow Rate During Heating Operation,m3/s,0.41709060843118473,0.3991409253368075,True,mapped_IDF_field
+AirLoopHVAC:UnitaryHeatPump:AirToAir,PSZ-AC:2_UNITARY_PACKAGE_DX,Supply Air Flow Rate During Cooling Operation,m3/s,0.41709060843118473,0.3991409253368075,True,mapped_IDF_field
+AirLoopHVAC:UnitaryHeatPump:AirToAir,PSZ-AC:2_UNITARY_PACKAGE_DX,Supply Air Flow Rate When No Cooling or Heating is Needed,m3/s,0.41709060843118473,0.3991409253368075,True,mapped_IDF_field
+AirLoopHVAC:UnitaryHeatPump:AirToAir,PSZ-AC:2_UNITARY_PACKAGE_DX,Nominal Heating Capacity,W,7818.276110360893,7697.757377145103,True,unmapped_report_or_unchanged_SWH
+AirLoopHVAC:UnitaryHeatPump:AirToAir,PSZ-AC:2_UNITARY_PACKAGE_DX,Nominal Cooling Capacity,W,7818.276110360893,7697.757377145103,True,unmapped_report_or_unchanged_SWH
+AirLoopHVAC:UnitaryHeatPump:AirToAir,PSZ-AC:2_UNITARY_PACKAGE_DX,Maximum Supply Air Temperature from Supplemental Heater,C,40.0,40.0,False,mapped_IDF_field
+AirLoopHVAC:UnitaryHeatPump:AirToAir,PSZ-AC:2_UNITARY_PACKAGE_DX,Supplemental Heating Coil Nominal Capacity,W,3639.0742138793894,3683.438245496959,True,unmapped_report_or_unchanged_SWH
+AirLoopHVAC:UnitaryHeatPump:AirToAir,PSZ-AC:2_UNITARY_PACKAGE_DX,Fraction of Supply Air Flow That Goes Through the Controlling Zone,,1.0,1.0,False,unmapped_report_or_unchanged_SWH
+Fan:OnOff,PSZ-AC:2 FAN,Design Size Maximum Flow Rate,m3/s,0.41709060843118473,0.3991409253368075,True,mapped_IDF_field
+Fan:OnOff,PSZ-AC:2 FAN,Design Electric Power Consumption,W,467.18651146812863,447.0809285149126,True,unmapped_report_or_unchanged_SWH
+Coil:Heating:DX:SingleSpeed,PSZ-AC:2 HEATING COIL,Design Size Rated Air Flow Rate,m3/s,0.41709060843118473,0.3991409253368075,True,mapped_IDF_field
+Coil:Heating:DX:SingleSpeed,PSZ-AC:2 HEATING COIL,Design Size Gross Rated Heating Capacity,W,7818.276110360893,7697.757377145103,True,mapped_IDF_field
+Coil:Heating:Fuel,PSZ-AC:2_SUPPHEATCOIL,Design Size Nominal Capacity,W,3639.0742138793894,3683.438245496959,True,mapped_IDF_field
+Controller:OutdoorAir,PSZ-AC:3_OA_CONTROLLER,Maximum Outdoor Air Flow Rate,m3/s,0.2929560208655883,0.279607635928361,True,mapped_IDF_field
+Controller:OutdoorAir,PSZ-AC:3_OA_CONTROLLER,Minimum Outdoor Air Flow Rate,m3/s,0.029060140000000005,0.029060140000000005,False,mapped_IDF_field
+Coil:Cooling:DX:SingleSpeed,PSZ-AC:3 HP COOLING COIL,Design Size Rated Air Flow Rate,m3/s,0.2929560208655883,0.279607635928361,True,mapped_IDF_field
+Coil:Cooling:DX:SingleSpeed,PSZ-AC:3 HP COOLING COIL,Design Size Gross Rated Total Cooling Capacity,W,5087.12510826158,4993.691817911748,True,mapped_IDF_field
+Coil:Cooling:DX:SingleSpeed,PSZ-AC:3 HP COOLING COIL,Design Size Gross Rated Sensible Heat Ratio,,0.8368971740706564,0.8239981678480618,True,mapped_IDF_field
+AirLoopHVAC:UnitaryHeatPump:AirToAir,PSZ-AC:3_UNITARY_PACKAGE_DX,Supply Air Flow Rate,m3/s,0.2929560208655883,0.279607635928361,True,unmapped_report_or_unchanged_SWH
+AirLoopHVAC:UnitaryHeatPump:AirToAir,PSZ-AC:3_UNITARY_PACKAGE_DX,Supply Air Flow Rate During Heating Operation,m3/s,0.2929560208655883,0.279607635928361,True,mapped_IDF_field
+AirLoopHVAC:UnitaryHeatPump:AirToAir,PSZ-AC:3_UNITARY_PACKAGE_DX,Supply Air Flow Rate During Cooling Operation,m3/s,0.2929560208655883,0.279607635928361,True,mapped_IDF_field
+AirLoopHVAC:UnitaryHeatPump:AirToAir,PSZ-AC:3_UNITARY_PACKAGE_DX,Supply Air Flow Rate When No Cooling or Heating is Needed,m3/s,0.2929560208655883,0.279607635928361,True,mapped_IDF_field
+AirLoopHVAC:UnitaryHeatPump:AirToAir,PSZ-AC:3_UNITARY_PACKAGE_DX,Nominal Heating Capacity,W,5087.12510826158,4993.691817911748,True,unmapped_report_or_unchanged_SWH
+AirLoopHVAC:UnitaryHeatPump:AirToAir,PSZ-AC:3_UNITARY_PACKAGE_DX,Nominal Cooling Capacity,W,5087.12510826158,4993.691817911748,True,unmapped_report_or_unchanged_SWH
+AirLoopHVAC:UnitaryHeatPump:AirToAir,PSZ-AC:3_UNITARY_PACKAGE_DX,Maximum Supply Air Temperature from Supplemental Heater,C,40.0,40.0,False,mapped_IDF_field
+AirLoopHVAC:UnitaryHeatPump:AirToAir,PSZ-AC:3_UNITARY_PACKAGE_DX,Supplemental Heating Coil Nominal Capacity,W,2214.8735890737953,2241.1908590947965,True,unmapped_report_or_unchanged_SWH
+AirLoopHVAC:UnitaryHeatPump:AirToAir,PSZ-AC:3_UNITARY_PACKAGE_DX,Fraction of Supply Air Flow That Goes Through the Controlling Zone,,1.0,1.0,False,unmapped_report_or_unchanged_SWH
+Fan:OnOff,PSZ-AC:3 FAN,Design Size Maximum Flow Rate,m3/s,0.2929560208655883,0.279607635928361,True,mapped_IDF_field
+Fan:OnOff,PSZ-AC:3 FAN,Design Electric Power Consumption,W,328.14237154984926,313.19073929897394,True,unmapped_report_or_unchanged_SWH
+Coil:Heating:DX:SingleSpeed,PSZ-AC:3 HEATING COIL,Design Size Rated Air Flow Rate,m3/s,0.2929560208655883,0.279607635928361,True,mapped_IDF_field
+Coil:Heating:DX:SingleSpeed,PSZ-AC:3 HEATING COIL,Design Size Gross Rated Heating Capacity,W,5087.12510826158,4993.691817911748,True,mapped_IDF_field
+Coil:Heating:Fuel,PSZ-AC:3_SUPPHEATCOIL,Design Size Nominal Capacity,W,2214.8735890737953,2241.1908590947965,True,mapped_IDF_field
+Controller:OutdoorAir,PSZ-AC:4_OA_CONTROLLER,Maximum Outdoor Air Flow Rate,m3/s,0.4097175001762754,0.39468622775607404,True,mapped_IDF_field
+Controller:OutdoorAir,PSZ-AC:4_OA_CONTROLLER,Minimum Outdoor Air Flow Rate,m3/s,0.04898770999999999,0.04898770999999999,False,mapped_IDF_field
+Coil:Cooling:DX:SingleSpeed,PSZ-AC:4 HP COOLING COIL,Design Size Rated Air Flow Rate,m3/s,0.4097175001762754,0.39468622775607404,True,mapped_IDF_field
+Coil:Cooling:DX:SingleSpeed,PSZ-AC:4 HP COOLING COIL,Design Size Gross Rated Total Cooling Capacity,W,7696.776124769942,7622.669269264953,True,mapped_IDF_field
+Coil:Cooling:DX:SingleSpeed,PSZ-AC:4 HP COOLING COIL,Design Size Gross Rated Sensible Heat Ratio,,0.8018375866263302,0.7902456529993831,True,mapped_IDF_field
+AirLoopHVAC:UnitaryHeatPump:AirToAir,PSZ-AC:4_UNITARY_PACKAGE_DX,Supply Air Flow Rate,m3/s,0.4097175001762754,0.39468622775607404,True,unmapped_report_or_unchanged_SWH
+AirLoopHVAC:UnitaryHeatPump:AirToAir,PSZ-AC:4_UNITARY_PACKAGE_DX,Supply Air Flow Rate During Heating Operation,m3/s,0.4097175001762754,0.39468622775607404,True,mapped_IDF_field
+AirLoopHVAC:UnitaryHeatPump:AirToAir,PSZ-AC:4_UNITARY_PACKAGE_DX,Supply Air Flow Rate During Cooling Operation,m3/s,0.4097175001762754,0.39468622775607404,True,mapped_IDF_field
+AirLoopHVAC:UnitaryHeatPump:AirToAir,PSZ-AC:4_UNITARY_PACKAGE_DX,Supply Air Flow Rate When No Cooling or Heating is Needed,m3/s,0.4097175001762754,0.39468622775607404,True,mapped_IDF_field
+AirLoopHVAC:UnitaryHeatPump:AirToAir,PSZ-AC:4_UNITARY_PACKAGE_DX,Nominal Heating Capacity,W,7696.776124769942,7622.669269264953,True,unmapped_report_or_unchanged_SWH
+AirLoopHVAC:UnitaryHeatPump:AirToAir,PSZ-AC:4_UNITARY_PACKAGE_DX,Nominal Cooling Capacity,W,7696.776124769942,7622.669269264953,True,unmapped_report_or_unchanged_SWH
+AirLoopHVAC:UnitaryHeatPump:AirToAir,PSZ-AC:4_UNITARY_PACKAGE_DX,Maximum Supply Air Temperature from Supplemental Heater,C,40.0,40.0,False,mapped_IDF_field
+AirLoopHVAC:UnitaryHeatPump:AirToAir,PSZ-AC:4_UNITARY_PACKAGE_DX,Supplemental Heating Coil Nominal Capacity,W,3546.7849544945752,3591.1489851954852,True,unmapped_report_or_unchanged_SWH
+AirLoopHVAC:UnitaryHeatPump:AirToAir,PSZ-AC:4_UNITARY_PACKAGE_DX,Fraction of Supply Air Flow That Goes Through the Controlling Zone,,1.0,1.0,False,unmapped_report_or_unchanged_SWH
+Fan:OnOff,PSZ-AC:4 FAN,Design Size Maximum Flow Rate,m3/s,0.4097175001762754,0.39468622775607404,True,mapped_IDF_field
+Fan:OnOff,PSZ-AC:4 FAN,Design Electric Power Consumption,W,458.9278342055447,442.09118628548106,True,unmapped_report_or_unchanged_SWH
+Coil:Heating:DX:SingleSpeed,PSZ-AC:4 HEATING COIL,Design Size Rated Air Flow Rate,m3/s,0.4097175001762754,0.39468622775607404,True,mapped_IDF_field
+Coil:Heating:DX:SingleSpeed,PSZ-AC:4 HEATING COIL,Design Size Gross Rated Heating Capacity,W,7696.776124769942,7622.669269264953,True,mapped_IDF_field
+Coil:Heating:Fuel,PSZ-AC:4_SUPPHEATCOIL,Design Size Nominal Capacity,W,3546.7849544945752,3591.1489851954852,True,mapped_IDF_field
+Controller:OutdoorAir,PSZ-AC:5_OA_CONTROLLER,Maximum Outdoor Air Flow Rate,m3/s,0.34129833900027967,0.3279730242771482,True,mapped_IDF_field
+Controller:OutdoorAir,PSZ-AC:5_OA_CONTROLLER,Minimum Outdoor Air Flow Rate,m3/s,0.029060140000000005,0.029060140000000005,False,mapped_IDF_field
+Coil:Cooling:DX:SingleSpeed,PSZ-AC:5 HP COOLING COIL,Design Size Rated Air Flow Rate,m3/s,0.34129833900027967,0.3279730242771482,True,mapped_IDF_field
+Coil:Cooling:DX:SingleSpeed,PSZ-AC:5 HP COOLING COIL,Design Size Gross Rated Total Cooling Capacity,W,5952.517347808288,5898.915754384497,True,mapped_IDF_field
+Coil:Cooling:DX:SingleSpeed,PSZ-AC:5 HP COOLING COIL,Design Size Gross Rated Sensible Heat Ratio,,0.8348647032511828,0.8208279251070786,True,mapped_IDF_field
+AirLoopHVAC:UnitaryHeatPump:AirToAir,PSZ-AC:5_UNITARY_PACKAGE_DX,Supply Air Flow Rate,m3/s,0.34129833900027967,0.3279730242771482,True,unmapped_report_or_unchanged_SWH
+AirLoopHVAC:UnitaryHeatPump:AirToAir,PSZ-AC:5_UNITARY_PACKAGE_DX,Supply Air Flow Rate During Heating Operation,m3/s,0.34129833900027967,0.3279730242771482,True,mapped_IDF_field
+AirLoopHVAC:UnitaryHeatPump:AirToAir,PSZ-AC:5_UNITARY_PACKAGE_DX,Supply Air Flow Rate During Cooling Operation,m3/s,0.34129833900027967,0.3279730242771482,True,mapped_IDF_field
+AirLoopHVAC:UnitaryHeatPump:AirToAir,PSZ-AC:5_UNITARY_PACKAGE_DX,Supply Air Flow Rate When No Cooling or Heating is Needed,m3/s,0.34129833900027967,0.3279730242771482,True,mapped_IDF_field
+AirLoopHVAC:UnitaryHeatPump:AirToAir,PSZ-AC:5_UNITARY_PACKAGE_DX,Nominal Heating Capacity,W,5952.517347808288,5898.915754384497,True,unmapped_report_or_unchanged_SWH
+AirLoopHVAC:UnitaryHeatPump:AirToAir,PSZ-AC:5_UNITARY_PACKAGE_DX,Nominal Cooling Capacity,W,5952.517347808288,5898.915754384497,True,unmapped_report_or_unchanged_SWH
+AirLoopHVAC:UnitaryHeatPump:AirToAir,PSZ-AC:5_UNITARY_PACKAGE_DX,Maximum Supply Air Temperature from Supplemental Heater,C,40.0,40.0,False,mapped_IDF_field
+AirLoopHVAC:UnitaryHeatPump:AirToAir,PSZ-AC:5_UNITARY_PACKAGE_DX,Supplemental Heating Coil Nominal Capacity,W,2205.457837768194,2231.7751076862473,True,unmapped_report_or_unchanged_SWH
+AirLoopHVAC:UnitaryHeatPump:AirToAir,PSZ-AC:5_UNITARY_PACKAGE_DX,Fraction of Supply Air Flow That Goes Through the Controlling Zone,,1.0,1.0,False,unmapped_report_or_unchanged_SWH
+Fan:OnOff,PSZ-AC:5 FAN,Design Size Maximum Flow Rate,m3/s,0.34129833900027967,0.3279730242771482,True,mapped_IDF_field
+Fan:OnOff,PSZ-AC:5 FAN,Design Electric Power Consumption,W,382.29098700436185,367.36519588398517,True,unmapped_report_or_unchanged_SWH
+Coil:Heating:DX:SingleSpeed,PSZ-AC:5 HEATING COIL,Design Size Rated Air Flow Rate,m3/s,0.34129833900027967,0.3279730242771482,True,mapped_IDF_field
+Coil:Heating:DX:SingleSpeed,PSZ-AC:5 HEATING COIL,Design Size Gross Rated Heating Capacity,W,5952.517347808288,5898.915754384497,True,mapped_IDF_field
+Coil:Heating:Fuel,PSZ-AC:5_SUPPHEATCOIL,Design Size Nominal Capacity,W,2205.457837768194,2231.7751076862473,True,mapped_IDF_field
+PlantLoop,SWHSYS1,Maximum Loop Flow Rate,m3/s,4.048e-06,4.048e-06,False,unmapped_report_or_unchanged_SWH
+PlantLoop,SWHSYS1,Plant Loop Volume,m3,0.00048576,0.00048576,False,unmapped_report_or_unchanged_SWH
+PlantLoop,SWHSYS1,Design Supply Temperature,C,48.89,48.89,False,unmapped_report_or_unchanged_SWH
+PlantLoop,SWHSYS1,Design Return Temperature,C,43.89,43.89,False,unmapped_report_or_unchanged_SWH
+PlantLoop,SWHSYS1,Sizing Option,C,43.89,43.89,False,unmapped_report_or_unchanged_SWH
+PlantLoop,SWHSYS1,Minimum Loop Flow Rate,m3/s,0.0,0.0,False,unmapped_report_or_unchanged_SWH
+PlantLoop,SWHSYS1,Design Capacity,W,84.95743665747362,84.95743665747362,False,unmapped_report_or_unchanged_SWH
+Pump:ConstantSpeed,SWHSYS1 PUMP,Design Flow Rate,m3/s,4.048e-06,4.048e-06,False,unmapped_report_or_unchanged_SWH
+Pump:ConstantSpeed,SWHSYS1 PUMP,Design Power Consumption,W,1.72991452991453e-08,1.72991452991453e-08,False,unmapped_report_or_unchanged_SWH
+WaterHeater:Mixed,SWHSYS1 WATER HEATER,Use Side Design Flow Rate,m3/s,4.048e-06,4.048e-06,False,unmapped_report_or_unchanged_SWH

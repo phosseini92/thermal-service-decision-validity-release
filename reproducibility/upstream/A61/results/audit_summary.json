@@ -1,0 +1,16 @@
+{
+  "context_rows": 298,
+  "scenario_rows": 828,
+  "paired_mean_rows": 150,
+  "historical_H2_contexts_crosschecked": 72,
+  "SR2_tie_rows_checked": 286,
+  "epsilon_C": [
+    0,
+    0.1,
+    0.25,
+    0.5,
+    1.0,
+    2.0
+  ],
+  "scope": "postprocessing of archived supplied-load profiles; not independent field validation, convergence, or full optimizer rerun"
+}

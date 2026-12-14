@@ -1,0 +1,7 @@
+city,event,start_LST,end_LST,recovery_end_LST,runs,selection,source
+Phoenix,H1,2024-07-08 08:00:00,2024-07-09 14:00:00,2024-07-11 14:00:00,16,Phoenix maximum mean heat,A12/run_manifest.csv
+Phoenix,H2,2024-08-20 08:00:00,2024-08-21 14:00:00,2024-08-23 14:00:00,16,Phoenix low GHI among above/equal-median heat,A12/run_manifest.csv
+Phoenix,H3,2024-07-17 08:00:00,2024-07-18 14:00:00,2024-07-20 14:00:00,16,Phoenix joint heat/low solar rank,A12/run_manifest.csv
+Houston,H1,2024-07-08 08:00:00,2024-07-09 14:00:00,2024-07-11 14:00:00,16,Phoenix maximum mean heat,A22/run_manifest.csv
+Houston,H2,2024-08-20 08:00:00,2024-08-21 14:00:00,2024-08-23 14:00:00,16,Phoenix low GHI among above/equal-median heat,A22/run_manifest.csv
+Houston,H3,2024-07-17 08:00:00,2024-07-18 14:00:00,2024-07-20 14:00:00,16,Phoenix joint heat/low solar rank,A22/run_manifest.csv

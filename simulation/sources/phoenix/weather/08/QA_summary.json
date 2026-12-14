@@ -1,0 +1,53 @@
+{
+  "n": 720,
+  "local_first": "2024-08-01 00:00:00-07:00",
+  "local_last_interval_start": "2024-08-30 23:00:00-07:00",
+  "raw_nasa_hours": 744,
+  "A_mean_c": 36.69936574808761,
+  "B_mean_c": 34.47577777777777,
+  "A_min_c": 26.700000000000003,
+  "A_max_c": 46.61,
+  "B_min_c": 24.475,
+  "B_max_c": 45.925,
+  "bias_B_minus_A_c": -2.2235879703098282,
+  "mae_c": 2.9780982022814215,
+  "rmse_c": 3.619854440162731,
+  "above_46_111_A": 2,
+  "above_46_111_B": 0,
+  "ghi_kwh_m2": 205.52451000000002,
+  "dni_kwh_m2": 221.76023999999998,
+  "dhi_kwh_m2": 50.19507,
+  "night_nonzero_solar_hours": 0,
+  "closure_mae_wh_m2": 4.634693247827342,
+  "closure_max_abs_wh_m2": 90.54039904850421,
+  "wind_direction_proxy_hours": 92,
+  "cloud_fallback_hours": 3,
+  "cloud_layer_proxy_hours": 3,
+  "cloud_default_hours": 0,
+  "dhi_exceeds_ghi_hours": 7,
+  "dhi_correction_max_Wh_m2": 2.2600000000000002,
+  "dhi_correction_total_Wh_m2": 12.9,
+  "solar_closure_abs_gt_50_hours": 8,
+  "pressure_bracket_gt_120_min": 0,
+  "cloud_offset_gt_60_min": 2,
+  "rain_missing_hours": 2,
+  "rain_nonzero_reported_hours": 7,
+  "pressure_min_pa": 96616.0,
+  "pressure_max_pa": 97740.0,
+  "ir_A_range": [
+    378.5539598415346,
+    520.2683678769425
+  ],
+  "ir_B_range": [
+    364.7894960134762,
+    513.1937563145596
+  ],
+  "files": {
+    "72278023183.csv": "731fe6f8cbd06aee799bf88dc2f4b89e6396b297ada7c13b500900901701ad05",
+    "Phoenix_202408.json": "e39f712a8ec68782274c932834a1ceb967ebc57408d17c57f8fb5d6017d465ac",
+    "Phoenix_2024_0801-30_A_NOAA_informed.epw": "b010cca03da1c09e5e65814182f58b859eff87715e91a74a39e05a964493641f",
+    "Phoenix_2024_0801-30_B_NASA_based_hybrid.epw": "bc1650b06457d66fb4c5be0155db1cd6eb5b0e812b3182d50312a16d0de7d64f"
+  },
+  "status": "Static candidate checks only; EnergyPlus not executed.",
+  "leap_year_observed": true
+}

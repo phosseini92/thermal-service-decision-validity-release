@@ -1,0 +1,84 @@
+{
+  "stage": "v0.4.2-A.0.4",
+  "status": "protocol frozen before new intervention outcomes; technical acquisition/runtime gate pending",
+  "source_standard": "DOE PNNL ASHRAE 90.1-2016 EnergyPlus 22.1; execution 26.1",
+  "primary_cases": {
+    "C1": "frozen Tucson-derived Small Office / Phoenix weather",
+    "C2": "same physical Small Office and fixed sizing / Houston weather",
+    "C3": "Tucson Retail prototype, conditional on IDF and runtime QA / Phoenix weather",
+    "C4": "same physical Retail and fixed sizing / Houston weather"
+  },
+  "case_selection": "Retail nominated before new outcomes because independent packaged equipment, different geometry, load distribution and entry zone; no substitution after outcomes. 2A climate-adapted prototypes secondary only; report envelope, site and sizing differences separately. If incompatible, pause Retail, keep Office two-climate evidence, no topology replacement or extra archetype without documented pre-outcome amendment.",
+  "weather": {
+    "year": 2024,
+    "months": [
+      6,
+      7,
+      8
+    ],
+    "simulation_window": "first 30 days each selected month; actual calendar and weekdays; LST no DST",
+    "candidate_days": "8 through 27 inclusive, Monday through Thursday, 08:00 LST, 30h event + 48h recovery",
+    "selection": "Phoenix weather-only ranking among paired eligible months; H1 maximum mean NOAA dry bulb during event; H2 minimum NASA GHI among above-or-equal-median mean T; H3 maximum equally weighted percentile ranks of heat and low solar among above-or-equal-median mean T; sequential H1,H2,H3, 7 days minimum start separation, earliest ties; no building output used",
+    "houston": "same 3 local-standard calendar starts, independently computed weather; no claim these are local extreme heat events; report Houston seasonal temperature ranks",
+    "A": "NOAA-informed meteorology plus NASA solar",
+    "B": "NASA hybrid meteorology, same NASA solar, auxiliary NOAA fields; not independent weather replicates",
+    "missing": "fail closed on invalid raw dates or no eligible triple; no replacement based on intervention outcomes; full EPW QA required before run; if a selected weather file fails QA, document blocker and amendment before any intervention runs"
+  },
+  "policy": {
+    "office": "exact archived controls, fixed4/6/8 and adaptive4/6/8, plus sham for QA; change calendar/site weather inputs only, retain fixed rated capacities and existing sizing repair; release availability after 30h",
+    "retail": "map actual independently switchable cooling devices to zones, retain stock equipment, check actual fan and coil limits; use same fixed maximal-subset fairness rule and causal warmest-first allocator with variable device count; deterministic lexical coil ordering unless original Office order retained; 5% reservation margin; HVAC budgets 4/6/8 kW times R_retail/R_office, with R the sum of all coil and fan upper reservations using one common dry-site sizing, rounded up to integer W; no assumed cooling of entry; do not run if unsupported equipment or availability control fails",
+    "office_total_reserved_kW": 12.527,
+    "QA": "no severe/fatal; report recurring warnings; verify same fixed sizing and nonintervention loads, sham and pre-event equivalence, actual 10-min coil+fan <= cap, disabled coil output zero, adaptive previous timestep temperature only and commands verified; no instantaneous or microgrid stability claim"
+  },
+  "thermal": {
+    "primary": "maximum across all occupiable service zones including Retail entry if scorecard and IDF confirm it is a service space; no exclusion based on temperature; Office attic excluded",
+    "mean": "floor area weighted over identical service zone set, with multipliers",
+    "threshold_primary_C": 35,
+    "threshold_sensitivity_C": [
+      32,
+      38
+    ],
+    "timesteps_per_hour": 6,
+    "event_steps": 180,
+    "recovery_steps": 288,
+    "note": "dry bulb diagnostic thresholds, no health or humidity safety claim; Houston RH/dew point and latent cooling diagnostics; report secondary retail sales+storage excluding entry if confirmed heating/ventilation only, not replacement of primary"
+  },
+  "electrical": {
+    "boundaries": [
+      "grid_restored_30h",
+      "extended_island_78h"
+    ],
+    "same_in_all_four_thermal_cells": true,
+    "facility_load": "gross whole facility electricity; restore HVAC availability after 30h even in extended island",
+    "eta_charge": 0.95,
+    "eta_discharge": 0.95,
+    "soc_min": 0.1,
+    "soc_initial": 0.9,
+    "soc_max": 0.9,
+    "EENS_tolerance_kWh": 1e-07,
+    "roof_fraction": [
+      0.1,
+      0.2,
+      0.6
+    ],
+    "roof": "actual net exposed roof area; preserve existing orientation groups on pitched roof; horizontal H bin for flat roof, collapse duplicate layouts, do not invent orientations or rack tilt; 20% module efficiency; prior AC conversion unchanged",
+    "office_grid": "2.5 kWp increments plus geometry endpoints; BESS 0-30 kW step 2.5, 0-400 kWh step 1; P=0 iff E=0",
+    "retail_grid": "same normalized grid scaled by conditioned floor-area ratio Retail/Office for PV increment and BESS bounds and increments, full geometry endpoint retained; per-building actual capacities; report grid sensitivity separately, no expansion after observing infeasibility"
+  },
+  "economics": {
+    "scenario": "30-year discounted asset cost; real 2025 USD",
+    "PV_USD_per_kWp": 2344,
+    "PV_OandM_USD_per_kWp_year": 25,
+    "BESS_USD_per_kW": 705,
+    "BESS_USD_per_kWh": 616,
+    "BESS_OandM_fraction": 0.04,
+    "replacement_year": 15,
+    "discount_real": 0.05,
+    "scope": "not annual operational LCC; cost extrapolation and replacement uncertainties retained"
+  },
+  "factorial": "F00 mean/event, F10 max/event, F01 mean/cycle, F11 max/cycle. Identical electrical feasibility. M_J=(F10 intersection F01) minus F11. Report all four exclusive false-feasibility parts, counts per policy and normalized by eligible denominator. Define joint-only selected if relaxed optimum belongs to M_J, and compare F11 optimum; no regret for infeasible selections. Report tied optimum sets, tie breaking lexicographic policy then capacities, no claim selection distortion if tied valid design exists; count feasibility effect separately from economic effects.",
+  "mechanism_metrics": "phase/zone/time max, spatial spread, delay after release, temperature exceedance duration and degree-hours, HVAC delivered sensible/latent cooling by zone and coil/fan electricity, availability commands, surface convection and internal gains where output available, pre-event and post-event temperatures; matched fixed/adaptive comparisons are policy effects, not attribution to thermal mass without energy balance/counterfactual. Report sensitivity to 0.05,0.10,0.25 C near-threshold tolerance without replacing frozen thresholds.",
+  "holdout": "A03S archived July and joint F11 selected designs frozen separately for prospective replay on Phoenix 2024; no resize/control changes; reserve designs from exact v0.4.1 file needed before run, not reconstructed or claimed frozen; distinguish reoptimization for factorial analysis from frozen design holdout; all failures retained; no use of new outcomes for calibration",
+  "gate": "Retain A03S H1/H2/H3. H1 at least one independent new event/case with M_J nonempty. H2 at least one independent joint-only selected violation or material selection change caused by joint evaluation; report primary 35 separately from 32/38. H3 physical driver evidence, not just algebra. If no independent occurrence or design effect, narrow claims; no new tuning, no event substitution, no claim universal or probabilistic. Novelty gate still conditional on prior art.",
+  "scope_exclusions": "No CADCA tuning, new HVAC technology, new thermal model, BIPV thermal benefit, annual operating LCC, field-validation or health-safety claim. Roof PV+BESS primary. Existing BIPV evidence supplemental."
+}

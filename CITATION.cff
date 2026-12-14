@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use these research artifacts, cite the authors and the version-specific DOI once published."
+title: "Thermal-service specification and PV–battery investment decision validity: computational research artifacts"
+type: software
+authors:
+  - family-names: Hosseini
+    given-names: Parisa
+    orcid: "https://orcid.org/0009-0009-0168-8912"
+    affiliation: "Independent Researcher, Built Environment and Renewable Energy Systems, Iran"
+  - family-names: Hosseini
+    given-names: Reza
+    affiliation: "Independent Researcher, Iran"
+version: "0.4.2-rc.2"
+keywords:
+  - building energy resilience
+  - thermal-service specification
+  - PV-battery sizing
+  - decision validity
+  - computational reproducibility

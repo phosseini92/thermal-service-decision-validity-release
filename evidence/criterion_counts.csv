@@ -1,0 +1,7 @@
+city,threshold_C,contexts,selected,invalid,full_selected
+Houston,32,24,20,14,19
+Houston,35,24,20,8,20
+Houston,38,24,20,0,20
+Phoenix,32,24,20,9,19
+Phoenix,35,24,20,15,20
+Phoenix,38,24,20,8,20

@@ -1,0 +1,10 @@
+PASS: raw weather hashes 8/8; frozen event selector output files 3/3 byte-identical.
+PASS: original v0.4.1 archive integrity and 13/13 manifest entries; original engineering reserve CSV copied unmodified.
+PASS: 26/26 E1 source manifest entries; A04 protocol/selector/frozen nominal designs and A02 decision core exact archived byte matches.
+PASS: 4 EPWs, 720 hourly rows each, 35 EPW fields, 2024 LST calendar, no DST, physically valid primary meteorology, shared radiation, DHI<=GHI.
+PASS: 24 IDFs and 48 run combinations, exact non-calendar objects preserved except reporting additions, 48 input hash pairs checked.
+PASS: Python syntax compilation; historical post-run QA regression 16/16 archived August 2023 runs (extra diagnostic extraction disabled); replay function 296 rows from archived v0.4.1 profiles.
+PENDING: actual EnergyPlus 26.1 2024 execution, new reporting diagnostics availability, post-run QA, independent factorial/novelty test. No new simulation result claimed.
+
+R1 PASS: original returned run manifest, protocol, and SHA256SUMS match original package; all original 80 hashes verified. Four EPW headers corrected, all 2,880 hourly records byte-identical. 24 IDFs, frozen designs and protocol unchanged. R1 static checks rerun; EnergyPlus runtime QA pending.
+R1 PASS: rebuild of all four EPWs from original raw data produces byte-identical corrected files; static_checks.py exit 0. No new EnergyPlus run executed in this environment.

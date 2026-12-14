@@ -1,0 +1,5 @@
+city,condition,rows,passed,electrical_pass,thermal_pass
+Houston,combined_stress,222,13,13,222
+Houston,nominal,222,84,84,222
+Phoenix,combined_stress,222,49,49,222
+Phoenix,nominal,222,176,176,222

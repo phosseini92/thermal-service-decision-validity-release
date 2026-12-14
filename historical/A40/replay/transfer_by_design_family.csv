@@ -1,0 +1,11 @@
+,,,,feasible_P,feasible_P,feasible_H,feasible_H
+,,,,sum,count,sum,count
+source,training,mode,condition,,,,
+A03S_nominal,July,nominal,combined_stress,4,84,0,84
+A03S_nominal,July,nominal,nominal,49,84,25,84
+A03S_nominal,July+August,nominal,combined_stress,17,84,2,84
+A03S_nominal,July+August,nominal,nominal,76,84,33,84
+v041,July+August,combined_reserve,combined_stress,23,24,11,24
+v041,July+August,combined_reserve,nominal,24,24,15,24
+v041,July+August,nominal,combined_stress,5,30,0,30
+v041,July+August,nominal,nominal,27,30,11,30

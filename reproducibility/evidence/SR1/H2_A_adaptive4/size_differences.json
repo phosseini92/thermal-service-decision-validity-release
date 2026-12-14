@@ -1,0 +1,87 @@
+[
+  {
+    "key": [
+      "AirTerminal:SingleDuct:ConstantVolume:NoReheat",
+      "CORE_ZN DIRECT AIR",
+      "Design Size Maximum Air Flow Rate",
+      "m3/s"
+    ],
+    "old": [
+      0.3431474669930586,
+      null
+    ],
+    "new": [
+      0.3431913694729729,
+      null
+    ],
+    "reported_design_only": true
+  },
+  {
+    "key": [
+      "AirTerminal:SingleDuct:ConstantVolume:NoReheat",
+      "PERIMETER_ZN_1 DIRECT AIR",
+      "Design Size Maximum Air Flow Rate",
+      "m3/s"
+    ],
+    "old": [
+      0.3991409253368075,
+      null
+    ],
+    "new": [
+      0.3992000269005079,
+      null
+    ],
+    "reported_design_only": true
+  },
+  {
+    "key": [
+      "AirTerminal:SingleDuct:ConstantVolume:NoReheat",
+      "PERIMETER_ZN_2 DIRECT AIR",
+      "Design Size Maximum Air Flow Rate",
+      "m3/s"
+    ],
+    "old": [
+      0.279607635928361,
+      null
+    ],
+    "new": [
+      0.2795400953107434,
+      null
+    ],
+    "reported_design_only": true
+  },
+  {
+    "key": [
+      "AirTerminal:SingleDuct:ConstantVolume:NoReheat",
+      "PERIMETER_ZN_3 DIRECT AIR",
+      "Design Size Maximum Air Flow Rate",
+      "m3/s"
+    ],
+    "old": [
+      0.39468622775607404,
+      null
+    ],
+    "new": [
+      0.3947228229733644,
+      null
+    ],
+    "reported_design_only": true
+  },
+  {
+    "key": [
+      "AirTerminal:SingleDuct:ConstantVolume:NoReheat",
+      "PERIMETER_ZN_4 DIRECT AIR",
+      "Design Size Maximum Air Flow Rate",
+      "m3/s"
+    ],
+    "old": [
+      0.32797302427714814,
+      null
+    ],
+    "new": [
+      0.3279972697195522,
+      null
+    ],
+    "reported_design_only": true
+  }
+]

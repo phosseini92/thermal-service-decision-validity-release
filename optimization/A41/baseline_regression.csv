@@ -1,0 +1,3 @@
+city,rows,feasible,max_cost_difference,max_tie_difference
+Phoenix,288,238,5.820766091346741e-11,0.0
+Houston,288,238,5.820766091346741e-11,0.0

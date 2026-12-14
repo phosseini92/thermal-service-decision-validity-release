@@ -1,0 +1,7 @@
+# Security qualification — release HOLD
+
+Historical lock (`qualification/reference_requirements.txt`) preserves the exact original environment, not a recommendation to install vulnerable versions. GitHub Reviewed advisories CVE-2026-112403 (critical), CVE-2026-112392 (high) and CVE-2026-112394 affect Pillow <=12.3.0 and identify 13.0.0 as patched: https://github.com/advisories/GHSA-8g5g-8vmr-9782 ; https://github.com/advisories/GHSA-27h8-gf7j-v5hc ; https://github.com/advisories/GHSA-4558-3h8r-v8xp . Fonttools 4.69.1 includes the WOFF decompression fix documented in the project release notes https://github.com/fonttools/fonttools/releases . The proposed lock `requirements.release.txt` updates these two packages; it has not yet been installed or tested.
+
+A full live dependency vulnerability check is required before publication. The local environment could not reach api.osv.dev. The workflow performs a separate pip-audit against the proposed lock; any failure or missing report blocks release. It does not certify native bundled C libraries, Python/OS patch status or EnergyPlus security. Use only trusted, hash-verified research inputs; do not open arbitrary uploaded images or fonts with the historical environment. Review dependency licenses and any remaining advisories before release.
+
+The privacy scan covers reachable local Git objects, not remote caches or hidden GitHub objects. Pattern matches are not proof of absence of secrets. The public candidate has a new history, and the private research repository must not be switched to public.

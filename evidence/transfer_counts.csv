@@ -1,0 +1,18 @@
+source,threshold_C,failure_class,n
+Houston,32,Electrical + conditional thermal violation,3
+Houston,32,Electrical only,5
+Houston,32,Thermal only,11
+Houston,35,Electrical + conditional thermal violation,5
+Houston,35,Electrical only,2
+Houston,35,Retained,1
+Houston,35,Thermal only,12
+Houston,38,Electrical + conditional thermal violation,1
+Houston,38,Electrical only,6
+Houston,38,Retained,5
+Houston,38,Thermal only,8
+Phoenix,32,Electrical only,15
+Phoenix,32,Retained,4
+Phoenix,35,Electrical only,18
+Phoenix,35,Retained,2
+Phoenix,38,Electrical only,17
+Phoenix,38,Retained,3

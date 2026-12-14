@@ -1,0 +1,151 @@
+{
+  "status": "COMPLETED_FOCUSED_R2_DIAGNOSTICS",
+  "scope": "original R2 H2, not coupled R3",
+  "historical_G2": "FAIL_PRESERVED",
+  "runs": {
+    "H2_A_control": {
+      "status": "PASS_NATIVE_QA",
+      "sizing_design_report_differences": 5,
+      "zone_max_aligned_delta_C": 0.8616303208150455,
+      "old_warm_cycle_C": 29.440002166446654,
+      "new_aligned_warm_cycle_C": 29.440033118797132,
+      "new_native_warm_cycle_C": 29.440058081711847,
+      "facility_max_aligned_delta_kW": 0.6718827742998883,
+      "old_outage_kWh": 327.7420430559536,
+      "new_outage_kWh": 327.4609877297667,
+      "old_cycle_kWh": 775.8826218700924,
+      "new_cycle_kWh": 775.1354520609697,
+      "PV_unit_energy_delta_kWh_per_kWp": {
+        "E": -0.013530731453698763,
+        "N": -0.016622927166785928,
+        "S": -0.01870983008051752,
+        "W": -0.024222652175403425
+      },
+      "PV_native_vs_original_grid_formula_kWh_per_kWp": {
+        "E": -0.00020249241085323888,
+        "N": -0.00013829155344069477,
+        "S": -0.00019476056926492902,
+        "W": -0.00019014988657417575
+      }
+    },
+    "H2_A_sham": {
+      "status": "PASS_NATIVE_QA",
+      "sizing_design_report_differences": 5,
+      "zone_max_aligned_delta_C": 0.8616303208150455,
+      "old_warm_cycle_C": 29.440002166446654,
+      "new_aligned_warm_cycle_C": 29.440033118797132,
+      "new_native_warm_cycle_C": 29.440058081711847,
+      "facility_max_aligned_delta_kW": 0.6718827742998883,
+      "old_outage_kWh": 327.7420430559536,
+      "new_outage_kWh": 327.4609877297667,
+      "old_cycle_kWh": 775.8826218700924,
+      "new_cycle_kWh": 775.1354520609697,
+      "changed_outage_command_blocks": 0
+    },
+    "H2_B_control": {
+      "status": "PASS_NATIVE_QA",
+      "sizing_design_report_differences": 5,
+      "zone_max_aligned_delta_C": 0.6039148164237602,
+      "old_warm_cycle_C": 29.439972033109875,
+      "new_aligned_warm_cycle_C": 29.440045188467643,
+      "new_native_warm_cycle_C": 29.440049246468522,
+      "facility_max_aligned_delta_kW": 2.0850747722340124,
+      "old_outage_kWh": 325.40431110322953,
+      "new_outage_kWh": 325.182097795715,
+      "old_cycle_kWh": 775.7523689468627,
+      "new_cycle_kWh": 775.0923247649911,
+      "PV_unit_energy_delta_kWh_per_kWp": {
+        "E": -0.013960260839073868,
+        "N": -0.016673743370681393,
+        "S": -0.01876128966480195,
+        "W": -0.023913884763196336
+      },
+      "PV_native_vs_original_grid_formula_kWh_per_kWp": {
+        "E": -0.00020249241084968617,
+        "N": -0.00013829155343714206,
+        "S": -0.00019476056926492902,
+        "W": -0.00019014988657772847
+      }
+    },
+    "H2_B_sham": {
+      "status": "PASS_NATIVE_QA",
+      "sizing_design_report_differences": 5,
+      "zone_max_aligned_delta_C": 0.6039148164237602,
+      "old_warm_cycle_C": 29.439972033109875,
+      "new_aligned_warm_cycle_C": 29.440045188467643,
+      "new_native_warm_cycle_C": 29.440049246468522,
+      "facility_max_aligned_delta_kW": 2.0850747722340124,
+      "old_outage_kWh": 325.40431110322953,
+      "new_outage_kWh": 325.182097795715,
+      "old_cycle_kWh": 775.7523689468627,
+      "new_cycle_kWh": 775.0923247649911,
+      "changed_outage_command_blocks": 0
+    },
+    "H2_A_cap4": {
+      "status": "PASS_NATIVE_QA",
+      "sizing_design_report_differences": 5,
+      "zone_max_aligned_delta_C": 1.928386369410653,
+      "old_warm_cycle_C": 35.155594301987236,
+      "new_aligned_warm_cycle_C": 35.21991444576281,
+      "new_native_warm_cycle_C": 35.23444310127435,
+      "facility_max_aligned_delta_kW": 1.5610066763660697,
+      "old_outage_kWh": 213.97456470206808,
+      "new_outage_kWh": 215.14543108380803,
+      "old_cycle_kWh": 688.7039669628995,
+      "new_cycle_kWh": 691.9010210323846,
+      "changed_outage_command_blocks": 0,
+      "native_cap_peak_kW": 3.5638689417740403
+    },
+    "H2_A_adaptive4": {
+      "status": "PASS_NATIVE_QA",
+      "sizing_design_report_differences": 5,
+      "zone_max_aligned_delta_C": 5.323631448801091,
+      "old_warm_cycle_C": 35.189049514433,
+      "new_aligned_warm_cycle_C": 35.236355109467056,
+      "new_native_warm_cycle_C": 35.28509005489496,
+      "facility_max_aligned_delta_kW": 3.7460740573407865,
+      "old_outage_kWh": 213.80322336837727,
+      "new_outage_kWh": 214.88886344716616,
+      "old_cycle_kWh": 687.9808799699586,
+      "new_cycle_kWh": 691.2674108567603,
+      "changed_outage_command_blocks": 99,
+      "native_cap_peak_kW": 3.5678972189995
+    },
+    "H2_B_cap4": {
+      "status": "PASS_NATIVE_QA",
+      "sizing_design_report_differences": 5,
+      "zone_max_aligned_delta_C": 1.6120181231322874,
+      "old_warm_cycle_C": 35.14779082574841,
+      "new_aligned_warm_cycle_C": 35.21226700323788,
+      "new_native_warm_cycle_C": 35.224560615611466,
+      "facility_max_aligned_delta_kW": 2.401336752311787,
+      "old_outage_kWh": 214.53121715667976,
+      "new_outage_kWh": 215.94156770471773,
+      "old_cycle_kWh": 688.3595076453802,
+      "new_cycle_kWh": 691.6081849239087,
+      "changed_outage_command_blocks": 0,
+      "native_cap_peak_kW": 3.5978730601508606
+    },
+    "H2_B_adaptive4": {
+      "status": "PASS_NATIVE_QA",
+      "sizing_design_report_differences": 5,
+      "zone_max_aligned_delta_C": 5.019239345143127,
+      "old_warm_cycle_C": 35.17670248016643,
+      "new_aligned_warm_cycle_C": 35.22850765455476,
+      "new_native_warm_cycle_C": 35.273486324812545,
+      "facility_max_aligned_delta_kW": 3.838066744341617,
+      "old_outage_kWh": 214.53568101801068,
+      "new_outage_kWh": 215.69675999556026,
+      "old_cycle_kWh": 687.8158786551148,
+      "new_cycle_kWh": 691.6113630668451,
+      "changed_outage_command_blocks": 48,
+      "native_cap_peak_kW": 3.600350195093274
+    }
+  },
+  "errors": {},
+  "global_decision": "UNDETERMINED",
+  "native_execution": 8,
+  "engine_version": "EnergyPlus, Version 26.1.0-6f2e40d102",
+  "tested_policy_minima": 18,
+  "fixed_selection_scope": "H2 only; multi-event selections not fully retested; other policies unresolved"
+}

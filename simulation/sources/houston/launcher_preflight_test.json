@@ -1,0 +1,5 @@
+{
+  "status": "PASS_EXPECTED_FAIL_CLOSED",
+  "native_runs": 0,
+  "note": "Missing engine after successful source integrity and historical optimization preflight produced a readable results ZIP."
+}

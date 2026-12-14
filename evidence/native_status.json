@@ -1,0 +1,97 @@
+{
+  "status": "PASS_BOUNDED_NATIVE_REPRODUCTION",
+  "environment": {
+    "python": "3.13.17 (v3.13.17:64e080d3815, Oct 21 2026, 07:24:09) [Clang 21.0.0 (clang-2100.1.1.101)]",
+    "platform": "macOS-26.6-arm64-arm-64bit-Mach-O",
+    "numpy": "2.5.5"
+  },
+  "cases": [
+    {
+      "city": "Phoenix",
+      "event": "H2",
+      "weather": "A",
+      "policy": "control",
+      "minutes": 10,
+      "idf_sha256": "bfbb9488b9b747ae7ece714624b8cf8d58ac8c11a1d5f034c8ee85367a5c3161",
+      "epw_sha256": "b010cca03da1c09e5e65814182f58b859eff87715e91a74a39e05a964493641f"
+    },
+    {
+      "city": "Phoenix",
+      "event": "H2",
+      "weather": "A",
+      "policy": "adaptive4",
+      "minutes": 10,
+      "idf_sha256": "81c77323c6389b0eb12523f37ef3c4ea9f49d1f1c5949ff6ea5f3e0e61f12c79",
+      "epw_sha256": "b010cca03da1c09e5e65814182f58b859eff87715e91a74a39e05a964493641f"
+    },
+    {
+      "city": "Houston",
+      "event": "H2",
+      "weather": "A",
+      "policy": "control",
+      "minutes": 10,
+      "idf_sha256": "96611816a1027b7fdd087952681b99d106e0dc1edbc48c6e297d7b5b7519f4c5",
+      "epw_sha256": "f5fb1638c51f43879c7a290bc3a1910f5a4900a7915a77273d79151d648bd87d"
+    },
+    {
+      "city": "Houston",
+      "event": "H2",
+      "weather": "A",
+      "policy": "adaptive4",
+      "minutes": 10,
+      "idf_sha256": "2b67a454192fabe236498870468631519e62a56f3c699f8bd2eca2a01a44dd60",
+      "epw_sha256": "f5fb1638c51f43879c7a290bc3a1910f5a4900a7915a77273d79151d648bd87d"
+    },
+    {
+      "city": "Houston",
+      "event": "H2",
+      "weather": "A",
+      "policy": "control",
+      "minutes": 5,
+      "idf_sha256": "094acf1fd866c06f2ec8b1d2954de99ec7cb29dabbf7ed7ecebab9397aa78d2b",
+      "epw_sha256": "f5fb1638c51f43879c7a290bc3a1910f5a4900a7915a77273d79151d648bd87d"
+    },
+    {
+      "city": "Houston",
+      "event": "H2",
+      "weather": "A",
+      "policy": "adaptive4",
+      "minutes": 5,
+      "idf_sha256": "880d85032295e786808a697c01d2a97ab2ab4c6b0b5f28e9736fad45c3edc46d",
+      "epw_sha256": "f5fb1638c51f43879c7a290bc3a1910f5a4900a7915a77273d79151d648bd87d"
+    }
+  ],
+  "runs": [
+    {
+      "case": "Phoenix_H2_A_control_10min",
+      "status": "PASS",
+      "audit_returncode": 0
+    },
+    {
+      "case": "Phoenix_H2_A_adaptive4_10min",
+      "status": "PASS",
+      "audit_returncode": 0
+    },
+    {
+      "case": "Houston_H2_A_control_10min",
+      "status": "PASS",
+      "audit_returncode": 0
+    },
+    {
+      "case": "Houston_H2_A_adaptive4_10min",
+      "status": "PASS",
+      "audit_returncode": 0
+    },
+    {
+      "case": "Houston_H2_A_control_5min",
+      "status": "PASS",
+      "audit_returncode": 0
+    },
+    {
+      "case": "Houston_H2_A_adaptive4_5min",
+      "status": "PASS",
+      "audit_returncode": 0
+    }
+  ],
+  "engine": "EnergyPlus, Version 26.1.0-6f2e40d102\n"
+}

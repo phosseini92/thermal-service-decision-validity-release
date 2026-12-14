@@ -1,0 +1,4 @@
+dataset,n_reference_optima,n_positive_battery,n_over_8h,min_h,median_h,max_h
+dev,42,42,32,6.8,10.521428571428572,30.16
+phx,59,59,44,5.92,11.2,30.96
+hou,59,59,43,3.6,10.16,30.8

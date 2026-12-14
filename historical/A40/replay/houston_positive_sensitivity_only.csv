@@ -1,0 +1,6 @@
+events,roof_fraction,boundary,base_threshold_C,delta_C,threshold_C,joint_only
+H3,0.1,grid_restored,32,-0.05,31.95,12957
+H3,0.2,extended_island,32,-0.05,31.95,1040
+H3,0.2,grid_restored,32,-0.05,31.95,29957
+H3,0.6,extended_island,32,-0.05,31.95,45960
+H3,0.6,grid_restored,32,-0.05,31.95,114793

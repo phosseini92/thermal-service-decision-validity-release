@@ -1,0 +1,1242 @@
+[
+  [
+    "AirTerminal:SingleDuct:ConstantVolume:NoReheat",
+    "CORE_ZN DIRECT AIR",
+    "Design Size Maximum Air Flow Rate",
+    0.3562108745521185,
+    "m3/s",
+    null
+  ],
+  [
+    "AirTerminal:SingleDuct:ConstantVolume:NoReheat",
+    "PERIMETER_ZN_1 DIRECT AIR",
+    "Design Size Maximum Air Flow Rate",
+    0.41709060843118473,
+    "m3/s",
+    null
+  ],
+  [
+    "AirTerminal:SingleDuct:ConstantVolume:NoReheat",
+    "PERIMETER_ZN_2 DIRECT AIR",
+    "Design Size Maximum Air Flow Rate",
+    0.2929560208655883,
+    "m3/s",
+    null
+  ],
+  [
+    "AirTerminal:SingleDuct:ConstantVolume:NoReheat",
+    "PERIMETER_ZN_3 DIRECT AIR",
+    "Design Size Maximum Air Flow Rate",
+    0.4097175001762754,
+    "m3/s",
+    null
+  ],
+  [
+    "AirTerminal:SingleDuct:ConstantVolume:NoReheat",
+    "PERIMETER_ZN_4 DIRECT AIR",
+    "Design Size Maximum Air Flow Rate",
+    0.34129833900027967,
+    "m3/s",
+    null
+  ],
+  [
+    "AirLoopHVAC",
+    "PSZ-AC:1",
+    "Sum of Air Terminal Maximum Heating Flow Rates",
+    0.3562108745521185,
+    "m3/s",
+    null
+  ],
+  [
+    "AirLoopHVAC",
+    "PSZ-AC:1",
+    "Sum of Air Terminal Minimum Heating Flow Rates",
+    0.3562108745521185,
+    "m3/s",
+    null
+  ],
+  [
+    "AirLoopHVAC",
+    "PSZ-AC:1",
+    "Sum of Air Terminal Maximum Flow Rates",
+    0.3562108745521185,
+    "m3/s",
+    null
+  ],
+  [
+    "AirLoopHVAC",
+    "PSZ-AC:1",
+    "Adjusted Heating Design Air Flow Rate",
+    0.3562108745521185,
+    "m3/s",
+    null
+  ],
+  [
+    "AirLoopHVAC",
+    "PSZ-AC:1",
+    "Adjusted Cooling Design Air Flow Rate",
+    0.3562108745521185,
+    "m3/s",
+    null
+  ],
+  [
+    "AirLoopHVAC",
+    "PSZ-AC:1",
+    "Adjusted Main Design Air Flow Rate",
+    0.3562108745521185,
+    "m3/s",
+    null
+  ],
+  [
+    "AirLoopHVAC",
+    "PSZ-AC:1",
+    "User Heating Air Flow Ratio",
+    1.0,
+    "",
+    null
+  ],
+  [
+    "AirLoopHVAC",
+    "PSZ-AC:1",
+    "Calculated Heating Air Flow Ratio",
+    1.0,
+    "",
+    null
+  ],
+  [
+    "AirLoopHVAC",
+    "PSZ-AC:2",
+    "Sum of Air Terminal Maximum Heating Flow Rates",
+    0.41709060843118473,
+    "m3/s",
+    null
+  ],
+  [
+    "AirLoopHVAC",
+    "PSZ-AC:2",
+    "Sum of Air Terminal Minimum Heating Flow Rates",
+    0.41709060843118473,
+    "m3/s",
+    null
+  ],
+  [
+    "AirLoopHVAC",
+    "PSZ-AC:2",
+    "Sum of Air Terminal Maximum Flow Rates",
+    0.41709060843118473,
+    "m3/s",
+    null
+  ],
+  [
+    "AirLoopHVAC",
+    "PSZ-AC:2",
+    "Adjusted Heating Design Air Flow Rate",
+    0.41709060843118473,
+    "m3/s",
+    null
+  ],
+  [
+    "AirLoopHVAC",
+    "PSZ-AC:2",
+    "Adjusted Cooling Design Air Flow Rate",
+    0.41709060843118473,
+    "m3/s",
+    null
+  ],
+  [
+    "AirLoopHVAC",
+    "PSZ-AC:2",
+    "Adjusted Main Design Air Flow Rate",
+    0.41709060843118473,
+    "m3/s",
+    null
+  ],
+  [
+    "AirLoopHVAC",
+    "PSZ-AC:2",
+    "User Heating Air Flow Ratio",
+    1.0,
+    "",
+    null
+  ],
+  [
+    "AirLoopHVAC",
+    "PSZ-AC:2",
+    "Calculated Heating Air Flow Ratio",
+    1.0,
+    "",
+    null
+  ],
+  [
+    "AirLoopHVAC",
+    "PSZ-AC:3",
+    "Sum of Air Terminal Maximum Heating Flow Rates",
+    0.2929560208655883,
+    "m3/s",
+    null
+  ],
+  [
+    "AirLoopHVAC",
+    "PSZ-AC:3",
+    "Sum of Air Terminal Minimum Heating Flow Rates",
+    0.2929560208655883,
+    "m3/s",
+    null
+  ],
+  [
+    "AirLoopHVAC",
+    "PSZ-AC:3",
+    "Sum of Air Terminal Maximum Flow Rates",
+    0.2929560208655883,
+    "m3/s",
+    null
+  ],
+  [
+    "AirLoopHVAC",
+    "PSZ-AC:3",
+    "Adjusted Heating Design Air Flow Rate",
+    0.2929560208655883,
+    "m3/s",
+    null
+  ],
+  [
+    "AirLoopHVAC",
+    "PSZ-AC:3",
+    "Adjusted Cooling Design Air Flow Rate",
+    0.2929560208655883,
+    "m3/s",
+    null
+  ],
+  [
+    "AirLoopHVAC",
+    "PSZ-AC:3",
+    "Adjusted Main Design Air Flow Rate",
+    0.2929560208655883,
+    "m3/s",
+    null
+  ],
+  [
+    "AirLoopHVAC",
+    "PSZ-AC:3",
+    "User Heating Air Flow Ratio",
+    1.0,
+    "",
+    null
+  ],
+  [
+    "AirLoopHVAC",
+    "PSZ-AC:3",
+    "Calculated Heating Air Flow Ratio",
+    1.0,
+    "",
+    null
+  ],
+  [
+    "AirLoopHVAC",
+    "PSZ-AC:4",
+    "Sum of Air Terminal Maximum Heating Flow Rates",
+    0.4097175001762754,
+    "m3/s",
+    null
+  ],
+  [
+    "AirLoopHVAC",
+    "PSZ-AC:4",
+    "Sum of Air Terminal Minimum Heating Flow Rates",
+    0.4097175001762754,
+    "m3/s",
+    null
+  ],
+  [
+    "AirLoopHVAC",
+    "PSZ-AC:4",
+    "Sum of Air Terminal Maximum Flow Rates",
+    0.4097175001762754,
+    "m3/s",
+    null
+  ],
+  [
+    "AirLoopHVAC",
+    "PSZ-AC:4",
+    "Adjusted Heating Design Air Flow Rate",
+    0.4097175001762754,
+    "m3/s",
+    null
+  ],
+  [
+    "AirLoopHVAC",
+    "PSZ-AC:4",
+    "Adjusted Cooling Design Air Flow Rate",
+    0.4097175001762754,
+    "m3/s",
+    null
+  ],
+  [
+    "AirLoopHVAC",
+    "PSZ-AC:4",
+    "Adjusted Main Design Air Flow Rate",
+    0.4097175001762754,
+    "m3/s",
+    null
+  ],
+  [
+    "AirLoopHVAC",
+    "PSZ-AC:4",
+    "User Heating Air Flow Ratio",
+    1.0,
+    "",
+    null
+  ],
+  [
+    "AirLoopHVAC",
+    "PSZ-AC:4",
+    "Calculated Heating Air Flow Ratio",
+    1.0,
+    "",
+    null
+  ],
+  [
+    "AirLoopHVAC",
+    "PSZ-AC:5",
+    "Sum of Air Terminal Maximum Heating Flow Rates",
+    0.34129833900027967,
+    "m3/s",
+    null
+  ],
+  [
+    "AirLoopHVAC",
+    "PSZ-AC:5",
+    "Sum of Air Terminal Minimum Heating Flow Rates",
+    0.34129833900027967,
+    "m3/s",
+    null
+  ],
+  [
+    "AirLoopHVAC",
+    "PSZ-AC:5",
+    "Sum of Air Terminal Maximum Flow Rates",
+    0.34129833900027967,
+    "m3/s",
+    null
+  ],
+  [
+    "AirLoopHVAC",
+    "PSZ-AC:5",
+    "Adjusted Heating Design Air Flow Rate",
+    0.34129833900027967,
+    "m3/s",
+    null
+  ],
+  [
+    "AirLoopHVAC",
+    "PSZ-AC:5",
+    "Adjusted Cooling Design Air Flow Rate",
+    0.34129833900027967,
+    "m3/s",
+    null
+  ],
+  [
+    "AirLoopHVAC",
+    "PSZ-AC:5",
+    "Adjusted Main Design Air Flow Rate",
+    0.34129833900027967,
+    "m3/s",
+    null
+  ],
+  [
+    "AirLoopHVAC",
+    "PSZ-AC:5",
+    "User Heating Air Flow Ratio",
+    1.0,
+    "",
+    null
+  ],
+  [
+    "AirLoopHVAC",
+    "PSZ-AC:5",
+    "Calculated Heating Air Flow Ratio",
+    1.0,
+    "",
+    null
+  ],
+  [
+    "AirLoopHVAC",
+    "PSZ-AC:1",
+    "Design Supply Air Flow Rate",
+    0.3562108745521185,
+    "m3/s",
+    null
+  ],
+  [
+    "AirLoopHVAC",
+    "PSZ-AC:2",
+    "Design Supply Air Flow Rate",
+    0.41709060843118473,
+    "m3/s",
+    null
+  ],
+  [
+    "AirLoopHVAC",
+    "PSZ-AC:3",
+    "Design Supply Air Flow Rate",
+    0.2929560208655883,
+    "m3/s",
+    null
+  ],
+  [
+    "AirLoopHVAC",
+    "PSZ-AC:4",
+    "Design Supply Air Flow Rate",
+    0.4097175001762754,
+    "m3/s",
+    null
+  ],
+  [
+    "AirLoopHVAC",
+    "PSZ-AC:5",
+    "Design Supply Air Flow Rate",
+    0.34129833900027967,
+    "m3/s",
+    null
+  ],
+  [
+    "Controller:OutdoorAir",
+    "PSZ-AC:1_OA_CONTROLLER",
+    "Maximum Outdoor Air Flow Rate",
+    0.3562108745521185,
+    "m3/s",
+    null
+  ],
+  [
+    "Controller:OutdoorAir",
+    "PSZ-AC:1_OA_CONTROLLER",
+    "Minimum Outdoor Air Flow Rate",
+    0.06462206532,
+    "m3/s",
+    null
+  ],
+  [
+    "Coil:Cooling:DX:SingleSpeed",
+    "PSZ-AC:1 HP COOLING COIL",
+    "Design Size Rated Air Flow Rate",
+    0.3562108745521185,
+    "m3/s",
+    null
+  ],
+  [
+    "Coil:Cooling:DX:SingleSpeed",
+    "PSZ-AC:1 HP COOLING COIL",
+    "Design Size Gross Rated Total Cooling Capacity",
+    7012.97970055517,
+    "W",
+    null
+  ],
+  [
+    "Coil:Cooling:DX:SingleSpeed",
+    "PSZ-AC:1 HP COOLING COIL",
+    "Design Size Gross Rated Sensible Heat Ratio",
+    0.7824338021661872,
+    "",
+    null
+  ],
+  [
+    "AirLoopHVAC:UnitaryHeatPump:AirToAir",
+    "PSZ-AC:1_UNITARY_PACKAGE_DX",
+    "Supply Air Flow Rate",
+    0.3562108745521185,
+    "m3/s",
+    null
+  ],
+  [
+    "AirLoopHVAC:UnitaryHeatPump:AirToAir",
+    "PSZ-AC:1_UNITARY_PACKAGE_DX",
+    "Supply Air Flow Rate During Heating Operation",
+    0.3562108745521185,
+    "m3/s",
+    null
+  ],
+  [
+    "AirLoopHVAC:UnitaryHeatPump:AirToAir",
+    "PSZ-AC:1_UNITARY_PACKAGE_DX",
+    "Supply Air Flow Rate During Cooling Operation",
+    0.3562108745521185,
+    "m3/s",
+    null
+  ],
+  [
+    "AirLoopHVAC:UnitaryHeatPump:AirToAir",
+    "PSZ-AC:1_UNITARY_PACKAGE_DX",
+    "Supply Air Flow Rate When No Cooling or Heating is Needed",
+    0.3562108745521185,
+    "m3/s",
+    null
+  ],
+  [
+    "AirLoopHVAC:UnitaryHeatPump:AirToAir",
+    "PSZ-AC:1_UNITARY_PACKAGE_DX",
+    "Nominal Heating Capacity",
+    7012.97970055517,
+    "W",
+    null
+  ],
+  [
+    "AirLoopHVAC:UnitaryHeatPump:AirToAir",
+    "PSZ-AC:1_UNITARY_PACKAGE_DX",
+    "Nominal Cooling Capacity",
+    7012.97970055517,
+    "W",
+    null
+  ],
+  [
+    "AirLoopHVAC:UnitaryHeatPump:AirToAir",
+    "PSZ-AC:1_UNITARY_PACKAGE_DX",
+    "Maximum Supply Air Temperature from Supplemental Heater",
+    40.0,
+    "C",
+    null
+  ],
+  [
+    "AirLoopHVAC:UnitaryHeatPump:AirToAir",
+    "PSZ-AC:1_UNITARY_PACKAGE_DX",
+    "Supplemental Heating Coil Nominal Capacity",
+    2966.798217362622,
+    "W",
+    null
+  ],
+  [
+    "AirLoopHVAC:UnitaryHeatPump:AirToAir",
+    "PSZ-AC:1_UNITARY_PACKAGE_DX",
+    "Fraction of Supply Air Flow That Goes Through the Controlling Zone",
+    1.0,
+    "",
+    null
+  ],
+  [
+    "Fan:OnOff",
+    "PSZ-AC:1 FAN",
+    "Design Size Maximum Flow Rate",
+    0.3562108745521185,
+    "m3/s",
+    null
+  ],
+  [
+    "Fan:OnOff",
+    "PSZ-AC:1 FAN",
+    "Design Electric Power Consumption",
+    398.99463681276427,
+    "W",
+    null
+  ],
+  [
+    "Coil:Heating:DX:SingleSpeed",
+    "PSZ-AC:1 HEATING COIL",
+    "Design Size Rated Air Flow Rate",
+    0.3562108745521185,
+    "m3/s",
+    null
+  ],
+  [
+    "Coil:Heating:DX:SingleSpeed",
+    "PSZ-AC:1 HEATING COIL",
+    "Design Size Gross Rated Heating Capacity",
+    7012.97970055517,
+    "W",
+    null
+  ],
+  [
+    "Coil:Heating:Fuel",
+    "PSZ-AC:1_SUPPHEATCOIL",
+    "Design Size Nominal Capacity",
+    2966.798217362622,
+    "W",
+    null
+  ],
+  [
+    "Controller:OutdoorAir",
+    "PSZ-AC:2_OA_CONTROLLER",
+    "Maximum Outdoor Air Flow Rate",
+    0.41709060843118473,
+    "m3/s",
+    null
+  ],
+  [
+    "Controller:OutdoorAir",
+    "PSZ-AC:2_OA_CONTROLLER",
+    "Minimum Outdoor Air Flow Rate",
+    0.048987710000000004,
+    "m3/s",
+    null
+  ],
+  [
+    "Coil:Cooling:DX:SingleSpeed",
+    "PSZ-AC:2 HP COOLING COIL",
+    "Design Size Rated Air Flow Rate",
+    0.41709060843118473,
+    "m3/s",
+    null
+  ],
+  [
+    "Coil:Cooling:DX:SingleSpeed",
+    "PSZ-AC:2 HP COOLING COIL",
+    "Design Size Gross Rated Total Cooling Capacity",
+    7818.276110360893,
+    "W",
+    null
+  ],
+  [
+    "Coil:Cooling:DX:SingleSpeed",
+    "PSZ-AC:2 HP COOLING COIL",
+    "Design Size Gross Rated Sensible Heat Ratio",
+    0.8027632744470357,
+    "",
+    null
+  ],
+  [
+    "AirLoopHVAC:UnitaryHeatPump:AirToAir",
+    "PSZ-AC:2_UNITARY_PACKAGE_DX",
+    "Supply Air Flow Rate",
+    0.41709060843118473,
+    "m3/s",
+    null
+  ],
+  [
+    "AirLoopHVAC:UnitaryHeatPump:AirToAir",
+    "PSZ-AC:2_UNITARY_PACKAGE_DX",
+    "Supply Air Flow Rate During Heating Operation",
+    0.41709060843118473,
+    "m3/s",
+    null
+  ],
+  [
+    "AirLoopHVAC:UnitaryHeatPump:AirToAir",
+    "PSZ-AC:2_UNITARY_PACKAGE_DX",
+    "Supply Air Flow Rate During Cooling Operation",
+    0.41709060843118473,
+    "m3/s",
+    null
+  ],
+  [
+    "AirLoopHVAC:UnitaryHeatPump:AirToAir",
+    "PSZ-AC:2_UNITARY_PACKAGE_DX",
+    "Supply Air Flow Rate When No Cooling or Heating is Needed",
+    0.41709060843118473,
+    "m3/s",
+    null
+  ],
+  [
+    "AirLoopHVAC:UnitaryHeatPump:AirToAir",
+    "PSZ-AC:2_UNITARY_PACKAGE_DX",
+    "Nominal Heating Capacity",
+    7818.276110360893,
+    "W",
+    null
+  ],
+  [
+    "AirLoopHVAC:UnitaryHeatPump:AirToAir",
+    "PSZ-AC:2_UNITARY_PACKAGE_DX",
+    "Nominal Cooling Capacity",
+    7818.276110360893,
+    "W",
+    null
+  ],
+  [
+    "AirLoopHVAC:UnitaryHeatPump:AirToAir",
+    "PSZ-AC:2_UNITARY_PACKAGE_DX",
+    "Maximum Supply Air Temperature from Supplemental Heater",
+    40.0,
+    "C",
+    null
+  ],
+  [
+    "AirLoopHVAC:UnitaryHeatPump:AirToAir",
+    "PSZ-AC:2_UNITARY_PACKAGE_DX",
+    "Supplemental Heating Coil Nominal Capacity",
+    3639.0742138793894,
+    "W",
+    null
+  ],
+  [
+    "AirLoopHVAC:UnitaryHeatPump:AirToAir",
+    "PSZ-AC:2_UNITARY_PACKAGE_DX",
+    "Fraction of Supply Air Flow That Goes Through the Controlling Zone",
+    1.0,
+    "",
+    null
+  ],
+  [
+    "Fan:OnOff",
+    "PSZ-AC:2 FAN",
+    "Design Size Maximum Flow Rate",
+    0.41709060843118473,
+    "m3/s",
+    null
+  ],
+  [
+    "Fan:OnOff",
+    "PSZ-AC:2 FAN",
+    "Design Electric Power Consumption",
+    467.18651146812863,
+    "W",
+    null
+  ],
+  [
+    "Coil:Heating:DX:SingleSpeed",
+    "PSZ-AC:2 HEATING COIL",
+    "Design Size Rated Air Flow Rate",
+    0.41709060843118473,
+    "m3/s",
+    null
+  ],
+  [
+    "Coil:Heating:DX:SingleSpeed",
+    "PSZ-AC:2 HEATING COIL",
+    "Design Size Gross Rated Heating Capacity",
+    7818.276110360893,
+    "W",
+    null
+  ],
+  [
+    "Coil:Heating:Fuel",
+    "PSZ-AC:2_SUPPHEATCOIL",
+    "Design Size Nominal Capacity",
+    3639.0742138793894,
+    "W",
+    null
+  ],
+  [
+    "Controller:OutdoorAir",
+    "PSZ-AC:3_OA_CONTROLLER",
+    "Maximum Outdoor Air Flow Rate",
+    0.2929560208655883,
+    "m3/s",
+    null
+  ],
+  [
+    "Controller:OutdoorAir",
+    "PSZ-AC:3_OA_CONTROLLER",
+    "Minimum Outdoor Air Flow Rate",
+    0.029060140000000005,
+    "m3/s",
+    null
+  ],
+  [
+    "Coil:Cooling:DX:SingleSpeed",
+    "PSZ-AC:3 HP COOLING COIL",
+    "Design Size Rated Air Flow Rate",
+    0.2929560208655883,
+    "m3/s",
+    null
+  ],
+  [
+    "Coil:Cooling:DX:SingleSpeed",
+    "PSZ-AC:3 HP COOLING COIL",
+    "Design Size Gross Rated Total Cooling Capacity",
+    5087.12510826158,
+    "W",
+    null
+  ],
+  [
+    "Coil:Cooling:DX:SingleSpeed",
+    "PSZ-AC:3 HP COOLING COIL",
+    "Design Size Gross Rated Sensible Heat Ratio",
+    0.8368971740706564,
+    "",
+    null
+  ],
+  [
+    "AirLoopHVAC:UnitaryHeatPump:AirToAir",
+    "PSZ-AC:3_UNITARY_PACKAGE_DX",
+    "Supply Air Flow Rate",
+    0.2929560208655883,
+    "m3/s",
+    null
+  ],
+  [
+    "AirLoopHVAC:UnitaryHeatPump:AirToAir",
+    "PSZ-AC:3_UNITARY_PACKAGE_DX",
+    "Supply Air Flow Rate During Heating Operation",
+    0.2929560208655883,
+    "m3/s",
+    null
+  ],
+  [
+    "AirLoopHVAC:UnitaryHeatPump:AirToAir",
+    "PSZ-AC:3_UNITARY_PACKAGE_DX",
+    "Supply Air Flow Rate During Cooling Operation",
+    0.2929560208655883,
+    "m3/s",
+    null
+  ],
+  [
+    "AirLoopHVAC:UnitaryHeatPump:AirToAir",
+    "PSZ-AC:3_UNITARY_PACKAGE_DX",
+    "Supply Air Flow Rate When No Cooling or Heating is Needed",
+    0.2929560208655883,
+    "m3/s",
+    null
+  ],
+  [
+    "AirLoopHVAC:UnitaryHeatPump:AirToAir",
+    "PSZ-AC:3_UNITARY_PACKAGE_DX",
+    "Nominal Heating Capacity",
+    5087.12510826158,
+    "W",
+    null
+  ],
+  [
+    "AirLoopHVAC:UnitaryHeatPump:AirToAir",
+    "PSZ-AC:3_UNITARY_PACKAGE_DX",
+    "Nominal Cooling Capacity",
+    5087.12510826158,
+    "W",
+    null
+  ],
+  [
+    "AirLoopHVAC:UnitaryHeatPump:AirToAir",
+    "PSZ-AC:3_UNITARY_PACKAGE_DX",
+    "Maximum Supply Air Temperature from Supplemental Heater",
+    40.0,
+    "C",
+    null
+  ],
+  [
+    "AirLoopHVAC:UnitaryHeatPump:AirToAir",
+    "PSZ-AC:3_UNITARY_PACKAGE_DX",
+    "Supplemental Heating Coil Nominal Capacity",
+    2214.8735890737953,
+    "W",
+    null
+  ],
+  [
+    "AirLoopHVAC:UnitaryHeatPump:AirToAir",
+    "PSZ-AC:3_UNITARY_PACKAGE_DX",
+    "Fraction of Supply Air Flow That Goes Through the Controlling Zone",
+    1.0,
+    "",
+    null
+  ],
+  [
+    "Fan:OnOff",
+    "PSZ-AC:3 FAN",
+    "Design Size Maximum Flow Rate",
+    0.2929560208655883,
+    "m3/s",
+    null
+  ],
+  [
+    "Fan:OnOff",
+    "PSZ-AC:3 FAN",
+    "Design Electric Power Consumption",
+    328.14237154984926,
+    "W",
+    null
+  ],
+  [
+    "Coil:Heating:DX:SingleSpeed",
+    "PSZ-AC:3 HEATING COIL",
+    "Design Size Rated Air Flow Rate",
+    0.2929560208655883,
+    "m3/s",
+    null
+  ],
+  [
+    "Coil:Heating:DX:SingleSpeed",
+    "PSZ-AC:3 HEATING COIL",
+    "Design Size Gross Rated Heating Capacity",
+    5087.12510826158,
+    "W",
+    null
+  ],
+  [
+    "Coil:Heating:Fuel",
+    "PSZ-AC:3_SUPPHEATCOIL",
+    "Design Size Nominal Capacity",
+    2214.8735890737953,
+    "W",
+    null
+  ],
+  [
+    "Controller:OutdoorAir",
+    "PSZ-AC:4_OA_CONTROLLER",
+    "Maximum Outdoor Air Flow Rate",
+    0.4097175001762754,
+    "m3/s",
+    null
+  ],
+  [
+    "Controller:OutdoorAir",
+    "PSZ-AC:4_OA_CONTROLLER",
+    "Minimum Outdoor Air Flow Rate",
+    0.04898770999999999,
+    "m3/s",
+    null
+  ],
+  [
+    "Coil:Cooling:DX:SingleSpeed",
+    "PSZ-AC:4 HP COOLING COIL",
+    "Design Size Rated Air Flow Rate",
+    0.4097175001762754,
+    "m3/s",
+    null
+  ],
+  [
+    "Coil:Cooling:DX:SingleSpeed",
+    "PSZ-AC:4 HP COOLING COIL",
+    "Design Size Gross Rated Total Cooling Capacity",
+    7696.776124769942,
+    "W",
+    null
+  ],
+  [
+    "Coil:Cooling:DX:SingleSpeed",
+    "PSZ-AC:4 HP COOLING COIL",
+    "Design Size Gross Rated Sensible Heat Ratio",
+    0.8018375866263302,
+    "",
+    null
+  ],
+  [
+    "AirLoopHVAC:UnitaryHeatPump:AirToAir",
+    "PSZ-AC:4_UNITARY_PACKAGE_DX",
+    "Supply Air Flow Rate",
+    0.4097175001762754,
+    "m3/s",
+    null
+  ],
+  [
+    "AirLoopHVAC:UnitaryHeatPump:AirToAir",
+    "PSZ-AC:4_UNITARY_PACKAGE_DX",
+    "Supply Air Flow Rate During Heating Operation",
+    0.4097175001762754,
+    "m3/s",
+    null
+  ],
+  [
+    "AirLoopHVAC:UnitaryHeatPump:AirToAir",
+    "PSZ-AC:4_UNITARY_PACKAGE_DX",
+    "Supply Air Flow Rate During Cooling Operation",
+    0.4097175001762754,
+    "m3/s",
+    null
+  ],
+  [
+    "AirLoopHVAC:UnitaryHeatPump:AirToAir",
+    "PSZ-AC:4_UNITARY_PACKAGE_DX",
+    "Supply Air Flow Rate When No Cooling or Heating is Needed",
+    0.4097175001762754,
+    "m3/s",
+    null
+  ],
+  [
+    "AirLoopHVAC:UnitaryHeatPump:AirToAir",
+    "PSZ-AC:4_UNITARY_PACKAGE_DX",
+    "Nominal Heating Capacity",
+    7696.776124769942,
+    "W",
+    null
+  ],
+  [
+    "AirLoopHVAC:UnitaryHeatPump:AirToAir",
+    "PSZ-AC:4_UNITARY_PACKAGE_DX",
+    "Nominal Cooling Capacity",
+    7696.776124769942,
+    "W",
+    null
+  ],
+  [
+    "AirLoopHVAC:UnitaryHeatPump:AirToAir",
+    "PSZ-AC:4_UNITARY_PACKAGE_DX",
+    "Maximum Supply Air Temperature from Supplemental Heater",
+    40.0,
+    "C",
+    null
+  ],
+  [
+    "AirLoopHVAC:UnitaryHeatPump:AirToAir",
+    "PSZ-AC:4_UNITARY_PACKAGE_DX",
+    "Supplemental Heating Coil Nominal Capacity",
+    3546.7849544945752,
+    "W",
+    null
+  ],
+  [
+    "AirLoopHVAC:UnitaryHeatPump:AirToAir",
+    "PSZ-AC:4_UNITARY_PACKAGE_DX",
+    "Fraction of Supply Air Flow That Goes Through the Controlling Zone",
+    1.0,
+    "",
+    null
+  ],
+  [
+    "Fan:OnOff",
+    "PSZ-AC:4 FAN",
+    "Design Size Maximum Flow Rate",
+    0.4097175001762754,
+    "m3/s",
+    null
+  ],
+  [
+    "Fan:OnOff",
+    "PSZ-AC:4 FAN",
+    "Design Electric Power Consumption",
+    458.9278342055447,
+    "W",
+    null
+  ],
+  [
+    "Coil:Heating:DX:SingleSpeed",
+    "PSZ-AC:4 HEATING COIL",
+    "Design Size Rated Air Flow Rate",
+    0.4097175001762754,
+    "m3/s",
+    null
+  ],
+  [
+    "Coil:Heating:DX:SingleSpeed",
+    "PSZ-AC:4 HEATING COIL",
+    "Design Size Gross Rated Heating Capacity",
+    7696.776124769942,
+    "W",
+    null
+  ],
+  [
+    "Coil:Heating:Fuel",
+    "PSZ-AC:4_SUPPHEATCOIL",
+    "Design Size Nominal Capacity",
+    3546.7849544945752,
+    "W",
+    null
+  ],
+  [
+    "Controller:OutdoorAir",
+    "PSZ-AC:5_OA_CONTROLLER",
+    "Maximum Outdoor Air Flow Rate",
+    0.34129833900027967,
+    "m3/s",
+    null
+  ],
+  [
+    "Controller:OutdoorAir",
+    "PSZ-AC:5_OA_CONTROLLER",
+    "Minimum Outdoor Air Flow Rate",
+    0.029060140000000005,
+    "m3/s",
+    null
+  ],
+  [
+    "Coil:Cooling:DX:SingleSpeed",
+    "PSZ-AC:5 HP COOLING COIL",
+    "Design Size Rated Air Flow Rate",
+    0.34129833900027967,
+    "m3/s",
+    null
+  ],
+  [
+    "Coil:Cooling:DX:SingleSpeed",
+    "PSZ-AC:5 HP COOLING COIL",
+    "Design Size Gross Rated Total Cooling Capacity",
+    5952.517347808288,
+    "W",
+    null
+  ],
+  [
+    "Coil:Cooling:DX:SingleSpeed",
+    "PSZ-AC:5 HP COOLING COIL",
+    "Design Size Gross Rated Sensible Heat Ratio",
+    0.8348647032511828,
+    "",
+    null
+  ],
+  [
+    "AirLoopHVAC:UnitaryHeatPump:AirToAir",
+    "PSZ-AC:5_UNITARY_PACKAGE_DX",
+    "Supply Air Flow Rate",
+    0.34129833900027967,
+    "m3/s",
+    null
+  ],
+  [
+    "AirLoopHVAC:UnitaryHeatPump:AirToAir",
+    "PSZ-AC:5_UNITARY_PACKAGE_DX",
+    "Supply Air Flow Rate During Heating Operation",
+    0.34129833900027967,
+    "m3/s",
+    null
+  ],
+  [
+    "AirLoopHVAC:UnitaryHeatPump:AirToAir",
+    "PSZ-AC:5_UNITARY_PACKAGE_DX",
+    "Supply Air Flow Rate During Cooling Operation",
+    0.34129833900027967,
+    "m3/s",
+    null
+  ],
+  [
+    "AirLoopHVAC:UnitaryHeatPump:AirToAir",
+    "PSZ-AC:5_UNITARY_PACKAGE_DX",
+    "Supply Air Flow Rate When No Cooling or Heating is Needed",
+    0.34129833900027967,
+    "m3/s",
+    null
+  ],
+  [
+    "AirLoopHVAC:UnitaryHeatPump:AirToAir",
+    "PSZ-AC:5_UNITARY_PACKAGE_DX",
+    "Nominal Heating Capacity",
+    5952.517347808288,
+    "W",
+    null
+  ],
+  [
+    "AirLoopHVAC:UnitaryHeatPump:AirToAir",
+    "PSZ-AC:5_UNITARY_PACKAGE_DX",
+    "Nominal Cooling Capacity",
+    5952.517347808288,
+    "W",
+    null
+  ],
+  [
+    "AirLoopHVAC:UnitaryHeatPump:AirToAir",
+    "PSZ-AC:5_UNITARY_PACKAGE_DX",
+    "Maximum Supply Air Temperature from Supplemental Heater",
+    40.0,
+    "C",
+    null
+  ],
+  [
+    "AirLoopHVAC:UnitaryHeatPump:AirToAir",
+    "PSZ-AC:5_UNITARY_PACKAGE_DX",
+    "Supplemental Heating Coil Nominal Capacity",
+    2205.457837768194,
+    "W",
+    null
+  ],
+  [
+    "AirLoopHVAC:UnitaryHeatPump:AirToAir",
+    "PSZ-AC:5_UNITARY_PACKAGE_DX",
+    "Fraction of Supply Air Flow That Goes Through the Controlling Zone",
+    1.0,
+    "",
+    null
+  ],
+  [
+    "Fan:OnOff",
+    "PSZ-AC:5 FAN",
+    "Design Size Maximum Flow Rate",
+    0.34129833900027967,
+    "m3/s",
+    null
+  ],
+  [
+    "Fan:OnOff",
+    "PSZ-AC:5 FAN",
+    "Design Electric Power Consumption",
+    382.29098700436185,
+    "W",
+    null
+  ],
+  [
+    "Coil:Heating:DX:SingleSpeed",
+    "PSZ-AC:5 HEATING COIL",
+    "Design Size Rated Air Flow Rate",
+    0.34129833900027967,
+    "m3/s",
+    null
+  ],
+  [
+    "Coil:Heating:DX:SingleSpeed",
+    "PSZ-AC:5 HEATING COIL",
+    "Design Size Gross Rated Heating Capacity",
+    5952.517347808288,
+    "W",
+    null
+  ],
+  [
+    "Coil:Heating:Fuel",
+    "PSZ-AC:5_SUPPHEATCOIL",
+    "Design Size Nominal Capacity",
+    2205.457837768194,
+    "W",
+    null
+  ],
+  [
+    "PlantLoop",
+    "SWHSYS1",
+    "Maximum Loop Flow Rate",
+    4.048e-06,
+    "m3/s",
+    null
+  ],
+  [
+    "PlantLoop",
+    "SWHSYS1",
+    "Plant Loop Volume",
+    0.00048576,
+    "m3",
+    null
+  ],
+  [
+    "PlantLoop",
+    "SWHSYS1",
+    "Design Supply Temperature",
+    48.89,
+    "C",
+    null
+  ],
+  [
+    "PlantLoop",
+    "SWHSYS1",
+    "Design Return Temperature",
+    43.89,
+    "C",
+    null
+  ],
+  [
+    "PlantLoop",
+    "SWHSYS1",
+    "Sizing Option",
+    43.89,
+    "C",
+    "NonCoincident"
+  ],
+  [
+    "PlantLoop",
+    "SWHSYS1",
+    "Minimum Loop Flow Rate",
+    0.0,
+    "m3/s",
+    "NonCoincident"
+  ],
+  [
+    "PlantLoop",
+    "SWHSYS1",
+    "Design Capacity",
+    84.95743665747362,
+    "W",
+    "NonCoincident"
+  ],
+  [
+    "Pump:ConstantSpeed",
+    "SWHSYS1 PUMP",
+    "Design Flow Rate",
+    4.048e-06,
+    "m3/s",
+    "NonCoincident"
+  ],
+  [
+    "Pump:ConstantSpeed",
+    "SWHSYS1 PUMP",
+    "Design Power Consumption",
+    1.72991452991453e-08,
+    "W",
+    "NonCoincident"
+  ],
+  [
+    "WaterHeater:Mixed",
+    "SWHSYS1 WATER HEATER",
+    "Use Side Design Flow Rate",
+    4.048e-06,
+    "m3/s",
+    "NonCoincident"
+  ]
+]

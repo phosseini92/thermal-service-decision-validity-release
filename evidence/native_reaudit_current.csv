@@ -1,0 +1,7 @@
+case,zone,facility,hvac,mean,warm,sizing_differences,irr,native_cap_peak_kW,flags
+Phoenix_H2_A_control_10min,0.0,0.0,3.552713678800501e-15,7.105427357601002e-15,0.0,0,,,
+Phoenix_H2_A_adaptive4_10min,0.0,0.0,1.7763568394002505e-15,7.105427357601002e-15,0.0,0,,,
+Houston_H2_A_control_10min,0.0,0.0,0.0,0.0,0.0,0,0.0,,
+Houston_H2_A_adaptive4_10min,0.0,0.0,0.0,0.0,0.0,0,0.0,0.0,0.0
+Houston_H2_A_control_5min,0.0,0.0,0.0,0.0,0.0,0,0.0,,
+Houston_H2_A_adaptive4_5min,0.0,0.0,0.0,0.0,0.0,0,0.0,0.0,0.0

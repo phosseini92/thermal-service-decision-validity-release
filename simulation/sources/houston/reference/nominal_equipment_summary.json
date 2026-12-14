@@ -1,0 +1,457 @@
+[
+  [
+    "Cooling Coils",
+    "PSZ-AC:1 HP COOLING COIL",
+    "Nominal Efficiency",
+    "W/W",
+    "       4.12"
+  ],
+  [
+    "Cooling Coils",
+    "PSZ-AC:1 HP COOLING COIL",
+    "Nominal Latent Capacity",
+    "W",
+    "    1525.79"
+  ],
+  [
+    "Cooling Coils",
+    "PSZ-AC:1 HP COOLING COIL",
+    "Nominal Sensible Capacity",
+    "W",
+    "    5487.19"
+  ],
+  [
+    "Cooling Coils",
+    "PSZ-AC:1 HP COOLING COIL",
+    "Nominal Sensible Heat Ratio",
+    "",
+    "       0.78"
+  ],
+  [
+    "Cooling Coils",
+    "PSZ-AC:1 HP COOLING COIL",
+    "Nominal Total Capacity",
+    "W",
+    "    7012.98"
+  ],
+  [
+    "Cooling Coils",
+    "PSZ-AC:2 HP COOLING COIL",
+    "Nominal Efficiency",
+    "W/W",
+    "       4.12"
+  ],
+  [
+    "Cooling Coils",
+    "PSZ-AC:2 HP COOLING COIL",
+    "Nominal Latent Capacity",
+    "W",
+    "    1542.05"
+  ],
+  [
+    "Cooling Coils",
+    "PSZ-AC:2 HP COOLING COIL",
+    "Nominal Sensible Capacity",
+    "W",
+    "    6276.22"
+  ],
+  [
+    "Cooling Coils",
+    "PSZ-AC:2 HP COOLING COIL",
+    "Nominal Sensible Heat Ratio",
+    "",
+    "       0.80"
+  ],
+  [
+    "Cooling Coils",
+    "PSZ-AC:2 HP COOLING COIL",
+    "Nominal Total Capacity",
+    "W",
+    "    7818.28"
+  ],
+  [
+    "Cooling Coils",
+    "PSZ-AC:3 HP COOLING COIL",
+    "Nominal Efficiency",
+    "W/W",
+    "       4.12"
+  ],
+  [
+    "Cooling Coils",
+    "PSZ-AC:3 HP COOLING COIL",
+    "Nominal Latent Capacity",
+    "W",
+    "     829.72"
+  ],
+  [
+    "Cooling Coils",
+    "PSZ-AC:3 HP COOLING COIL",
+    "Nominal Sensible Capacity",
+    "W",
+    "    4257.40"
+  ],
+  [
+    "Cooling Coils",
+    "PSZ-AC:3 HP COOLING COIL",
+    "Nominal Sensible Heat Ratio",
+    "",
+    "       0.84"
+  ],
+  [
+    "Cooling Coils",
+    "PSZ-AC:3 HP COOLING COIL",
+    "Nominal Total Capacity",
+    "W",
+    "    5087.13"
+  ],
+  [
+    "Cooling Coils",
+    "PSZ-AC:4 HP COOLING COIL",
+    "Nominal Efficiency",
+    "W/W",
+    "       4.12"
+  ],
+  [
+    "Cooling Coils",
+    "PSZ-AC:4 HP COOLING COIL",
+    "Nominal Latent Capacity",
+    "W",
+    "    1525.21"
+  ],
+  [
+    "Cooling Coils",
+    "PSZ-AC:4 HP COOLING COIL",
+    "Nominal Sensible Capacity",
+    "W",
+    "    6171.56"
+  ],
+  [
+    "Cooling Coils",
+    "PSZ-AC:4 HP COOLING COIL",
+    "Nominal Sensible Heat Ratio",
+    "",
+    "       0.80"
+  ],
+  [
+    "Cooling Coils",
+    "PSZ-AC:4 HP COOLING COIL",
+    "Nominal Total Capacity",
+    "W",
+    "    7696.78"
+  ],
+  [
+    "Cooling Coils",
+    "PSZ-AC:5 HP COOLING COIL",
+    "Nominal Efficiency",
+    "W/W",
+    "       4.12"
+  ],
+  [
+    "Cooling Coils",
+    "PSZ-AC:5 HP COOLING COIL",
+    "Nominal Latent Capacity",
+    "W",
+    "     982.97"
+  ],
+  [
+    "Cooling Coils",
+    "PSZ-AC:5 HP COOLING COIL",
+    "Nominal Sensible Capacity",
+    "W",
+    "    4969.55"
+  ],
+  [
+    "Cooling Coils",
+    "PSZ-AC:5 HP COOLING COIL",
+    "Nominal Sensible Heat Ratio",
+    "",
+    "       0.83"
+  ],
+  [
+    "Cooling Coils",
+    "PSZ-AC:5 HP COOLING COIL",
+    "Nominal Total Capacity",
+    "W",
+    "    5952.52"
+  ],
+  [
+    "Fans",
+    "PSZ-AC:1 FAN",
+    "Delta Pressure",
+    "pa",
+    "     622.50"
+  ],
+  [
+    "Fans",
+    "PSZ-AC:1 FAN",
+    "Max Air Flow Rate",
+    "m3/s",
+    "       0.36"
+  ],
+  [
+    "Fans",
+    "PSZ-AC:1 FAN",
+    "Rated Electricity Rate",
+    "W",
+    "     398.99"
+  ],
+  [
+    "Fans",
+    "PSZ-AC:1 FAN",
+    "Total Efficiency",
+    "W/W",
+    "       0.56"
+  ],
+  [
+    "Fans",
+    "PSZ-AC:2 FAN",
+    "Delta Pressure",
+    "pa",
+    "     622.50"
+  ],
+  [
+    "Fans",
+    "PSZ-AC:2 FAN",
+    "Max Air Flow Rate",
+    "m3/s",
+    "       0.42"
+  ],
+  [
+    "Fans",
+    "PSZ-AC:2 FAN",
+    "Rated Electricity Rate",
+    "W",
+    "     467.19"
+  ],
+  [
+    "Fans",
+    "PSZ-AC:2 FAN",
+    "Total Efficiency",
+    "W/W",
+    "       0.56"
+  ],
+  [
+    "Fans",
+    "PSZ-AC:3 FAN",
+    "Delta Pressure",
+    "pa",
+    "     622.50"
+  ],
+  [
+    "Fans",
+    "PSZ-AC:3 FAN",
+    "Max Air Flow Rate",
+    "m3/s",
+    "       0.29"
+  ],
+  [
+    "Fans",
+    "PSZ-AC:3 FAN",
+    "Rated Electricity Rate",
+    "W",
+    "     328.14"
+  ],
+  [
+    "Fans",
+    "PSZ-AC:3 FAN",
+    "Total Efficiency",
+    "W/W",
+    "       0.56"
+  ],
+  [
+    "Fans",
+    "PSZ-AC:4 FAN",
+    "Delta Pressure",
+    "pa",
+    "     622.50"
+  ],
+  [
+    "Fans",
+    "PSZ-AC:4 FAN",
+    "Max Air Flow Rate",
+    "m3/s",
+    "       0.41"
+  ],
+  [
+    "Fans",
+    "PSZ-AC:4 FAN",
+    "Rated Electricity Rate",
+    "W",
+    "     458.93"
+  ],
+  [
+    "Fans",
+    "PSZ-AC:4 FAN",
+    "Total Efficiency",
+    "W/W",
+    "       0.56"
+  ],
+  [
+    "Fans",
+    "PSZ-AC:5 FAN",
+    "Delta Pressure",
+    "pa",
+    "     622.50"
+  ],
+  [
+    "Fans",
+    "PSZ-AC:5 FAN",
+    "Max Air Flow Rate",
+    "m3/s",
+    "       0.34"
+  ],
+  [
+    "Fans",
+    "PSZ-AC:5 FAN",
+    "Rated Electricity Rate",
+    "W",
+    "     382.29"
+  ],
+  [
+    "Fans",
+    "PSZ-AC:5 FAN",
+    "Total Efficiency",
+    "W/W",
+    "       0.56"
+  ],
+  [
+    "Heating Coils",
+    "PSZ-AC:1 HEATING COIL",
+    "Nominal Efficiency",
+    "W/W",
+    "       3.36"
+  ],
+  [
+    "Heating Coils",
+    "PSZ-AC:1 HEATING COIL",
+    "Nominal Total Capacity",
+    "W",
+    "    7012.98"
+  ],
+  [
+    "Heating Coils",
+    "PSZ-AC:1_SUPPHEATCOIL",
+    "Nominal Efficiency",
+    "W/W",
+    "       0.80"
+  ],
+  [
+    "Heating Coils",
+    "PSZ-AC:1_SUPPHEATCOIL",
+    "Nominal Total Capacity",
+    "W",
+    "    2966.80"
+  ],
+  [
+    "Heating Coils",
+    "PSZ-AC:2 HEATING COIL",
+    "Nominal Efficiency",
+    "W/W",
+    "       3.36"
+  ],
+  [
+    "Heating Coils",
+    "PSZ-AC:2 HEATING COIL",
+    "Nominal Total Capacity",
+    "W",
+    "    7818.28"
+  ],
+  [
+    "Heating Coils",
+    "PSZ-AC:2_SUPPHEATCOIL",
+    "Nominal Efficiency",
+    "W/W",
+    "       0.80"
+  ],
+  [
+    "Heating Coils",
+    "PSZ-AC:2_SUPPHEATCOIL",
+    "Nominal Total Capacity",
+    "W",
+    "    3639.07"
+  ],
+  [
+    "Heating Coils",
+    "PSZ-AC:3 HEATING COIL",
+    "Nominal Efficiency",
+    "W/W",
+    "       3.36"
+  ],
+  [
+    "Heating Coils",
+    "PSZ-AC:3 HEATING COIL",
+    "Nominal Total Capacity",
+    "W",
+    "    5087.13"
+  ],
+  [
+    "Heating Coils",
+    "PSZ-AC:3_SUPPHEATCOIL",
+    "Nominal Efficiency",
+    "W/W",
+    "       0.80"
+  ],
+  [
+    "Heating Coils",
+    "PSZ-AC:3_SUPPHEATCOIL",
+    "Nominal Total Capacity",
+    "W",
+    "    2214.87"
+  ],
+  [
+    "Heating Coils",
+    "PSZ-AC:4 HEATING COIL",
+    "Nominal Efficiency",
+    "W/W",
+    "       3.36"
+  ],
+  [
+    "Heating Coils",
+    "PSZ-AC:4 HEATING COIL",
+    "Nominal Total Capacity",
+    "W",
+    "    7696.78"
+  ],
+  [
+    "Heating Coils",
+    "PSZ-AC:4_SUPPHEATCOIL",
+    "Nominal Efficiency",
+    "W/W",
+    "       0.80"
+  ],
+  [
+    "Heating Coils",
+    "PSZ-AC:4_SUPPHEATCOIL",
+    "Nominal Total Capacity",
+    "W",
+    "    3546.78"
+  ],
+  [
+    "Heating Coils",
+    "PSZ-AC:5 HEATING COIL",
+    "Nominal Efficiency",
+    "W/W",
+    "       3.36"
+  ],
+  [
+    "Heating Coils",
+    "PSZ-AC:5 HEATING COIL",
+    "Nominal Total Capacity",
+    "W",
+    "    5952.52"
+  ],
+  [
+    "Heating Coils",
+    "PSZ-AC:5_SUPPHEATCOIL",
+    "Nominal Efficiency",
+    "W/W",
+    "       0.80"
+  ],
+  [
+    "Heating Coils",
+    "PSZ-AC:5_SUPPHEATCOIL",
+    "Nominal Total Capacity",
+    "W",
+    "    2205.46"
+  ]
+]

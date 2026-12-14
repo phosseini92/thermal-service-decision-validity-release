@@ -1,0 +1,1085 @@
+{
+  "runs": [
+    {
+      "city": "Phoenix",
+      "case": "H1_A_control",
+      "values": 250560,
+      "max_abs": 0.0,
+      "sizing": "PASS",
+      "counts": {
+        "PASS_REPORTED": 40,
+        "PASS_INPUT_LINKED_ONLY": 20,
+        "PASS_INPUT_SOURCE_ONLY": 15
+      },
+      "end": "EnergyPlus Completed Successfully-- 17 Warning; 0 Severe Errors; Elapsed Time=00hr 00min  1.82sec",
+      "cap": {
+        "status": "PASS",
+        "not_applicable": true
+      }
+    },
+    {
+      "city": "Phoenix",
+      "case": "H1_B_control",
+      "values": 250560,
+      "max_abs": 0.0,
+      "sizing": "PASS",
+      "counts": {
+        "PASS_REPORTED": 40,
+        "PASS_INPUT_LINKED_ONLY": 20,
+        "PASS_INPUT_SOURCE_ONLY": 15
+      },
+      "end": "EnergyPlus Completed Successfully-- 17 Warning; 0 Severe Errors; Elapsed Time=00hr 00min  1.83sec",
+      "cap": {
+        "status": "PASS",
+        "not_applicable": true
+      }
+    },
+    {
+      "city": "Phoenix",
+      "case": "H1_A_sham",
+      "values": 285120,
+      "max_abs": 0.0,
+      "sizing": "PASS",
+      "counts": {
+        "PASS_REPORTED": 40,
+        "PASS_INPUT_LINKED_ONLY": 20,
+        "PASS_INPUT_SOURCE_ONLY": 15
+      },
+      "end": "EnergyPlus Completed Successfully-- 17 Warning; 0 Severe Errors; Elapsed Time=00hr 00min  1.83sec",
+      "cap": {
+        "status": "PASS",
+        "not_applicable": true
+      }
+    },
+    {
+      "city": "Phoenix",
+      "case": "H1_B_sham",
+      "values": 285120,
+      "max_abs": 0.0,
+      "sizing": "PASS",
+      "counts": {
+        "PASS_REPORTED": 40,
+        "PASS_INPUT_LINKED_ONLY": 20,
+        "PASS_INPUT_SOURCE_ONLY": 15
+      },
+      "end": "EnergyPlus Completed Successfully-- 17 Warning; 0 Severe Errors; Elapsed Time=00hr 00min  1.78sec",
+      "cap": {
+        "status": "PASS",
+        "not_applicable": true
+      }
+    },
+    {
+      "city": "Phoenix",
+      "case": "H1_A_cap4",
+      "values": 237600,
+      "max_abs": 0.0,
+      "sizing": "PASS",
+      "counts": {
+        "PASS_REPORTED": 40,
+        "PASS_INPUT_LINKED_ONLY": 20,
+        "PASS_INPUT_SOURCE_ONLY": 15
+      },
+      "end": "EnergyPlus Completed Successfully-- 17 Warning; 0 Severe Errors; Elapsed Time=00hr 00min  1.79sec",
+      "cap": {
+        "status": "PASS",
+        "peak_kW": 3.7018771348314727,
+        "cap_kW": 4,
+        "tolerance_kW": 0.01
+      }
+    },
+    {
+      "city": "Phoenix",
+      "case": "H1_B_cap4",
+      "values": 237600,
+      "max_abs": 0.0,
+      "sizing": "PASS",
+      "counts": {
+        "PASS_REPORTED": 40,
+        "PASS_INPUT_LINKED_ONLY": 20,
+        "PASS_INPUT_SOURCE_ONLY": 15
+      },
+      "end": "EnergyPlus Completed Successfully-- 17 Warning; 0 Severe Errors; Elapsed Time=00hr 00min  1.77sec",
+      "cap": {
+        "status": "PASS",
+        "peak_kW": 3.686421101664255,
+        "cap_kW": 4,
+        "tolerance_kW": 0.01
+      }
+    },
+    {
+      "city": "Phoenix",
+      "case": "H1_A_cap6",
+      "values": 237600,
+      "max_abs": 0.0,
+      "sizing": "PASS",
+      "counts": {
+        "PASS_REPORTED": 40,
+        "PASS_INPUT_LINKED_ONLY": 20,
+        "PASS_INPUT_SOURCE_ONLY": 15
+      },
+      "end": "EnergyPlus Completed Successfully-- 17 Warning; 0 Severe Errors; Elapsed Time=00hr 00min  1.81sec",
+      "cap": {
+        "status": "PASS",
+        "peak_kW": 5.438707491320246,
+        "cap_kW": 6,
+        "tolerance_kW": 0.01
+      }
+    },
+    {
+      "city": "Phoenix",
+      "case": "H1_B_cap6",
+      "values": 237600,
+      "max_abs": 0.0,
+      "sizing": "PASS",
+      "counts": {
+        "PASS_REPORTED": 40,
+        "PASS_INPUT_LINKED_ONLY": 20,
+        "PASS_INPUT_SOURCE_ONLY": 15
+      },
+      "end": "EnergyPlus Completed Successfully-- 17 Warning; 0 Severe Errors; Elapsed Time=00hr 00min  1.80sec",
+      "cap": {
+        "status": "PASS",
+        "peak_kW": 5.423078458794518,
+        "cap_kW": 6,
+        "tolerance_kW": 0.01
+      }
+    },
+    {
+      "city": "Phoenix",
+      "case": "H1_A_cap8",
+      "values": 237600,
+      "max_abs": 0.0,
+      "sizing": "PASS",
+      "counts": {
+        "PASS_REPORTED": 40,
+        "PASS_INPUT_LINKED_ONLY": 20,
+        "PASS_INPUT_SOURCE_ONLY": 15
+      },
+      "end": "EnergyPlus Completed Successfully-- 17 Warning; 0 Severe Errors; Elapsed Time=00hr 00min  1.81sec",
+      "cap": {
+        "status": "PASS",
+        "peak_kW": 7.28772330110984,
+        "cap_kW": 8,
+        "tolerance_kW": 0.01
+      }
+    },
+    {
+      "city": "Phoenix",
+      "case": "H1_B_cap8",
+      "values": 237600,
+      "max_abs": 0.0,
+      "sizing": "PASS",
+      "counts": {
+        "PASS_REPORTED": 40,
+        "PASS_INPUT_LINKED_ONLY": 20,
+        "PASS_INPUT_SOURCE_ONLY": 15
+      },
+      "end": "EnergyPlus Completed Successfully-- 17 Warning; 0 Severe Errors; Elapsed Time=00hr 00min  1.80sec",
+      "cap": {
+        "status": "PASS",
+        "peak_kW": 7.24240262383001,
+        "cap_kW": 8,
+        "tolerance_kW": 0.01
+      }
+    },
+    {
+      "city": "Phoenix",
+      "case": "H1_A_adaptive4",
+      "values": 285120,
+      "max_abs": 0.0,
+      "sizing": "PASS",
+      "counts": {
+        "PASS_REPORTED": 40,
+        "PASS_INPUT_LINKED_ONLY": 20,
+        "PASS_INPUT_SOURCE_ONLY": 15
+      },
+      "end": "EnergyPlus Completed Successfully-- 17 Warning; 0 Severe Errors; Elapsed Time=00hr 00min  1.83sec",
+      "cap": {
+        "status": "PASS",
+        "peak_kW": 3.702856340555416,
+        "cap_kW": 4,
+        "tolerance_kW": 0.01
+      }
+    },
+    {
+      "city": "Phoenix",
+      "case": "H1_B_adaptive4",
+      "values": 285120,
+      "max_abs": 0.0,
+      "sizing": "PASS",
+      "counts": {
+        "PASS_REPORTED": 40,
+        "PASS_INPUT_LINKED_ONLY": 20,
+        "PASS_INPUT_SOURCE_ONLY": 15
+      },
+      "end": "EnergyPlus Completed Successfully-- 17 Warning; 0 Severe Errors; Elapsed Time=00hr 00min  1.82sec",
+      "cap": {
+        "status": "PASS",
+        "peak_kW": 3.688627365659431,
+        "cap_kW": 4,
+        "tolerance_kW": 0.01
+      }
+    },
+    {
+      "city": "Phoenix",
+      "case": "H1_A_adaptive6",
+      "values": 285120,
+      "max_abs": 0.0,
+      "sizing": "PASS",
+      "counts": {
+        "PASS_REPORTED": 40,
+        "PASS_INPUT_LINKED_ONLY": 20,
+        "PASS_INPUT_SOURCE_ONLY": 15
+      },
+      "end": "EnergyPlus Completed Successfully-- 17 Warning; 0 Severe Errors; Elapsed Time=00hr 00min  1.85sec",
+      "cap": {
+        "status": "PASS",
+        "peak_kW": 5.4358573336611675,
+        "cap_kW": 6,
+        "tolerance_kW": 0.01
+      }
+    },
+    {
+      "city": "Phoenix",
+      "case": "H1_B_adaptive6",
+      "values": 285120,
+      "max_abs": 0.0,
+      "sizing": "PASS",
+      "counts": {
+        "PASS_REPORTED": 40,
+        "PASS_INPUT_LINKED_ONLY": 20,
+        "PASS_INPUT_SOURCE_ONLY": 15
+      },
+      "end": "EnergyPlus Completed Successfully-- 17 Warning; 0 Severe Errors; Elapsed Time=00hr 00min  1.83sec",
+      "cap": {
+        "status": "PASS",
+        "peak_kW": 5.422870379017249,
+        "cap_kW": 6,
+        "tolerance_kW": 0.01
+      }
+    },
+    {
+      "city": "Phoenix",
+      "case": "H1_A_adaptive8",
+      "values": 285120,
+      "max_abs": 0.0,
+      "sizing": "PASS",
+      "counts": {
+        "PASS_REPORTED": 40,
+        "PASS_INPUT_LINKED_ONLY": 20,
+        "PASS_INPUT_SOURCE_ONLY": 15
+      },
+      "end": "EnergyPlus Completed Successfully-- 17 Warning; 0 Severe Errors; Elapsed Time=00hr 00min  1.82sec",
+      "cap": {
+        "status": "PASS",
+        "peak_kW": 7.288542259591231,
+        "cap_kW": 8,
+        "tolerance_kW": 0.01
+      }
+    },
+    {
+      "city": "Phoenix",
+      "case": "H1_B_adaptive8",
+      "values": 285120,
+      "max_abs": 0.0,
+      "sizing": "PASS",
+      "counts": {
+        "PASS_REPORTED": 40,
+        "PASS_INPUT_LINKED_ONLY": 20,
+        "PASS_INPUT_SOURCE_ONLY": 15
+      },
+      "end": "EnergyPlus Completed Successfully-- 17 Warning; 0 Severe Errors; Elapsed Time=00hr 00min  1.81sec",
+      "cap": {
+        "status": "PASS",
+        "peak_kW": 7.229073925678527,
+        "cap_kW": 8,
+        "tolerance_kW": 0.01
+      }
+    },
+    {
+      "city": "Phoenix",
+      "case": "H2_A_control",
+      "values": 250560,
+      "max_abs": 0.0,
+      "sizing": "PASS",
+      "counts": {
+        "PASS_REPORTED": 40,
+        "PASS_INPUT_LINKED_ONLY": 20,
+        "PASS_INPUT_SOURCE_ONLY": 15
+      },
+      "end": "EnergyPlus Completed Successfully-- 17 Warning; 0 Severe Errors; Elapsed Time=00hr 00min  1.70sec",
+      "cap": {
+        "status": "PASS",
+        "not_applicable": true
+      }
+    },
+    {
+      "city": "Phoenix",
+      "case": "H2_B_control",
+      "values": 250560,
+      "max_abs": 0.0,
+      "sizing": "PASS",
+      "counts": {
+        "PASS_REPORTED": 40,
+        "PASS_INPUT_LINKED_ONLY": 20,
+        "PASS_INPUT_SOURCE_ONLY": 15
+      },
+      "end": "EnergyPlus Completed Successfully-- 17 Warning; 0 Severe Errors; Elapsed Time=00hr 00min  1.66sec",
+      "cap": {
+        "status": "PASS",
+        "not_applicable": true
+      }
+    },
+    {
+      "city": "Phoenix",
+      "case": "H2_A_sham",
+      "values": 285120,
+      "max_abs": 0.0,
+      "sizing": "PASS",
+      "counts": {
+        "PASS_REPORTED": 40,
+        "PASS_INPUT_LINKED_ONLY": 20,
+        "PASS_INPUT_SOURCE_ONLY": 15
+      },
+      "end": "EnergyPlus Completed Successfully-- 17 Warning; 0 Severe Errors; Elapsed Time=00hr 00min  1.69sec",
+      "cap": {
+        "status": "PASS",
+        "not_applicable": true
+      }
+    },
+    {
+      "city": "Phoenix",
+      "case": "H2_B_sham",
+      "values": 285120,
+      "max_abs": 0.0,
+      "sizing": "PASS",
+      "counts": {
+        "PASS_REPORTED": 40,
+        "PASS_INPUT_LINKED_ONLY": 20,
+        "PASS_INPUT_SOURCE_ONLY": 15
+      },
+      "end": "EnergyPlus Completed Successfully-- 17 Warning; 0 Severe Errors; Elapsed Time=00hr 00min  1.63sec",
+      "cap": {
+        "status": "PASS",
+        "not_applicable": true
+      }
+    },
+    {
+      "city": "Phoenix",
+      "case": "H2_A_cap4",
+      "values": 237600,
+      "max_abs": 0.0,
+      "sizing": "PASS",
+      "counts": {
+        "PASS_REPORTED": 40,
+        "PASS_INPUT_LINKED_ONLY": 20,
+        "PASS_INPUT_SOURCE_ONLY": 15
+      },
+      "end": "EnergyPlus Completed Successfully-- 17 Warning; 0 Severe Errors; Elapsed Time=00hr 00min  1.68sec",
+      "cap": {
+        "status": "PASS",
+        "peak_kW": 3.668367954668024,
+        "cap_kW": 4,
+        "tolerance_kW": 0.01
+      }
+    },
+    {
+      "city": "Phoenix",
+      "case": "H2_B_cap4",
+      "values": 237600,
+      "max_abs": 0.0,
+      "sizing": "PASS",
+      "counts": {
+        "PASS_REPORTED": 40,
+        "PASS_INPUT_LINKED_ONLY": 20,
+        "PASS_INPUT_SOURCE_ONLY": 15
+      },
+      "end": "EnergyPlus Completed Successfully-- 17 Warning; 0 Severe Errors; Elapsed Time=00hr 00min  1.62sec",
+      "cap": {
+        "status": "PASS",
+        "peak_kW": 3.662341490812493,
+        "cap_kW": 4,
+        "tolerance_kW": 0.01
+      }
+    },
+    {
+      "city": "Phoenix",
+      "case": "H2_A_cap6",
+      "values": 237600,
+      "max_abs": 0.0,
+      "sizing": "PASS",
+      "counts": {
+        "PASS_REPORTED": 40,
+        "PASS_INPUT_LINKED_ONLY": 20,
+        "PASS_INPUT_SOURCE_ONLY": 15
+      },
+      "end": "EnergyPlus Completed Successfully-- 17 Warning; 0 Severe Errors; Elapsed Time=00hr 00min  1.70sec",
+      "cap": {
+        "status": "PASS",
+        "peak_kW": 5.360901517702685,
+        "cap_kW": 6,
+        "tolerance_kW": 0.01
+      }
+    },
+    {
+      "city": "Phoenix",
+      "case": "H2_B_cap6",
+      "values": 237600,
+      "max_abs": 0.0,
+      "sizing": "PASS",
+      "counts": {
+        "PASS_REPORTED": 40,
+        "PASS_INPUT_LINKED_ONLY": 20,
+        "PASS_INPUT_SOURCE_ONLY": 15
+      },
+      "end": "EnergyPlus Completed Successfully-- 17 Warning; 0 Severe Errors; Elapsed Time=00hr 00min  1.65sec",
+      "cap": {
+        "status": "PASS",
+        "peak_kW": 5.363712253675498,
+        "cap_kW": 6,
+        "tolerance_kW": 0.01
+      }
+    },
+    {
+      "city": "Phoenix",
+      "case": "H2_A_cap8",
+      "values": 237600,
+      "max_abs": 0.0,
+      "sizing": "PASS",
+      "counts": {
+        "PASS_REPORTED": 40,
+        "PASS_INPUT_LINKED_ONLY": 20,
+        "PASS_INPUT_SOURCE_ONLY": 15
+      },
+      "end": "EnergyPlus Completed Successfully-- 17 Warning; 0 Severe Errors; Elapsed Time=00hr 00min  1.67sec",
+      "cap": {
+        "status": "PASS",
+        "peak_kW": 7.194383091930659,
+        "cap_kW": 8,
+        "tolerance_kW": 0.01
+      }
+    },
+    {
+      "city": "Phoenix",
+      "case": "H2_B_cap8",
+      "values": 237600,
+      "max_abs": 0.0,
+      "sizing": "PASS",
+      "counts": {
+        "PASS_REPORTED": 40,
+        "PASS_INPUT_LINKED_ONLY": 20,
+        "PASS_INPUT_SOURCE_ONLY": 15
+      },
+      "end": "EnergyPlus Completed Successfully-- 17 Warning; 0 Severe Errors; Elapsed Time=00hr 00min  1.63sec",
+      "cap": {
+        "status": "PASS",
+        "peak_kW": 7.1783220061677495,
+        "cap_kW": 8,
+        "tolerance_kW": 0.01
+      }
+    },
+    {
+      "city": "Phoenix",
+      "case": "H2_A_adaptive4",
+      "values": 285120,
+      "max_abs": 0.0,
+      "sizing": "PASS",
+      "counts": {
+        "PASS_REPORTED": 40,
+        "PASS_INPUT_LINKED_ONLY": 20,
+        "PASS_INPUT_SOURCE_ONLY": 15
+      },
+      "end": "EnergyPlus Completed Successfully-- 17 Warning; 0 Severe Errors; Elapsed Time=00hr 00min  1.71sec",
+      "cap": {
+        "status": "PASS",
+        "peak_kW": 3.6685690527648354,
+        "cap_kW": 4,
+        "tolerance_kW": 0.01
+      }
+    },
+    {
+      "city": "Phoenix",
+      "case": "H2_B_adaptive4",
+      "values": 285120,
+      "max_abs": 0.0,
+      "sizing": "PASS",
+      "counts": {
+        "PASS_REPORTED": 40,
+        "PASS_INPUT_LINKED_ONLY": 20,
+        "PASS_INPUT_SOURCE_ONLY": 15
+      },
+      "end": "EnergyPlus Completed Successfully-- 17 Warning; 0 Severe Errors; Elapsed Time=00hr 00min  1.66sec",
+      "cap": {
+        "status": "PASS",
+        "peak_kW": 3.661706547685345,
+        "cap_kW": 4,
+        "tolerance_kW": 0.01
+      }
+    },
+    {
+      "city": "Phoenix",
+      "case": "H2_A_adaptive6",
+      "values": 285120,
+      "max_abs": 0.0,
+      "sizing": "PASS",
+      "counts": {
+        "PASS_REPORTED": 40,
+        "PASS_INPUT_LINKED_ONLY": 20,
+        "PASS_INPUT_SOURCE_ONLY": 15
+      },
+      "end": "EnergyPlus Completed Successfully-- 17 Warning; 0 Severe Errors; Elapsed Time=00hr 00min  1.73sec",
+      "cap": {
+        "status": "PASS",
+        "peak_kW": 5.3598839338427,
+        "cap_kW": 6,
+        "tolerance_kW": 0.01
+      }
+    },
+    {
+      "city": "Phoenix",
+      "case": "H2_B_adaptive6",
+      "values": 285120,
+      "max_abs": 0.0,
+      "sizing": "PASS",
+      "counts": {
+        "PASS_REPORTED": 40,
+        "PASS_INPUT_LINKED_ONLY": 20,
+        "PASS_INPUT_SOURCE_ONLY": 15
+      },
+      "end": "EnergyPlus Completed Successfully-- 17 Warning; 0 Severe Errors; Elapsed Time=00hr 00min  1.69sec",
+      "cap": {
+        "status": "PASS",
+        "peak_kW": 5.359534094898955,
+        "cap_kW": 6,
+        "tolerance_kW": 0.01
+      }
+    },
+    {
+      "city": "Phoenix",
+      "case": "H2_A_adaptive8",
+      "values": 285120,
+      "max_abs": 0.0,
+      "sizing": "PASS",
+      "counts": {
+        "PASS_REPORTED": 40,
+        "PASS_INPUT_LINKED_ONLY": 20,
+        "PASS_INPUT_SOURCE_ONLY": 15
+      },
+      "end": "EnergyPlus Completed Successfully-- 17 Warning; 0 Severe Errors; Elapsed Time=00hr 00min  1.71sec",
+      "cap": {
+        "status": "PASS",
+        "peak_kW": 7.180210123497693,
+        "cap_kW": 8,
+        "tolerance_kW": 0.01
+      }
+    },
+    {
+      "city": "Phoenix",
+      "case": "H2_B_adaptive8",
+      "values": 285120,
+      "max_abs": 0.0,
+      "sizing": "PASS",
+      "counts": {
+        "PASS_REPORTED": 40,
+        "PASS_INPUT_LINKED_ONLY": 20,
+        "PASS_INPUT_SOURCE_ONLY": 15
+      },
+      "end": "EnergyPlus Completed Successfully-- 17 Warning; 0 Severe Errors; Elapsed Time=00hr 00min  1.66sec",
+      "cap": {
+        "status": "PASS",
+        "peak_kW": 7.191085135569391,
+        "cap_kW": 8,
+        "tolerance_kW": 0.01
+      }
+    },
+    {
+      "city": "Phoenix",
+      "case": "H3_A_control",
+      "values": 250560,
+      "max_abs": 0.0,
+      "sizing": "PASS",
+      "counts": {
+        "PASS_REPORTED": 40,
+        "PASS_INPUT_LINKED_ONLY": 20,
+        "PASS_INPUT_SOURCE_ONLY": 15
+      },
+      "end": "EnergyPlus Completed Successfully-- 17 Warning; 0 Severe Errors; Elapsed Time=00hr 00min  1.82sec",
+      "cap": {
+        "status": "PASS",
+        "not_applicable": true
+      }
+    },
+    {
+      "city": "Phoenix",
+      "case": "H3_B_control",
+      "values": 250560,
+      "max_abs": 0.0,
+      "sizing": "PASS",
+      "counts": {
+        "PASS_REPORTED": 40,
+        "PASS_INPUT_LINKED_ONLY": 20,
+        "PASS_INPUT_SOURCE_ONLY": 15
+      },
+      "end": "EnergyPlus Completed Successfully-- 17 Warning; 0 Severe Errors; Elapsed Time=00hr 00min  1.82sec",
+      "cap": {
+        "status": "PASS",
+        "not_applicable": true
+      }
+    },
+    {
+      "city": "Phoenix",
+      "case": "H3_A_sham",
+      "values": 285120,
+      "max_abs": 0.0,
+      "sizing": "PASS",
+      "counts": {
+        "PASS_REPORTED": 40,
+        "PASS_INPUT_LINKED_ONLY": 20,
+        "PASS_INPUT_SOURCE_ONLY": 15
+      },
+      "end": "EnergyPlus Completed Successfully-- 17 Warning; 0 Severe Errors; Elapsed Time=00hr 00min  1.79sec",
+      "cap": {
+        "status": "PASS",
+        "not_applicable": true
+      }
+    },
+    {
+      "city": "Phoenix",
+      "case": "H3_B_sham",
+      "values": 285120,
+      "max_abs": 0.0,
+      "sizing": "PASS",
+      "counts": {
+        "PASS_REPORTED": 40,
+        "PASS_INPUT_LINKED_ONLY": 20,
+        "PASS_INPUT_SOURCE_ONLY": 15
+      },
+      "end": "EnergyPlus Completed Successfully-- 17 Warning; 0 Severe Errors; Elapsed Time=00hr 00min  1.80sec",
+      "cap": {
+        "status": "PASS",
+        "not_applicable": true
+      }
+    },
+    {
+      "city": "Phoenix",
+      "case": "H3_A_cap4",
+      "values": 237600,
+      "max_abs": 0.0,
+      "sizing": "PASS",
+      "counts": {
+        "PASS_REPORTED": 40,
+        "PASS_INPUT_LINKED_ONLY": 20,
+        "PASS_INPUT_SOURCE_ONLY": 15
+      },
+      "end": "EnergyPlus Completed Successfully-- 17 Warning; 0 Severe Errors; Elapsed Time=00hr 00min  1.80sec",
+      "cap": {
+        "status": "PASS",
+        "peak_kW": 3.6522421891115253,
+        "cap_kW": 4,
+        "tolerance_kW": 0.01
+      }
+    },
+    {
+      "city": "Phoenix",
+      "case": "H3_B_cap4",
+      "values": 237600,
+      "max_abs": 0.0,
+      "sizing": "PASS",
+      "counts": {
+        "PASS_REPORTED": 40,
+        "PASS_INPUT_LINKED_ONLY": 20,
+        "PASS_INPUT_SOURCE_ONLY": 15
+      },
+      "end": "EnergyPlus Completed Successfully-- 17 Warning; 0 Severe Errors; Elapsed Time=00hr 00min  1.79sec",
+      "cap": {
+        "status": "PASS",
+        "peak_kW": 3.6430199456602703,
+        "cap_kW": 4,
+        "tolerance_kW": 0.01
+      }
+    },
+    {
+      "city": "Phoenix",
+      "case": "H3_A_cap6",
+      "values": 237600,
+      "max_abs": 0.0,
+      "sizing": "PASS",
+      "counts": {
+        "PASS_REPORTED": 40,
+        "PASS_INPUT_LINKED_ONLY": 20,
+        "PASS_INPUT_SOURCE_ONLY": 15
+      },
+      "end": "EnergyPlus Completed Successfully-- 17 Warning; 0 Severe Errors; Elapsed Time=00hr 00min  1.82sec",
+      "cap": {
+        "status": "PASS",
+        "peak_kW": 5.329817797651378,
+        "cap_kW": 6,
+        "tolerance_kW": 0.01
+      }
+    },
+    {
+      "city": "Phoenix",
+      "case": "H3_B_cap6",
+      "values": 237600,
+      "max_abs": 0.0,
+      "sizing": "PASS",
+      "counts": {
+        "PASS_REPORTED": 40,
+        "PASS_INPUT_LINKED_ONLY": 20,
+        "PASS_INPUT_SOURCE_ONLY": 15
+      },
+      "end": "EnergyPlus Completed Successfully-- 17 Warning; 0 Severe Errors; Elapsed Time=00hr 00min  1.81sec",
+      "cap": {
+        "status": "PASS",
+        "peak_kW": 5.320273121388567,
+        "cap_kW": 6,
+        "tolerance_kW": 0.01
+      }
+    },
+    {
+      "city": "Phoenix",
+      "case": "H3_A_cap8",
+      "values": 237600,
+      "max_abs": 0.0,
+      "sizing": "PASS",
+      "counts": {
+        "PASS_REPORTED": 40,
+        "PASS_INPUT_LINKED_ONLY": 20,
+        "PASS_INPUT_SOURCE_ONLY": 15
+      },
+      "end": "EnergyPlus Completed Successfully-- 17 Warning; 0 Severe Errors; Elapsed Time=00hr 00min  1.81sec",
+      "cap": {
+        "status": "PASS",
+        "peak_kW": 7.130016940501496,
+        "cap_kW": 8,
+        "tolerance_kW": 0.01
+      }
+    },
+    {
+      "city": "Phoenix",
+      "case": "H3_B_cap8",
+      "values": 237600,
+      "max_abs": 0.0,
+      "sizing": "PASS",
+      "counts": {
+        "PASS_REPORTED": 40,
+        "PASS_INPUT_LINKED_ONLY": 20,
+        "PASS_INPUT_SOURCE_ONLY": 15
+      },
+      "end": "EnergyPlus Completed Successfully-- 17 Warning; 0 Severe Errors; Elapsed Time=00hr 00min  1.78sec",
+      "cap": {
+        "status": "PASS",
+        "peak_kW": 7.104873688144538,
+        "cap_kW": 8,
+        "tolerance_kW": 0.01
+      }
+    },
+    {
+      "city": "Phoenix",
+      "case": "H3_A_adaptive4",
+      "values": 285120,
+      "max_abs": 0.0,
+      "sizing": "PASS",
+      "counts": {
+        "PASS_REPORTED": 40,
+        "PASS_INPUT_LINKED_ONLY": 20,
+        "PASS_INPUT_SOURCE_ONLY": 15
+      },
+      "end": "EnergyPlus Completed Successfully-- 17 Warning; 0 Severe Errors; Elapsed Time=00hr 00min  1.84sec",
+      "cap": {
+        "status": "PASS",
+        "peak_kW": 3.6522421891115253,
+        "cap_kW": 4,
+        "tolerance_kW": 0.01
+      }
+    },
+    {
+      "city": "Phoenix",
+      "case": "H3_B_adaptive4",
+      "values": 285120,
+      "max_abs": 0.0,
+      "sizing": "PASS",
+      "counts": {
+        "PASS_REPORTED": 40,
+        "PASS_INPUT_LINKED_ONLY": 20,
+        "PASS_INPUT_SOURCE_ONLY": 15
+      },
+      "end": "EnergyPlus Completed Successfully-- 17 Warning; 0 Severe Errors; Elapsed Time=00hr 00min  1.83sec",
+      "cap": {
+        "status": "PASS",
+        "peak_kW": 3.6430199456602703,
+        "cap_kW": 4,
+        "tolerance_kW": 0.01
+      }
+    },
+    {
+      "city": "Phoenix",
+      "case": "H3_A_adaptive6",
+      "values": 285120,
+      "max_abs": 0.0,
+      "sizing": "PASS",
+      "counts": {
+        "PASS_REPORTED": 40,
+        "PASS_INPUT_LINKED_ONLY": 20,
+        "PASS_INPUT_SOURCE_ONLY": 15
+      },
+      "end": "EnergyPlus Completed Successfully-- 17 Warning; 0 Severe Errors; Elapsed Time=00hr 00min  1.87sec",
+      "cap": {
+        "status": "PASS",
+        "peak_kW": 5.3229823316976645,
+        "cap_kW": 6,
+        "tolerance_kW": 0.01
+      }
+    },
+    {
+      "city": "Phoenix",
+      "case": "H3_B_adaptive6",
+      "values": 285120,
+      "max_abs": 0.0,
+      "sizing": "PASS",
+      "counts": {
+        "PASS_REPORTED": 40,
+        "PASS_INPUT_LINKED_ONLY": 20,
+        "PASS_INPUT_SOURCE_ONLY": 15
+      },
+      "end": "EnergyPlus Completed Successfully-- 17 Warning; 0 Severe Errors; Elapsed Time=00hr 00min  1.85sec",
+      "cap": {
+        "status": "PASS",
+        "peak_kW": 5.32004897263664,
+        "cap_kW": 6,
+        "tolerance_kW": 0.01
+      }
+    },
+    {
+      "city": "Phoenix",
+      "case": "H3_A_adaptive8",
+      "values": 285120,
+      "max_abs": 0.0,
+      "sizing": "PASS",
+      "counts": {
+        "PASS_REPORTED": 40,
+        "PASS_INPUT_LINKED_ONLY": 20,
+        "PASS_INPUT_SOURCE_ONLY": 15
+      },
+      "end": "EnergyPlus Completed Successfully-- 17 Warning; 0 Severe Errors; Elapsed Time=00hr 00min  1.83sec",
+      "cap": {
+        "status": "PASS",
+        "peak_kW": 7.117843616072199,
+        "cap_kW": 8,
+        "tolerance_kW": 0.01
+      }
+    },
+    {
+      "city": "Phoenix",
+      "case": "H3_B_adaptive8",
+      "values": 285120,
+      "max_abs": 0.0,
+      "sizing": "PASS",
+      "counts": {
+        "PASS_REPORTED": 40,
+        "PASS_INPUT_LINKED_ONLY": 20,
+        "PASS_INPUT_SOURCE_ONLY": 15
+      },
+      "end": "EnergyPlus Completed Successfully-- 17 Warning; 0 Severe Errors; Elapsed Time=00hr 00min  1.80sec",
+      "cap": {
+        "status": "PASS",
+        "peak_kW": 7.113040705273643,
+        "cap_kW": 8,
+        "tolerance_kW": 0.01
+      }
+    },
+    {
+      "city": "Houston",
+      "case": "H1_A_control",
+      "values": 250560,
+      "max_abs": null,
+      "sizing": "PASS",
+      "counts": {
+        "PASS_REPORTED": 40,
+        "PASS_INPUT_LINKED_ONLY": 20,
+        "PASS_INPUT_SOURCE_ONLY": 15
+      },
+      "end": "EnergyPlus Completed Successfully-- 17 Warning; 0 Severe Errors; Elapsed Time=00hr 00min  1.35sec",
+      "cap": {
+        "status": "PASS",
+        "not_applicable": true
+      }
+    },
+    {
+      "city": "Houston",
+      "case": "H1_B_control",
+      "values": 250560,
+      "max_abs": null,
+      "sizing": "PASS",
+      "counts": {
+        "PASS_REPORTED": 40,
+        "PASS_INPUT_LINKED_ONLY": 20,
+        "PASS_INPUT_SOURCE_ONLY": 15
+      },
+      "end": "EnergyPlus Completed Successfully-- 17 Warning; 0 Severe Errors; Elapsed Time=00hr 00min  1.36sec",
+      "cap": {
+        "status": "PASS",
+        "not_applicable": true
+      }
+    },
+    {
+      "city": "Houston",
+      "case": "H2_A_control",
+      "values": 250560,
+      "max_abs": null,
+      "sizing": "PASS",
+      "counts": {
+        "PASS_REPORTED": 40,
+        "PASS_INPUT_LINKED_ONLY": 20,
+        "PASS_INPUT_SOURCE_ONLY": 15
+      },
+      "end": "EnergyPlus Completed Successfully-- 17 Warning; 0 Severe Errors; Elapsed Time=00hr 00min  1.42sec",
+      "cap": {
+        "status": "PASS",
+        "not_applicable": true
+      }
+    },
+    {
+      "city": "Houston",
+      "case": "H2_B_control",
+      "values": 250560,
+      "max_abs": null,
+      "sizing": "PASS",
+      "counts": {
+        "PASS_REPORTED": 40,
+        "PASS_INPUT_LINKED_ONLY": 20,
+        "PASS_INPUT_SOURCE_ONLY": 15
+      },
+      "end": "EnergyPlus Completed Successfully-- 17 Warning; 0 Severe Errors; Elapsed Time=00hr 00min  1.44sec",
+      "cap": {
+        "status": "PASS",
+        "not_applicable": true
+      }
+    },
+    {
+      "city": "Houston",
+      "case": "H3_A_control",
+      "values": 250560,
+      "max_abs": null,
+      "sizing": "PASS",
+      "counts": {
+        "PASS_REPORTED": 40,
+        "PASS_INPUT_LINKED_ONLY": 20,
+        "PASS_INPUT_SOURCE_ONLY": 15
+      },
+      "end": "EnergyPlus Completed Successfully-- 17 Warning; 0 Severe Errors; Elapsed Time=00hr 00min  1.35sec",
+      "cap": {
+        "status": "PASS",
+        "not_applicable": true
+      }
+    },
+    {
+      "city": "Houston",
+      "case": "H3_B_control",
+      "values": 250560,
+      "max_abs": null,
+      "sizing": "PASS",
+      "counts": {
+        "PASS_REPORTED": 40,
+        "PASS_INPUT_LINKED_ONLY": 20,
+        "PASS_INPUT_SOURCE_ONLY": 15
+      },
+      "end": "EnergyPlus Completed Successfully-- 17 Warning; 0 Severe Errors; Elapsed Time=00hr 00min  1.36sec",
+      "cap": {
+        "status": "PASS",
+        "not_applicable": true
+      }
+    }
+  ],
+  "replay": {
+    "status": "PASS",
+    "rows": 444,
+    "columns": [
+      {
+        "column": "source",
+        "status": "PASS"
+      },
+      {
+        "column": "source_row",
+        "status": "PASS"
+      },
+      {
+        "column": "training",
+        "status": "PASS"
+      },
+      {
+        "column": "mode",
+        "status": "PASS"
+      },
+      {
+        "column": "event",
+        "status": "PASS"
+      },
+      {
+        "column": "weather",
+        "status": "PASS"
+      },
+      {
+        "column": "roof_fraction",
+        "status": "PASS"
+      },
+      {
+        "column": "boundary",
+        "status": "PASS"
+      },
+      {
+        "column": "threshold_C",
+        "status": "PASS"
+      },
+      {
+        "column": "policy",
+        "status": "PASS"
+      },
+      {
+        "column": "roof_kWp",
+        "status": "PASS"
+      },
+      {
+        "column": "BESS_kW",
+        "status": "PASS"
+      },
+      {
+        "column": "BESS_kWh",
+        "status": "PASS"
+      },
+      {
+        "column": "asset_cost_USD",
+        "status": "PASS"
+      },
+      {
+        "column": "condition",
+        "status": "PASS"
+      },
+      {
+        "column": "EENS_kWh",
+        "max_abs": 2.842170943040401e-14,
+        "tolerance": 1e-05,
+        "status": "PASS"
+      },
+      {
+        "column": "reference_cycle_peak_C",
+        "max_abs": 0.0,
+        "tolerance": 1e-06,
+        "status": "PASS"
+      },
+      {
+        "column": "electrical_pass",
+        "status": "PASS"
+      },
+      {
+        "column": "thermal_pass",
+        "status": "PASS"
+      },
+      {
+        "column": "feasible",
+        "status": "PASS"
+      }
+    ]
+  },
+  "source_sha256": "d4acae2ae421fcb6a21ca3ed4349a2050c2b86abb827501e20f940911911a9de"
+}

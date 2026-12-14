@@ -1,0 +1,3 @@
+# File-level licensing — private candidate
+
+On author-approved public release, original author-owned code listed as MIT in `provenance/license_scope.csv` is offered under [MIT](LICENSES/MIT.txt). Author-owned contributions to designated research outputs and documentation are offered under [CC BY 4.0](LICENSES/CC-BY-4.0.md). Third-party inputs, trademarks, source data, third-party components and any portions for which the authors do not hold rights are excluded. Upstream terms remain in force. This draft is held privately until the final scope and publication approval are recorded. No license is asserted for the complete private research archive, manuscript, or withheld files.

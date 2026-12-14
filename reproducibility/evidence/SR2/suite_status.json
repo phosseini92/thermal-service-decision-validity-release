@@ -1,0 +1,113 @@
+{
+  "status": "COMPLETED_H2_FULL_POLICY_DIAGNOSTICS",
+  "scope": "Houston H2 only, all 7 R2 scientific policies, fixed decision cadence",
+  "historical_G2": "FAIL_PRESERVED",
+  "runs": {
+    "H2_A_cap6": {
+      "status": "PASS_NATIVE_QA",
+      "sizing_design_report_differences": 5,
+      "zone_max_aligned_delta_C": 1.6078108896729013,
+      "old_warm_cycle_C": 33.97840067148947,
+      "new_aligned_warm_cycle_C": 34.06813888963262,
+      "new_native_warm_cycle_C": 34.09119233047374,
+      "old_outage_kWh": 237.4537634379983,
+      "new_outage_kWh": 238.06240565789054,
+      "changed_outage_command_blocks": 0,
+      "native_cap_peak_kW": 5.121929888629608
+    },
+    "H2_B_cap6": {
+      "status": "PASS_NATIVE_QA",
+      "sizing_design_report_differences": 5,
+      "zone_max_aligned_delta_C": 1.4480471566894693,
+      "old_warm_cycle_C": 34.007099646787914,
+      "new_aligned_warm_cycle_C": 34.1298158894534,
+      "new_native_warm_cycle_C": 34.15476346250191,
+      "old_outage_kWh": 236.2418864029374,
+      "new_outage_kWh": 236.6585970986899,
+      "changed_outage_command_blocks": 0,
+      "native_cap_peak_kW": 5.1949228846251945
+    },
+    "H2_A_adaptive6": {
+      "status": "PASS_NATIVE_QA",
+      "sizing_design_report_differences": 5,
+      "zone_max_aligned_delta_C": 4.184962093104684,
+      "old_warm_cycle_C": 33.384512600678015,
+      "new_aligned_warm_cycle_C": 33.63407669843123,
+      "new_native_warm_cycle_C": 33.739405989153276,
+      "old_outage_kWh": 236.46589527707377,
+      "new_outage_kWh": 236.67246302545195,
+      "changed_outage_command_blocks": 102,
+      "native_cap_peak_kW": 5.1230607055623985
+    },
+    "H2_B_adaptive6": {
+      "status": "PASS_NATIVE_QA",
+      "sizing_design_report_differences": 5,
+      "zone_max_aligned_delta_C": 4.8571447433742385,
+      "old_warm_cycle_C": 33.26406272100498,
+      "new_aligned_warm_cycle_C": 33.7963143430223,
+      "new_native_warm_cycle_C": 33.86229943865139,
+      "old_outage_kWh": 234.944617343936,
+      "new_outage_kWh": 235.40121534279123,
+      "changed_outage_command_blocks": 79,
+      "native_cap_peak_kW": 5.199648941499229
+    },
+    "H2_A_cap8": {
+      "status": "PASS_NATIVE_QA",
+      "sizing_design_report_differences": 5,
+      "zone_max_aligned_delta_C": 1.4365705223119285,
+      "old_warm_cycle_C": 31.70964894373585,
+      "new_aligned_warm_cycle_C": 32.033988603962136,
+      "new_native_warm_cycle_C": 32.261814696493275,
+      "old_outage_kWh": 266.48502529703427,
+      "new_outage_kWh": 267.65433397650315,
+      "changed_outage_command_blocks": 0,
+      "native_cap_peak_kW": 6.854514884017289
+    },
+    "H2_B_cap8": {
+      "status": "PASS_NATIVE_QA",
+      "sizing_design_report_differences": 5,
+      "zone_max_aligned_delta_C": 1.3492910636276463,
+      "old_warm_cycle_C": 31.888682751649867,
+      "new_aligned_warm_cycle_C": 32.17324827278797,
+      "new_native_warm_cycle_C": 32.40838816553028,
+      "old_outage_kWh": 266.68667397298924,
+      "new_outage_kWh": 267.9272379280148,
+      "changed_outage_command_blocks": 0,
+      "native_cap_peak_kW": 6.955513015966577
+    },
+    "H2_A_adaptive8": {
+      "status": "PASS_NATIVE_QA",
+      "sizing_design_report_differences": 5,
+      "zone_max_aligned_delta_C": 4.868495713602655,
+      "old_warm_cycle_C": 31.52368753350711,
+      "new_aligned_warm_cycle_C": 31.150444494226598,
+      "new_native_warm_cycle_C": 31.624642420037738,
+      "old_outage_kWh": 262.68277457198656,
+      "new_outage_kWh": 264.2142394272197,
+      "changed_outage_command_blocks": 93,
+      "native_cap_peak_kW": 6.871814366740118
+    },
+    "H2_B_adaptive8": {
+      "status": "PASS_NATIVE_QA",
+      "sizing_design_report_differences": 5,
+      "zone_max_aligned_delta_C": 4.799942849365504,
+      "old_warm_cycle_C": 30.55053461679223,
+      "new_aligned_warm_cycle_C": 31.044956174694526,
+      "new_native_warm_cycle_C": 31.467740751120807,
+      "old_outage_kWh": 263.7721253216901,
+      "new_outage_kWh": 265.4276497802273,
+      "changed_outage_command_blocks": 64,
+      "native_cap_peak_kW": 6.990710375246323
+    }
+  },
+  "errors": {},
+  "native_execution": 8,
+  "convergence_claim": false,
+  "publication_ready": false,
+  "engine_version": "EnergyPlus, Version 26.1.0-6f2e40d102",
+  "scientific_profiles_5min": 14,
+  "historical_contexts_verified": 72,
+  "new_aligned_contexts": 72,
+  "new_native_contexts": 72,
+  "interpretation": "Compare classifications/costs; not all-event, cross-climate or numerical convergence certification."
+}

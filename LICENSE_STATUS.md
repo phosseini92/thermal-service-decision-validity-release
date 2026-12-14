@@ -1,3 +1,5 @@
-# Release gate
+# Release scope and qualification
 
-HOLD: private candidate only. Required: author confirmation of exact license scope and any residual source-rights concerns; successful fresh installation and tests with the release lock; full live vulnerability scan and triage including bundled native libraries; clean candidate Git history review; independent CI run; then public release and DOI. The original private archive remains private. No public DOI or journal submission is claimed.
+The scoped release candidate `f987af1883cc246c27b3a74b849d8ddf00f0a917` passed the independent GitHub reproduction (9 applicable gates) and the 14-package dependency scan on 14 December 2026. A separate complete private archive passed 12 gates with historical dependencies; it must remain private. The 81 withheld original paths include model/weather inputs and private lineage records; their exact redistribution rights and a public reconstruction route are not established. They are excluded from the public release and license grants. Three original gates are not executed in the public scope. See `REPRODUCIBILITY.md`.
+
+The MIT and CC BY 4.0 grants apply only as specified in `LICENSE.md` and `provenance/license_scope.csv` upon public distribution by the authors. The final documentation commit requires successful CI and owner-controlled publication. The repository and version-specific Zenodo record are separate from the unpublished journal manuscript. No DOI or publication date is claimed before actual registration/publication.

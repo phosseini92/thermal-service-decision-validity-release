@@ -1,0 +1,336 @@
+[
+  {
+    "gate": "source integrity",
+    "status": "PASS",
+    "detail": {
+      "retained_verified": 392,
+      "external_verified": 0,
+      "external_not_distributed": 81,
+      "original_manifest_total": 473
+    },
+    "seconds": 0.07
+  },
+  {
+    "gate": "core claims",
+    "status": "PASS",
+    "detail": "PASS: core decision counts, correction disposition, conditional transfer, native comparison records and historical hash comparisons. This script checks archived tables; it does not execute EnergyPlus.",
+    "seconds": 0.37
+  },
+  {
+    "gate": "SR3 claims",
+    "status": "PASS",
+    "detail": {
+      "status": "PASS",
+      "scope": "archived-table verification only",
+      "decision_sets": {
+        "historical": {
+          "selections": 72,
+          "ties": 76,
+          "corrections": 18,
+          "invalid_at_32_35_38": [
+            4,
+            4,
+            0
+          ]
+        },
+        "new_aligned": {
+          "selections": 72,
+          "ties": 104,
+          "corrections": 18,
+          "invalid_at_32_35_38": [
+            0,
+            4,
+            0
+          ]
+        },
+        "new_native": {
+          "selections": 72,
+          "ties": 106,
+          "corrections": 18,
+          "invalid_at_32_35_38": [
+            0,
+            4,
+            0
+          ]
+        }
+      },
+      "fixed_replays": 10,
+      "run_status_records": 16
+    },
+    "seconds": 0.04
+  },
+  {
+    "gate": "profile and cost audit",
+    "status": "PASS",
+    "detail": {
+      "scope": "archived profiles and selected-design arithmetic; not native simulation or optimization",
+      "cities": {
+        "Phoenix": {
+          "profiles": 19656,
+          "trajectory_groups": 42,
+          "selection_rows": 288,
+          "feasible_rows": 238,
+          "warmest_zone_error_C": 0.0,
+          "selected_peak_error_C": 0.0,
+          "cost_error_USD": 5.820766091346741e-11,
+          "mean_event_invalid_32_35_38": [
+            9,
+            15,
+            8
+          ],
+          "recovery_peak_later": 9,
+          "full_criterion_over_8h": 44,
+          "median_correction_at_35_USD": 22645.03239643341
+        },
+        "Houston": {
+          "profiles": 19656,
+          "trajectory_groups": 42,
+          "selection_rows": 288,
+          "feasible_rows": 238,
+          "warmest_zone_error_C": 0.0,
+          "selected_peak_error_C": 0.0,
+          "cost_error_USD": 5.820766091346741e-11,
+          "mean_event_invalid_32_35_38": [
+            14,
+            8,
+            0
+          ],
+          "recovery_peak_later": 17,
+          "full_criterion_over_8h": 43,
+          "median_correction_at_35_USD": 18440.531720718063
+        }
+      },
+      "corrections": {
+        "invalid": 54,
+        "positive": 51,
+        "equal_cost": 1,
+        "no_full_criterion_solution": 2,
+        "policy_changes": 52,
+        "reduced_battery_energy": 3
+      },
+      "transfer": {
+        "Houston": {
+          "THERMAL_FAIL": 31,
+          "ELECTRICAL_FAIL": 22,
+          "FEASIBLE": 6
+        },
+        "Phoenix": {
+          "ELECTRICAL_FAIL": 50,
+          "FEASIBLE": 9
+        }
+      },
+      "status": "PASS"
+    },
+    "seconds": 1.45
+  },
+  {
+    "gate": "A41 paired audit",
+    "status": "PASS",
+    "detail": "PASS: 52 A40/A41 paired representative corrections agree.",
+    "seconds": 0.39
+  },
+  {
+    "gate": "R2 claims",
+    "status": "PASS",
+    "detail": "PASS: counts, primary correction medians, negative replication, recovery, frozen replay, transfer, conditional substitutions, and cost sensitivity.",
+    "seconds": 0.41
+  },
+  {
+    "gate": "six-case native preflight (no engine)",
+    "status": "NOT_RUN_EXTERNAL_INPUTS",
+    "detail": "Exact external model/weather inputs not redistributed; prior private native evidence is separate.",
+    "seconds": 0.0
+  },
+  {
+    "gate": "regenerate decision margins",
+    "status": "PASS",
+    "detail": {
+      "tables": 6,
+      "margin_rows": 298,
+      "scenario_rows": 828
+    },
+    "seconds": 2.37
+  },
+  {
+    "gate": "regenerate figures and uncertainty tables",
+    "status": "PASS",
+    "detail": {
+      "regenerated_figures": 9,
+      "identical_pixels": 9,
+      "pixel_flags": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "figure_diagnostics": {
+        "Fig1.png": {
+          "reference_size": [
+            3444,
+            1805
+          ],
+          "generated_size": [
+            3444,
+            1805
+          ],
+          "identical_pixels": true,
+          "changed_pixel_fraction": 0.0,
+          "mean_absolute_channel_difference": 0.0,
+          "max_absolute_channel_difference": 0,
+          "difference_bbox": null
+        },
+        "Fig2.png": {
+          "reference_size": [
+            3444,
+            1528
+          ],
+          "generated_size": [
+            3444,
+            1528
+          ],
+          "identical_pixels": true,
+          "changed_pixel_fraction": 0.0,
+          "mean_absolute_channel_difference": 0.0,
+          "max_absolute_channel_difference": 0,
+          "difference_bbox": null
+        },
+        "Fig3.png": {
+          "reference_size": [
+            4605,
+            1845
+          ],
+          "generated_size": [
+            4605,
+            1845
+          ],
+          "identical_pixels": true,
+          "changed_pixel_fraction": 0.0,
+          "mean_absolute_channel_difference": 0.0,
+          "max_absolute_channel_difference": 0,
+          "difference_bbox": null
+        },
+        "Fig4.png": {
+          "reference_size": [
+            4605,
+            3225
+          ],
+          "generated_size": [
+            4605,
+            3225
+          ],
+          "identical_pixels": true,
+          "changed_pixel_fraction": 0.0,
+          "mean_absolute_channel_difference": 0.0,
+          "max_absolute_channel_difference": 0,
+          "difference_bbox": null
+        },
+        "Fig5.png": {
+          "reference_size": [
+            4725,
+            1936
+          ],
+          "generated_size": [
+            4725,
+            1936
+          ],
+          "identical_pixels": true,
+          "changed_pixel_fraction": 0.0,
+          "mean_absolute_channel_difference": 0.0,
+          "max_absolute_channel_difference": 0,
+          "difference_bbox": null
+        },
+        "Fig6.png": {
+          "reference_size": [
+            4605,
+            3345
+          ],
+          "generated_size": [
+            4605,
+            3345
+          ],
+          "identical_pixels": true,
+          "changed_pixel_fraction": 0.0,
+          "mean_absolute_channel_difference": 0.0,
+          "max_absolute_channel_difference": 0,
+          "difference_bbox": null
+        },
+        "Fig7.png": {
+          "reference_size": [
+            3645,
+            1470
+          ],
+          "generated_size": [
+            3645,
+            1470
+          ],
+          "identical_pixels": true,
+          "changed_pixel_fraction": 0.0,
+          "mean_absolute_channel_difference": 0.0,
+          "max_absolute_channel_difference": 0,
+          "difference_bbox": null
+        },
+        "decision_margin_stress.png": {
+          "reference_size": [
+            3000,
+            1980
+          ],
+          "generated_size": [
+            3000,
+            1980
+          ],
+          "identical_pixels": true,
+          "changed_pixel_fraction": 0.0,
+          "mean_absolute_channel_difference": 0.0,
+          "max_absolute_channel_difference": 0,
+          "difference_bbox": null
+        },
+        "diagnostic_margin_cost_map.png": {
+          "reference_size": [
+            2400,
+            1410
+          ],
+          "generated_size": [
+            2400,
+            1410
+          ],
+          "identical_pixels": true,
+          "changed_pixel_fraction": 0.0,
+          "mean_absolute_channel_difference": 0.0,
+          "max_absolute_channel_difference": 0,
+          "difference_bbox": null
+        }
+      },
+      "main_figure_summary_tables": 5,
+      "stress_tables": 6
+    },
+    "seconds": 13.96
+  },
+  {
+    "gate": "SR2 original unit tests",
+    "status": "NOT_RUN_EXTERNAL_INPUTS",
+    "detail": "Original suite depends on external IDFs and EPWs; no PASS inferred.",
+    "seconds": 0.0
+  },
+  {
+    "gate": "A41 reoptimization from profiles",
+    "status": "PASS",
+    "detail": {
+      "tables": 9,
+      "design_rows": 6768,
+      "transfer_rows": 118,
+      "regression_rows": 2
+    },
+    "seconds": 10.07
+  },
+  {
+    "gate": "H2 reoptimization from archived arrays",
+    "status": "NOT_RUN_EXTERNAL_INPUTS",
+    "detail": "Original H2 solar calculation needs exact external EPWs; no PASS inferred.",
+    "seconds": 0.0
+  }
+]

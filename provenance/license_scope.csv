@@ -10,14 +10,15 @@ A63/results/margin_sensitivity_summary.csv,CC-BY-4.0,author-owned contributions 
 A63/results/paired_correction_sensitivity.csv,CC-BY-4.0,author-owned contributions only; underlying third-party data or rights excluded,e128136d4d6ac539e24b8a1c1630b0b3915253b9fe7da444fac7fa6feb352755
 A63/results/transfer_sensitivity_rows.csv,CC-BY-4.0,author-owned contributions only; underlying third-party data or rights excluded,f9b6090f3af549c561daacbc4952c9b23c598b274fc6e9a95f980f0945a4b473
 A63/results/transfer_sensitivity_summary.csv,CC-BY-4.0,author-owned contributions only; underlying third-party data or rights excluded,09c82c43e7b6b052b02312b50b1bdfa7fa44aaf714503bd75d8665aab156cbd2
-CITATION.cff,CC-BY-4.0,author-owned contributions only; underlying third-party data or rights excluded,c7373f5897e1405c65fb0d893edb2e98c21976b2652ccb09dabee76d23d427c6
-LICENSE.md,NOTICE_OR_METADATA,not a blanket license grant; preserve original terms,873f6d989120848ffd6f2499e357225feb7da3736c3728e1f439b24bb6ae64a5
-LICENSES/CC-BY-4.0.md,NOTICE_OR_METADATA,not a blanket license grant; preserve original terms,50e4864acf1690e1dc242ca9c8caa34d526918055757da5e81abf9e8e9fba69c
+CITATION.cff,CC-BY-4.0,author-owned contributions only; underlying third-party data or rights excluded,73674368f61799e5d817b70f2e513d69c274f7ca8a61cfd2e93ceccca8c271b7
+LICENSE.md,NOTICE_OR_METADATA,not a blanket license grant; preserve original terms,873673f57894b40d0b32c4a8ba979af507dd124ae3acab3b8ccc70f06a6427ef
+LICENSES/CC-BY-4.0.md,NOTICE_OR_METADATA,not a blanket license grant; preserve original terms,0bc90dee07163b77bb95b633cf052afd16e49496a25e154366f9580dd6e38aae
 LICENSES/MIT.txt,NOTICE_OR_METADATA,not a blanket license grant; preserve original terms,3dc4c74d8c29c2bb08232000cc7a7f8a32b01af4b85925f92ee786c01c1fe8b0
-LICENSE_STATUS.md,CC-BY-4.0,author-owned contributions only; underlying third-party data or rights excluded,0d8b433c97de61eae7d4db6d5cd16f48411cf3b974ecb298817ae5cd6f70a585
-README.md,CC-BY-4.0,author-owned contributions only; underlying third-party data or rights excluded,4d4372c1af68d87aad6309f60a838225b9454305d904bd3b519a43468836f186
-REPRODUCIBILITY.md,CC-BY-4.0,author-owned contributions only; underlying third-party data or rights excluded,cd29806296ddc106df2e68c08a79b8f1a957e6b5bacf4603370d8d22df197580
-SECURITY.md,CC-BY-4.0,author-owned contributions only; underlying third-party data or rights excluded,d37abb273397444ba3ea0bc8fe189b31fc85398a16e2645dfedc4b588526d025
+LICENSE_STATUS.md,CC-BY-4.0,author-owned contributions only; underlying third-party data or rights excluded,ec24dda78ebb98c80436948d89a369e700e1d6e35b67ce4ad74ebf25f857baa2
+README.md,CC-BY-4.0,author-owned contributions only; underlying third-party data or rights excluded,5661e19e8da7d9673f9b9e454e074d0b87a6cf9d166d9e06eea3c1b98aa87083
+RELEASE_NOTES.md,CC-BY-4.0,author-owned contributions only; underlying third-party data or rights excluded,41ba5ffa76070db37dd665707f9deea0672cf289d48dc9192d413c6261d89c59
+REPRODUCIBILITY.md,CC-BY-4.0,author-owned contributions only; underlying third-party data or rights excluded,037070590c44e06920bd5c518cedabf2f1192a7bb0584e1567d7084eb9626307
+SECURITY.md,CC-BY-4.0,author-owned contributions only; underlying third-party data or rights excluded,68261c041111e980da31fc0d2204bbbb16b35d467700a9e2887c1a534d00f7ee
 THIRD_PARTY_NOTICES.md,CC-BY-4.0,author-owned contributions only; underlying third-party data or rights excluded,62e27b44f79de85e5720853f91137ad483eac51ec0eb20e93ca8024a6db76f54
 analysis/check_core_claims.py,MIT,original author-owned code only; preserve upstream rights,7605eadc521e8cfe8dca756e240d85ab39d4591f06cde04313e15efecc9e1624
 analysis/requirements.txt,NOTICE_OR_METADATA,not a blanket license grant; preserve original terms,507e5cb774b0f36c4ac9ea3494553824e86ea1c747825a8272afe5f6323ee5e3
@@ -111,7 +112,7 @@ optimization/H2_reference/new_aligned_ties.csv,CC-BY-4.0,author-owned contributi
 optimization/H2_reference/new_native_corrections.csv,CC-BY-4.0,author-owned contributions only; underlying third-party data or rights excluded,eb477b11e61e0898d4c344c14f913eef337965d20c27d35b376f7789e64aa527
 optimization/H2_reference/new_native_selections.csv,CC-BY-4.0,author-owned contributions only; underlying third-party data or rights excluded,5d109af356a27da39ed497dc86a5ecbe1020a3ea76a17b9a41ce6a6a7fca1356
 optimization/H2_reference/new_native_ties.csv,CC-BY-4.0,author-owned contributions only; underlying third-party data or rights excluded,1ccb296689c58c00538daa17127d6241067fd22efd9d638e690e412ff46c8cf9
-provenance/dependency_inventory.csv,NOTICE_OR_METADATA,third-party package metadata; no new license asserted,2ded95c42ea95707048302057b6c622a2a2fc95a765a2c3a2c0677843d2fcc33
+provenance/dependency_inventory.csv,NOTICE_OR_METADATA,third-party package metadata; no new license asserted,31da549b6c97dec8cbd3878c932bce854c84a96b262e14e040173a2effe38535
 provenance/external_originals.csv,NOTICE_OR_METADATA,not a blanket license grant; preserve original terms,ce20b31bdd38c913669207f3442f7babd943965df0bb78e3ba8b5ca6f0c31c7e
 provenance/source_map.csv,NOTICE_OR_METADATA,not a blanket license grant; preserve original terms,3294db19847c0e413ae75e5f3ade5039b0b5990ba9229087e27a29cff019cd26
 qualification/private_r1_github_environment.json,CC-BY-4.0,author-owned contributions only; underlying third-party data or rights excluded,376b86c958866682e2a967e3fb536c324e1b6c703d58f1f79d47d1fe38b29be6
@@ -120,6 +121,10 @@ qualification/private_r1_macos_image_diagnostics.json,CC-BY-4.0,author-owned con
 qualification/private_r1_macos_report_p2r1.json,CC-BY-4.0,author-owned contributions only; underlying third-party data or rights excluded,432602bbc46e29c9f38304db6a67b7eb859c1fb3e20af3e0122c24ee1e2b5549
 qualification/private_r1_macos_report_p2r1_environment.json,CC-BY-4.0,author-owned contributions only; underlying third-party data or rights excluded,0d432aed5a3cc5e32032630d51b5d0c9d7e18d5b51d403f863d67f11e57f0965
 qualification/reference_requirements.txt,NOTICE_OR_METADATA,dependency metadata; third-party packages retain their own terms,d001b10851b6614f759235ca693e92c13fdf50b960b61a727367473f097de083
+qualification/release_candidate_dependency_audit.json,NOTICE_OR_METADATA,qualification evidence; not a blanket license grant; preserve original terms,51e572c4f71727d805404a622915bd617d7fd391bba8b9373a5eb8fb16fd27b5
+qualification/release_candidate_github_environment.json,NOTICE_OR_METADATA,qualification evidence; not a blanket license grant; preserve original terms,445315a737121adb5cca446f5b17038dc0128b9fa1bca43bdf65933246969f67
+qualification/release_candidate_github_report.json,NOTICE_OR_METADATA,qualification evidence; not a blanket license grant; preserve original terms,d5e32aae0d46a98464067cc48808fe89dd80dd19c74d2073a8d59bafeef5aee1
+qualification/release_candidate_privacy.json,NOTICE_OR_METADATA,qualification evidence; not a blanket license grant; preserve original terms,971790976e8c12420cf5bb2ba4238d9b1fe39a7a5810aca89c33711640de00cb
 reproducibility/editorial/generate_figure7.py,MIT,original author-owned code only; preserve upstream rights,cbae5ff26c58533694aa9bb3f11016acc01ca2e35840d7f29d29b86799747f90
 reproducibility/editorial/recompute_margins.py,MIT,original author-owned code only; preserve upstream rights,829456623bf8a496dc348e100e2039344b611e2eef01038bc6e68d9774a91ad6
 reproducibility/editorial/verify_a62.py,MIT,original author-owned code only; preserve upstream rights,8e189c3d3357d6fa8e5f90df978a236db4e292b4c5342243869745c47ec5ab88

@@ -1,0 +1,27 @@
+{
+  "scope": "Reachable refs in local clone; text blobs, PNG metadata, NPZ strings; no remote or hidden service objects. Pattern scan cannot prove absence of all secrets. Values suppressed.",
+  "objects": 329,
+  "blobs": 247,
+  "binary_blobs": 49,
+  "npz_blobs": 40,
+  "png_blobs": 9,
+  "object_arrays": 0,
+  "unknown_binary_paths": [],
+  "errors": [],
+  "findings": [
+    {
+      "blob": "c1f46bdef2c9788c15561e849cf0bb6459e838dc",
+      "path": "simulation/sources/houston/audit.py",
+      "kind": "email_address",
+      "count": 1
+    }
+  ],
+  "secret_pattern_findings": 0,
+  "commit_identity_review": [
+    {
+      "commit": "f987af1883cc246c27b3a74b849d8ddf00f0a917",
+      "author_email_type": "placeholder",
+      "committer_email_type": "placeholder"
+    }
+  ]
+}

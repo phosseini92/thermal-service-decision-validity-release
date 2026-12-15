@@ -1,3 +1,9 @@
+# v0.4.3 — Scoped computational research artifacts
+
+Adds decision-regime mapping, tie-invariant asset analysis, initial-SOC and duration-constrained economic sensitivity. Both public workflows passed for candidate commit `fe84c57` on 15 December 2026; final metadata-bound qualification is required. The default follow-up reproduces ten reference tables and generates two figures from archived public inputs. Optional native SQL extraction requires the withheld archive; no new EnergyPlus runs or field validation. Scoped MIT and CC BY 4.0 terms apply as documented in `followup_v043/LICENSE_SCOPE.csv`. Version-specific archival DOI: https://doi.org/10.5281/zenodo.25230368 (reserved; registered upon archive publication).
+
+## Preserved baseline release notes
+
 # v0.4.2 — Scoped computational research artifacts
 
 First public research artifact version prepared for release by Parisa Hosseini and Reza Hosseini. This is not a journal publication or field-validation dataset.

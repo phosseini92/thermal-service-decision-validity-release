@@ -1,0 +1,58 @@
+{
+  "status": "PASS",
+  "alternate": false,
+  "tables": [
+    {
+      "file": "asset_ties.csv",
+      "rows": 7,
+      "passed": 7
+    },
+    {
+      "file": "baseline_regression.csv",
+      "rows": 720,
+      "passed": 720
+    },
+    {
+      "file": "conditional_robust_cost_regimes.csv",
+      "rows": 858,
+      "passed": 858
+    },
+    {
+      "file": "exact_regimes.csv",
+      "rows": 720,
+      "passed": 720
+    },
+    {
+      "file": "exact_regimes_qualified.csv",
+      "rows": 720,
+      "passed": 720
+    },
+    {
+      "file": "frozen_SOC_replay.csv",
+      "rows": 714,
+      "passed": 714
+    },
+    {
+      "file": "invalid_band_summary.csv",
+      "rows": 48,
+      "passed": 48
+    },
+    {
+      "file": "policy_thresholds.csv",
+      "rows": 336,
+      "passed": 336
+    },
+    {
+      "file": "scenario_comparisons.csv",
+      "rows": 1152,
+      "passed": 1152
+    },
+    {
+      "file": "summary.csv",
+      "rows": 48,
+      "passed": 48
+    }
+  ],
+  "native_SQL_reexecuted": false,
+  "native_EnergyPlus_reexecuted": false
+}

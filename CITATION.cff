@@ -10,8 +10,8 @@ authors:
   - family-names: Hosseini
     given-names: Reza
     affiliation: "Independent Researcher, Iran"
-version: "0.4.2"
-doi: "10.5281/zenodo.25209434"
+version: "0.4.3"
+doi: "10.5281/zenodo.25230368"
 repository-code: "https://github.com/phosseini92/thermal-service-decision-validity-release"
 keywords:
   - building energy resilience

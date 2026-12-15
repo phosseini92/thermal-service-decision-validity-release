@@ -2,7 +2,12 @@
 
 **Parisa Hosseini** (first and corresponding author; [ORCID](https://orcid.org/0009-0009-0168-8912)) and **Reza Hosseini** — Independent researchers, Iran.
 
-**Version:** `0.4.2` — scoped computational research artifacts. The associated journal manuscript is not part of this release.
+**Version:** `0.4.3` — scoped computational research artifacts. The v0.4.2 baseline is preserved under its original tag and DOI (https://doi.org/10.5281/zenodo.25209434).
+
+## v0.4.3 follow-up
+The [follow-up analysis](followup_v043/README.md) adds exact decision-regime mapping, tie-invariant asset analysis, initial-SOC and duration-constrained economic sensitivity. Its public CI passed on the candidate commit `fe84c57` on 15 December 2026; final metadata-bound qualification is required before archival publication. Run the follow-up verifier in addition to the original workflow. The new version-specific archival DOI is https://doi.org/10.5281/zenodo.25230368 (reserved; registered upon archive publication).
+
+The associated journal manuscript is not part of this release.
 
 ## Research question
 When does an electrically adequate PV–battery investment decision become inadmissible under a more explicit thermal-service specification, and what does a correction cost? The comparison holds physical trajectories, electrical feasible set and cost function fixed while changing spatial and temporal acceptance criteria. A common Small Office archetype is evaluated under Phoenix and Houston conditions.
@@ -48,4 +53,4 @@ Evidence is archived in [qualification/](qualification/) for candidate commit `f
 - `qualification/`: prior private and scoped release-candidate test evidence, with commit identifiers.
 
 ## Limits, citation and rights
-The results are conditional on one building archetype and two climates. Hypothetical temperature margins are not calibrated prediction errors or health-safety thresholds. Bounded native reruns on six cases were completed separately in the private research archive. There is no direct field validation. Cite both authors with [CITATION.cff](CITATION.cff) and the version-specific [Zenodo archive](https://doi.org/10.5281/zenodo.25209434). The identifier resolves when the archive is published. See [LICENSE.md](LICENSE.md), [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md), and [SECURITY.md](SECURITY.md).
+The results are conditional on one building archetype and two climates. Hypothetical temperature margins are not calibrated prediction errors or health-safety thresholds. Bounded native reruns on six cases were completed separately in the private research archive. There is no direct field validation. Cite both authors with [CITATION.cff](CITATION.cff) and the version-specific [Zenodo archive](https://doi.org/10.5281/zenodo.25230368). The new identifier is registered upon archive publication. For baseline-only evidence, cite v0.4.2 separately. See [LICENSE.md](LICENSE.md), [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md), and [SECURITY.md](SECURITY.md).

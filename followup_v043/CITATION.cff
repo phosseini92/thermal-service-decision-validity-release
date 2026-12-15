@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "Unpublished v0.4.3 candidate; cite the assigned version DOI after publication."
+message: "Cite both authors and the version-specific archival DOI after publication."
 title: "Thermal-service specification and PV–battery investment decision validity: computational research artifacts"
 type: software
 authors:
@@ -9,4 +9,5 @@ authors:
   - family-names: Hosseini
     given-names: Reza
 version: "0.4.3"
+doi: "10.5281/zenodo.25230368"
 repository-code: "https://github.com/phosseini92/thermal-service-decision-validity-release"

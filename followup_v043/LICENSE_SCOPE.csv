@@ -1,0 +1,27 @@
+path,license,scope,author_approval
+../.github/workflows/followup-v043.yml,MIT,original author-owned code only; upstream rights excluded,CONFIRMED_2026-12-15
+CITATION.cff,NOTICE_OR_METADATA,no blanket grant; preserve applicable terms,CONFIRMED_2026-12-15
+LICENSE.md,NOTICE_OR_METADATA,no blanket grant; preserve applicable terms,CONFIRMED_2026-12-15
+LICENSE_SCOPE.csv,NOTICE_OR_METADATA,no blanket grant; preserve applicable terms,CONFIRMED_2026-12-15
+README.md,NOTICE_OR_METADATA,no blanket grant; preserve applicable terms,CONFIRMED_2026-12-15
+SHA256SUMS.txt,NOTICE_OR_METADATA,no blanket grant; preserve applicable terms,CONFIRMED_2026-12-15
+alternate_dispatch.py,MIT,original author-owned code only; upstream rights excluded,CONFIRMED_2026-12-15
+analysis.py,MIT,original author-owned code only; upstream rights excluded,CONFIRMED_2026-12-15
+figures.py,MIT,original author-owned code only; upstream rights excluded,CONFIRMED_2026-12-15
+input_hashes.csv,NOTICE_OR_METADATA,no blanket grant; preserve applicable terms,CONFIRMED_2026-12-15
+qualify_native_optional.py,MIT,original author-owned code only; upstream rights excluded,CONFIRMED_2026-12-15
+qualify_profiles.py,MIT,original author-owned code only; upstream rights excluded,CONFIRMED_2026-12-15
+reference_results/asset_ties.csv,CC-BY-4.0,author-owned contributions only; underlying third-party rights excluded,CONFIRMED_2026-12-15
+reference_results/baseline_regression.csv,CC-BY-4.0,author-owned contributions only; underlying third-party rights excluded,CONFIRMED_2026-12-15
+reference_results/conditional_robust_cost_regimes.csv,CC-BY-4.0,author-owned contributions only; underlying third-party rights excluded,CONFIRMED_2026-12-15
+reference_results/exact_regimes.csv,CC-BY-4.0,author-owned contributions only; underlying third-party rights excluded,CONFIRMED_2026-12-15
+reference_results/exact_regimes_qualified.csv,CC-BY-4.0,author-owned contributions only; underlying third-party rights excluded,CONFIRMED_2026-12-15
+reference_results/frozen_SOC_replay.csv,CC-BY-4.0,author-owned contributions only; underlying third-party rights excluded,CONFIRMED_2026-12-15
+reference_results/independent_table_comparison.csv,CC-BY-4.0,author-owned contributions only; underlying third-party rights excluded,CONFIRMED_2026-12-15
+reference_results/invalid_band_summary.csv,CC-BY-4.0,author-owned contributions only; underlying third-party rights excluded,CONFIRMED_2026-12-15
+reference_results/local_clean_reproduction.json,CC-BY-4.0,author-owned contributions only; underlying third-party rights excluded,CONFIRMED_2026-12-15
+reference_results/physical_SQL_metrics.csv,CC-BY-4.0,author-owned contributions only; underlying third-party rights excluded,CONFIRMED_2026-12-15
+reference_results/policy_thresholds.csv,CC-BY-4.0,author-owned contributions only; underlying third-party rights excluded,CONFIRMED_2026-12-15
+reference_results/scenario_comparisons.csv,CC-BY-4.0,author-owned contributions only; underlying third-party rights excluded,CONFIRMED_2026-12-15
+reference_results/summary.csv,CC-BY-4.0,author-owned contributions only; underlying third-party rights excluded,CONFIRMED_2026-12-15
+reproduce_followup.py,MIT,original author-owned code only; upstream rights excluded,CONFIRMED_2026-12-15

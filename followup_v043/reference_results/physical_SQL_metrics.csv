@@ -1,0 +1,85 @@
+case,phase,variable,frequency,units,n,expected,complete,min,max,mean
+Houston_H2_A_control_5min,event,Zone Air Relative Humidity,Hourly,%,150,150,True,43.930742689600756,67.47424020241162,56.89715551923302
+Houston_H2_A_control_5min,event,Zone Air Relative Humidity,Zone Timestep,%,1800,1800,True,41.86013278936791,72.72862169256447,56.89715551923302
+Houston_H2_A_control_5min,event,Zone Mean Air Temperature,Hourly,C,150,150,True,23.890020718377823,29.132326991791615,25.844169342528428
+Houston_H2_A_control_5min,event,Zone Mean Air Temperature,Zone Timestep,C,1800,1800,True,23.889999825745384,29.44003698583537,25.84416934252843
+Houston_H2_A_control_5min,event,Zone Mean Radiant Temperature,Hourly,C,150,150,True,26.577190527833356,28.672515530045388,27.458429608329666
+Houston_H2_A_control_5min,event,Zone Mean Radiant Temperature,Zone Timestep,C,1800,1800,True,26.520557222131977,28.6808537700079,27.458429608329666
+Houston_H2_A_control_5min,event,Zone Operative Temperature,Hourly,C,150,150,True,25.233730753610455,28.9024212609185,26.65129947542905
+Houston_H2_A_control_5min,cycle,Zone Air Relative Humidity,Hourly,%,390,390,True,43.930742689600756,77.53067169110632,61.09471410656565
+Houston_H2_A_control_5min,cycle,Zone Air Relative Humidity,Zone Timestep,%,4680,4680,True,41.86013278936791,81.7230223527143,61.094714106565654
+Houston_H2_A_control_5min,cycle,Zone Mean Air Temperature,Hourly,C,390,390,True,23.890015605235742,29.132326991791615,25.976528596354136
+Houston_H2_A_control_5min,cycle,Zone Mean Air Temperature,Zone Timestep,C,4680,4680,True,23.88999974950215,29.440058081711847,25.97652859635414
+Houston_H2_A_control_5min,cycle,Zone Mean Radiant Temperature,Hourly,C,390,390,True,26.27405870039449,28.672515530045388,27.3133255884893
+Houston_H2_A_control_5min,cycle,Zone Mean Radiant Temperature,Zone Timestep,C,4680,4680,True,26.205187713958782,28.6808537700079,27.313325588489302
+Houston_H2_A_control_5min,cycle,Zone Operative Temperature,Hourly,C,390,390,True,25.11902902689887,28.9024212609185,26.644927092421717
+Houston_H2_A_adaptive4_5min,event,Zone Air Relative Humidity,Hourly,%,150,150,True,48.26439051248568,70.45922969260965,59.139976313133786
+Houston_H2_A_adaptive4_5min,event,Zone Air Relative Humidity,Zone Timestep,%,1800,1800,True,44.918005300018095,70.7030209178949,59.13997631313379
+Houston_H2_A_adaptive4_5min,event,Zone Mean Air Temperature,Hourly,C,150,150,True,25.619422777010495,35.075375637668515,30.544508122388216
+Houston_H2_A_adaptive4_5min,event,Zone Mean Air Temperature,Zone Timestep,C,1800,1800,True,23.890073523983716,35.25587227578875,30.54450812238822
+Houston_H2_A_adaptive4_5min,event,Zone Mean Radiant Temperature,Hourly,C,150,150,True,27.3062514773322,33.39524790102802,30.313203658711426
+Houston_H2_A_adaptive4_5min,event,Zone Mean Radiant Temperature,Zone Timestep,C,1800,1800,True,26.940769644130672,33.56080172765874,30.31320365871142
+Houston_H2_A_adaptive4_5min,event,Zone Operative Temperature,Hourly,C,150,150,True,26.583292090192447,34.235311769348264,30.428855890549823
+Houston_H2_A_adaptive4_5min,cycle,Zone Air Relative Humidity,Hourly,%,390,390,True,46.312849529676754,71.65919496329987,58.06027813095158
+Houston_H2_A_adaptive4_5min,cycle,Zone Air Relative Humidity,Zone Timestep,%,4680,4680,True,44.337244894985844,76.26453124030853,58.06027813095157
+Houston_H2_A_adaptive4_5min,cycle,Zone Mean Air Temperature,Hourly,C,390,390,True,23.89000698761656,35.075375637668515,28.577124086461893
+Houston_H2_A_adaptive4_5min,cycle,Zone Mean Air Temperature,Zone Timestep,C,4680,4680,True,23.8900018646365,35.28509005489496,28.577124086461893
+Houston_H2_A_adaptive4_5min,cycle,Zone Mean Radiant Temperature,Hourly,C,390,390,True,27.09312370354901,33.39524790102802,29.53701333991783
+Houston_H2_A_adaptive4_5min,cycle,Zone Mean Radiant Temperature,Zone Timestep,C,4680,4680,True,26.940769644130672,33.61134860293136,29.53701333991783
+Houston_H2_A_adaptive4_5min,cycle,Zone Operative Temperature,Hourly,C,390,390,True,25.491749373606513,34.235311769348264,29.05706871318986
+Houston_H2_A_control_10min,event,Zone Air Relative Humidity,Hourly,%,150,150,True,43.87478615613386,68.05243611395014,56.473222675443914
+Houston_H2_A_control_10min,event,Zone Air Relative Humidity,Zone Timestep,%,900,900,True,42.5343888233854,71.2516851984878,56.473222675443914
+Houston_H2_A_control_10min,event,Zone Mean Air Temperature,Hourly,C,150,150,True,23.890021578433785,29.065255660206873,25.833483760249887
+Houston_H2_A_control_10min,event,Zone Mean Air Temperature,Zone Timestep,C,900,900,True,23.889990646147282,29.440002166446654,25.83348376024989
+Houston_H2_A_control_10min,event,Zone Mean Radiant Temperature,Hourly,C,150,150,True,26.586653116997372,28.610443017890386,27.458115655787054
+Houston_H2_A_control_10min,event,Zone Mean Radiant Temperature,Zone Timestep,C,900,900,True,26.528756091496923,28.61647691821333,27.458115655787054
+Houston_H2_A_control_10min,event,Zone Operative Temperature,Hourly,C,150,150,True,25.23848399133863,28.83784933904862,26.645799708018465
+Houston_H2_A_control_10min,cycle,Zone Air Relative Humidity,Hourly,%,390,390,True,43.87478615613386,77.11246835326008,60.734987407440585
+Houston_H2_A_control_10min,cycle,Zone Air Relative Humidity,Zone Timestep,%,2340,2340,True,42.5343888233854,80.91985236436751,60.73498740744058
+Houston_H2_A_control_10min,cycle,Zone Mean Air Temperature,Hourly,C,390,390,True,23.890021578433785,29.065255660206873,25.966371159183772
+Houston_H2_A_control_10min,cycle,Zone Mean Air Temperature,Zone Timestep,C,2340,2340,True,23.889990646147282,29.440002166446654,25.966371159183765
+Houston_H2_A_control_10min,cycle,Zone Mean Radiant Temperature,Hourly,C,390,390,True,26.282476554163992,28.610443017890386,27.307290550413718
+Houston_H2_A_control_10min,cycle,Zone Mean Radiant Temperature,Zone Timestep,C,2340,2340,True,26.195085517802568,28.61647691821333,27.30729055041372
+Houston_H2_A_control_10min,cycle,Zone Operative Temperature,Hourly,C,390,390,True,25.130152379794026,28.83784933904862,26.63683085479875
+Phoenix_H2_A_control_10min,event,Zone Air Relative Humidity,Hourly,%,150,150,True,36.63026614210882,56.3405061381001,47.5950604295657
+Phoenix_H2_A_control_10min,event,Zone Air Relative Humidity,Zone Timestep,%,900,900,True,35.933859453787235,57.31551042367468,47.595060429565706
+Phoenix_H2_A_control_10min,event,Zone Mean Air Temperature,Hourly,C,150,150,True,23.890006330322844,29.924778270338678,26.48408384729403
+Phoenix_H2_A_control_10min,event,Zone Mean Air Temperature,Zone Timestep,C,900,900,True,23.889963184757455,30.074609861899635,26.484083847294023
+Phoenix_H2_A_control_10min,event,Zone Mean Radiant Temperature,Hourly,C,150,150,True,27.22881509643771,29.560282850226226,28.398850934652582
+Phoenix_H2_A_control_10min,event,Zone Mean Radiant Temperature,Zone Timestep,C,900,900,True,27.20975214476026,29.62259677899702,28.39885093465258
+Phoenix_H2_A_control_10min,event,Zone Operative Temperature,Hourly,C,150,150,True,25.648004397101545,29.652358320605014,27.4414673909733
+Phoenix_H2_A_control_10min,cycle,Zone Air Relative Humidity,Hourly,%,390,390,True,36.63026614210882,64.09379960563632,49.86912671376925
+Phoenix_H2_A_control_10min,cycle,Zone Air Relative Humidity,Zone Timestep,%,2340,2340,True,35.933859453787235,68.45736610143506,49.86912671376925
+Phoenix_H2_A_control_10min,cycle,Zone Mean Air Temperature,Hourly,C,390,390,True,23.88996251962719,29.924778270338678,26.318830971829456
+Phoenix_H2_A_control_10min,cycle,Zone Mean Air Temperature,Zone Timestep,C,2340,2340,True,23.889902146019548,30.074609861899635,26.31883097182946
+Phoenix_H2_A_control_10min,cycle,Zone Mean Radiant Temperature,Hourly,C,390,390,True,26.37105406348132,29.560282850226226,27.88366871108661
+Phoenix_H2_A_control_10min,cycle,Zone Mean Radiant Temperature,Zone Timestep,C,2340,2340,True,26.340730889958817,29.62259677899702,27.883668711086614
+Phoenix_H2_A_control_10min,cycle,Zone Operative Temperature,Hourly,C,390,390,True,25.143532768471513,29.652358320605014,27.10124984145804
+Phoenix_H2_A_adaptive4_10min,event,Zone Air Relative Humidity,Hourly,%,150,150,True,28.579585696217567,51.18602503308663,42.33321960350245
+Phoenix_H2_A_adaptive4_10min,event,Zone Air Relative Humidity,Zone Timestep,%,900,900,True,28.08531468647367,55.88432160645832,42.33321960350245
+Phoenix_H2_A_adaptive4_10min,event,Zone Mean Air Temperature,Hourly,C,150,150,True,26.008290824207176,36.51201498751072,31.50178265203592
+Phoenix_H2_A_adaptive4_10min,event,Zone Mean Air Temperature,Zone Timestep,C,900,900,True,24.19337122464272,36.6282896270357,31.50178265203592
+Phoenix_H2_A_adaptive4_10min,event,Zone Mean Radiant Temperature,Hourly,C,150,150,True,28.0310830431979,34.9613431916215,31.46889883780248
+Phoenix_H2_A_adaptive4_10min,event,Zone Mean Radiant Temperature,Zone Timestep,C,900,900,True,27.600713675636413,35.02310917436259,31.46889883780248
+Phoenix_H2_A_adaptive4_10min,event,Zone Operative Temperature,Hourly,C,150,150,True,27.019686933702534,35.73667908956611,31.4853407449192
+Phoenix_H2_A_adaptive4_10min,cycle,Zone Air Relative Humidity,Hourly,%,390,390,True,28.579585696217567,61.72417362694503,46.16719831530313
+Phoenix_H2_A_adaptive4_10min,cycle,Zone Air Relative Humidity,Zone Timestep,%,2340,2340,True,28.08531468647367,65.79853966366771,46.16719831530313
+Phoenix_H2_A_adaptive4_10min,cycle,Zone Mean Air Temperature,Hourly,C,390,390,True,23.890015671065132,36.51201498751072,29.00422166694987
+Phoenix_H2_A_adaptive4_10min,cycle,Zone Mean Air Temperature,Zone Timestep,C,2340,2340,True,23.889983735308448,36.6282896270357,29.00422166694987
+Phoenix_H2_A_adaptive4_10min,cycle,Zone Mean Radiant Temperature,Hourly,C,390,390,True,27.245239084448063,34.9613431916215,30.206931292841833
+Phoenix_H2_A_adaptive4_10min,cycle,Zone Mean Radiant Temperature,Zone Timestep,C,2340,2340,True,27.225929716540207,35.0458494784527,30.20693129284183
+Phoenix_H2_A_adaptive4_10min,cycle,Zone Operative Temperature,Hourly,C,390,390,True,25.567757681325944,35.73667908956611,29.605576479895852
+Houston_H2_A_adaptive4_10min,event,Zone Air Relative Humidity,Hourly,%,150,150,True,47.63383374210003,71.27847276849322,59.65211258316404
+Houston_H2_A_adaptive4_10min,event,Zone Air Relative Humidity,Zone Timestep,%,900,900,True,45.85408246183816,71.50910463830412,59.65211258316403
+Houston_H2_A_adaptive4_10min,event,Zone Mean Air Temperature,Hourly,C,150,150,True,25.38262546249729,34.99824055551423,30.359457855738096
+Houston_H2_A_adaptive4_10min,event,Zone Mean Air Temperature,Zone Timestep,C,900,900,True,23.890089810598287,35.15409510161857,30.359457855738107
+Houston_H2_A_adaptive4_10min,event,Zone Mean Radiant Temperature,Hourly,C,150,150,True,27.302517954639438,33.3132024719441,30.160097843998216
+Houston_H2_A_adaptive4_10min,event,Zone Mean Radiant Temperature,Zone Timestep,C,900,900,True,26.958127961198763,33.45633048013023,30.16009784399822
+Houston_H2_A_adaptive4_10min,event,Zone Operative Temperature,Hourly,C,150,150,True,26.34257170856837,34.15572151372917,30.25977784986816
+Houston_H2_A_adaptive4_10min,cycle,Zone Air Relative Humidity,Hourly,%,390,390,True,46.65451595461306,72.40607863033588,58.46623278303368
+Houston_H2_A_adaptive4_10min,cycle,Zone Air Relative Humidity,Zone Timestep,%,2340,2340,True,45.097750601195855,75.56615102334418,58.46623278303368
+Houston_H2_A_adaptive4_10min,cycle,Zone Mean Air Temperature,Hourly,C,390,390,True,23.890028152997314,34.99824055551423,28.515383559630077
+Houston_H2_A_adaptive4_10min,cycle,Zone Mean Air Temperature,Zone Timestep,C,2340,2340,True,23.889958732192454,35.189049514433,28.51538355963008
+Houston_H2_A_adaptive4_10min,cycle,Zone Mean Radiant Temperature,Hourly,C,390,390,True,27.080393849624894,33.3132024719441,29.456893111569922
+Houston_H2_A_adaptive4_10min,cycle,Zone Mean Radiant Temperature,Zone Timestep,C,2340,2340,True,26.958127961198763,33.54958847014617,29.456893111569922
+Houston_H2_A_adaptive4_10min,cycle,Zone Operative Temperature,Hourly,C,390,390,True,25.48541296331098,34.15572151372917,28.9861383356

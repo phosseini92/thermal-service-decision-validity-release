@@ -1,0 +1,8 @@
+city,events,roof_fraction,boundary,initial_SOC,threshold_C,criterion,policy,PV_kWp,BESS_kW,BESS_kWh,cost_USD
+Phoenix,H1,0.6,grid_restored,0.9,32,mean_event,adaptive8,27.5,10.0,80.0,193091.45987021865
+Phoenix,H1,0.6,grid_restored,0.9,32,warm_cycle,control,37.5,10.0,78.0,217792.40517548652
+Phoenix,H1+H2+H3,0.6,extended_island,0.9,32,mean_event,adaptive8,47.5,12.5,79.0,250060.65209071423
+Phoenix,H1+H2+H3,0.6,extended_island,0.9,32,warm_cycle,control,52.49999999999999,12.5,74.0,257246.78984044242
+Houston,H1,0.6,grid_restored,0.9,32,mean_event,cap4,42.5,12.5,51.0,200268.75139201383
+Houston,H1,0.6,grid_restored,0.9,32,mean_event,adaptive4,42.5,12.5,51.0,200268.75139201383
+Houston,H1,0.6,grid_restored,0.9,32,warm_cycle,adaptive6,47.5,12.5,45.0,206163.8054160156
